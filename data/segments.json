@@ -1,39 +1,4 @@
 {
- "33bf60d9-d689-4cdc-aa87-2d1b1e09d099": {
-  "id": "33bf60d9-d689-4cdc-aa87-2d1b1e09d099",
-  "show": "Fresh Air",
-  "date": "2026-11-21T05:05:00Z",
-  "title": "Best Of: LeVar Burton / Opera singer Anthony Roth Costanzo",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6047667/best-of-levar-burton-opera-singer-anthony-roth-costanzo",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/130d5e9d-ce24-4c5b-8e10-a10b8d7e0745/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=130d5e9d-ce24-4c5b-8e10-a10b8d7e0745&feed=jBsBZBHh&t=podcast&e=nx-s1-6047667&p=381444908&d=2866&size=45868181",
-  "secs": 2866,
-  "story_id": "nx-s1-6047667",
-  "summary": "LeVar Burton, the longtime host of Reading Rainbow , is telling his own story.",
-  "topics": [
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "825afb6b-33f7-4df3-aa4d-9b214e8c0acb": {
-  "id": "825afb6b-33f7-4df3-aa4d-9b214e8c0acb",
-  "show": "Consider This",
-  "date": "2026-11-20T22:59:08Z",
-  "title": "President Trump discusses China AI race & diplomacy in lengthy press conference",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/20/nx-s1-6048662/president-trump-discusses-china-ai-race-diplomacy-in-lengthy-press-conference",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/5c617df3-19da-4d52-a5a9-1ecdeb76cb30/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=5c617df3-19da-4d52-a5a9-1ecdeb76cb30&feed=4XF9Dp_o&t=podcast&e=nx-s1-6048662&p=510355&d=488&size=7822568",
-  "secs": 488,
-  "story_id": "nx-s1-6048662",
-  "summary": "President Trump gave a press conference on a range of important national security issues on Friday.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
  "f8600315-cd27-4af5-b0a8-a02cd084e8c7": {
   "id": "f8600315-cd27-4af5-b0a8-a02cd084e8c7",
   "show": "Up First",
@@ -3026,6 +2991,199 @@
   "topics": [
    "Culture",
    "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups",
+  "show": "All Things Considered",
+  "date": "2026-11-28T23:58:27Z",
+  "title": "From mispronunciation to malapropism, this podcast looks at common language mess-ups",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6053348",
+  "summary": "NPR's Felix Contreras speaks with Fletcher Powell, host of KMUW \"You're Saying It Wrong\" podcast.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:31:17Z",
+  "title": "Why Spain's upcoming election matters to the world",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6053057-e1",
+  "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6044077-e1/these-musicians-are-making-life-for-seniors-richer-one-note-at-a-time": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6044077-e1/these-musicians-are-making-life-for-seniors-richer-one-note-at-a-time",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:31:16Z",
+  "title": "These musicians are making life for seniors richer one note at a time",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6044077-e1/these-musicians-are-making-life-for-seniors-richer-one-note-at-a-time",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6044077-e1",
+  "summary": "Marisa Peñaloza met with a volunteer musician who is part of a group that performs for seniors in hospitals across the country.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-5608176-e1/what-are-your-family-holiday-movie-favorites-here-are-some-of-ours": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-5608176-e1/what-are-your-family-holiday-movie-favorites-here-are-some-of-ours",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:31:12Z",
+  "title": "What are your family holiday movie favorites? Here are some of ours",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-5608176-e1/what-are-your-family-holiday-movie-favorites-here-are-some-of-ours",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-5608176-e1",
+  "summary": "NPR's Stephen Thompson and Kathryn Fink talk about the movies their families return to every holiday season and why those traditions stick.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6022493/the-town-that-inspired-the-film-cars-celebrates-the-centennial-of-route-66": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6022493/the-town-that-inspired-the-film-cars-celebrates-the-centennial-of-route-66",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:31:09Z",
+  "title": "The town that inspired the film 'Cars,' celebrates the centennial of Route 66",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6022493/the-town-that-inspired-the-film-cars-celebrates-the-centennial-of-route-66",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6022493",
+  "summary": "As the real Route 66th marks its centennial, NPR visits Seligman, Ariz., the inspiration for Radiator Springs - the fictional Route 66 town in the 2006 animated film \"Cars.\"",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6022298/williamsburg-interpreters-embody-revolutionary-america-in-full-even-the-ugly-parts": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6022298/williamsburg-interpreters-embody-revolutionary-america-in-full-even-the-ugly-parts",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:31:07Z",
+  "title": "Williamsburg interpreters embody revolutionary America in full, even the ugly parts",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6022298/williamsburg-interpreters-embody-revolutionary-america-in-full-even-the-ugly-parts",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6022298",
+  "summary": "For 100 years, Colonial Williamsburg in Virginia has functioned like a living museum, telling the story of America's founding, including the parts that are hard to hear.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6054099/video-shows-what-could-be-oil-rising-from-ss-united-states": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6054099/video-shows-what-could-be-oil-rising-from-ss-united-states",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:28:41Z",
+  "title": "Video shows what could be oil rising from SS United States",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6054099/video-shows-what-could-be-oil-rising-from-ss-united-states",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6054099",
+  "summary": "After being sunk as a tourist destination and home for marine life, divers captured video showing what looked like some oil leaking from the SS United States.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:24:42Z",
+  "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6055631",
+  "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on": {
+  "id": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on",
+  "show": "All Things Considered",
+  "date": "2026-11-28T22:21:45Z",
+  "title": "Crowds celebrate as delayed 100th Macy's Thanksgiving Day Parade marches on",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6054859",
+  "summary": "Thousands of people gathered in New York City to celebrate the 100th edition of the annual Macy's Thanksgiving Day Parade.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "af3a1a5c-5d0f-4f36-a73f-10913392dceb": {
+  "id": "af3a1a5c-5d0f-4f36-a73f-10913392dceb",
+  "show": "Up First",
+  "date": "2026-11-29T08:00:00Z",
+  "title": "Teens in Spain are backing the far right. Machismo is fueling the fire",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6053985/machismo-fueling-antifeminism-spain-elections",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/590f6142-9887-4aad-ad8a-11c9fac51537/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=590f6142-9887-4aad-ad8a-11c9fac51537&feed=HMwRVgVt&t=podcast&e=nx-s1-6053985&p=510318&d=1630&size=26082390",
+  "secs": 1630,
+  "story_id": "nx-s1-6053985",
+  "summary": "They live in one of the most progressive countries in Europe—and they aren’t old enough to vote.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d52e8e39-79d9-44b2-b630-238dac709a99": {
+  "id": "d52e8e39-79d9-44b2-b630-238dac709a99",
+  "show": "Consider This",
+  "date": "2026-11-28T23:33:14Z",
+  "title": "What the reticence to talk from women in tech says about Jensen Huang's return",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/28/nx-s1-6055746/what-the-reticence-to-talk-from-women-in-tech-says-about-jensen-huangs-return",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/4f987476-7956-4523-ba8e-79eca604f648/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=4f987476-7956-4523-ba8e-79eca604f648&feed=4XF9Dp_o&t=podcast&e=nx-s1-6055746&p=510355&d=543&size=8704045",
+  "secs": 543,
+  "story_id": "nx-s1-6055746",
+  "summary": "As NPR's Andrea Hsu has worked to report on the reaction from women in the tech industry to Jensen Huang's reinstatement as Nvidia's CEO, she's found a similarity with covering the federal workers who",
+  "topics": [
+   "Tech & AI",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "284987f6-48c3-4cd6-ab48-1b0496a83a41": {
+  "id": "284987f6-48c3-4cd6-ab48-1b0496a83a41",
+  "show": "NPR Politics Podcast",
+  "date": "2026-11-29T08:00:00Z",
+  "title": "The economics of podcasting and NPR+",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6049135/the-economics-of-podcasting-and-npr",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/e1cf59e7-5ef8-4656-8146-96d0d2fd792f/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=e1cf59e7-5ef8-4656-8146-96d0d2fd792f&feed=iDPaKWvZ&t=podcast&e=nx-s1-6049135&p=510310&d=1381&size=22107996",
+  "secs": 1381,
+  "story_id": "nx-s1-6049135",
+  "summary": "NPR launched NPR+ to give podcast listeners (a.k.a.",
+  "topics": [
+   "Economy"
   ],
   "tagged_by": "keywords"
  }
