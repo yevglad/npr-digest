@@ -1,153 +1,4 @@
 {
- "f8600315-cd27-4af5-b0a8-a02cd084e8c7": {
-  "id": "f8600315-cd27-4af5-b0a8-a02cd084e8c7",
-  "show": "Up First",
-  "date": "2026-11-21T13:49:10Z",
-  "title": "AI Stocks Tumble, Permitting Reform Bill Clears Senate, Confusion Over Medicaid Cuts",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6048721/ai-stocks-tumble-permitting-reform-bill-clears-senate-confusion-over-medicaid-cuts",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/f13cc947-a38c-428a-8132-4d3b7434e8a6/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=f13cc947-a38c-428a-8132-4d3b7434e8a6&feed=HMwRVgVt&t=podcast&e=nx-s1-6048721&p=510318&d=919&size=14710953",
-  "secs": 919,
-  "story_id": "nx-s1-6048721",
-  "summary": "Financial markets suffer major losses as concerns over an AI bubble grow.",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6049146/whats-next-after-a-brutal-stock-plunge-we-might-have-seen-coming": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6049146/whats-next-after-a-brutal-stock-plunge-we-might-have-seen-coming",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:43Z",
-  "title": "What's next after a brutal stock plunge we might have seen coming",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6049146/whats-next-after-a-brutal-stock-plunge-we-might-have-seen-coming",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6049146",
-  "summary": "Stocks tanked this week as investors grew wary of tech investments that have seen years of growth.",
-  "topics": [
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6048741/what-did-xi-jinping-get-from-the-bear-hug-with-trump-at-the-shenzhen-summit": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6048741/what-did-xi-jinping-get-from-the-bear-hug-with-trump-at-the-shenzhen-summit",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:42Z",
-  "title": "What did Xi Jinping get from the bear hug with Trump at the Shenzhen summit?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6048741/what-did-xi-jinping-get-from-the-bear-hug-with-trump-at-the-shenzhen-summit",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6048741",
-  "summary": "NPR's Rob Schmitz speaks with Robert Daly, director of the program on US China relations at University of Maryland's School of Public Policy, about President Trump's trip to China this week.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6048599/google-employees-protest-ai-in-schools-policy": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6048599/google-employees-protest-ai-in-schools-policy",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:40Z",
-  "title": "Google employees protest AI in schools policy",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6048599/google-employees-protest-ai-in-schools-policy",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6048599",
-  "summary": "More than 550 Google employees signed a petition to allow schools access to Search without AI.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6047730/deadlocked-again-u-n-climate-talks-in-turkey-go-into-overtime": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6047730/deadlocked-again-u-n-climate-talks-in-turkey-go-into-overtime",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:38Z",
-  "title": "Deadlocked again? U.N. climate talks in Turkey go into overtime",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6047730/deadlocked-again-u-n-climate-talks-in-turkey-go-into-overtime",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6047730",
-  "summary": "United Nations climate talks are heading into super overtime this weekend in Turkey.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6047629/inside-a-grand-theft-auto-6-soundtrack-release-party-in-miami": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6047629/inside-a-grand-theft-auto-6-soundtrack-release-party-in-miami",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:36Z",
-  "title": "Inside a Grand Theft Auto 6 soundtrack release party in Miami",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6047629/inside-a-grand-theft-auto-6-soundtrack-release-party-in-miami",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6047629",
-  "summary": "Music is a major part of the video game Grand Theft Auto.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6044647/highlights-and-challenges-from-covering-an-historic-month-in-south-america": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6044647/highlights-and-challenges-from-covering-an-historic-month-in-south-america",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:35Z",
-  "title": "Highlights and challenges from covering an historic month in South America",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6044647/highlights-and-challenges-from-covering-an-historic-month-in-south-america",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6044647",
-  "summary": "NPR's South America Correspondent discusses her work covering an historic election upset and a papal visit.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6029328/fuschia-dunlops-sichuan-cooking-tips": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6029328/fuschia-dunlops-sichuan-cooking-tips",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:33Z",
-  "title": "Fuschia Dunlop's Sichuan cooking tips",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6029328/fuschia-dunlops-sichuan-cooking-tips",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6029328",
-  "summary": "Fuschia Dunlop, author and Sichuan food celebrity, shows NPR's Rob Schmitz how to make 'strange flavor sauce' and talks about bringing Sichuan cooking to people outside and inside China.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/21/nx-s1-6012085/a-grieving-family-in-lebanon-returns-to-their-village": {
-  "id": "https://www.npr.org/2026/11/21/nx-s1-6012085/a-grieving-family-in-lebanon-returns-to-their-village",
-  "show": "All Things Considered",
-  "date": "2026-11-21T22:01:32Z",
-  "title": "A grieving family in Lebanon returns to their village",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/21/nx-s1-6012085/a-grieving-family-in-lebanon-returns-to-their-village",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6012085",
-  "summary": "In Southern Lebanon, the Army is taking over after Israeli forces withdraw.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "2c519c0b-ab80-4271-8b51-3cdcc8438b97": {
   "id": "2c519c0b-ab80-4271-8b51-3cdcc8438b97",
   "show": "Up First",
@@ -3184,6 +3035,23 @@
   "summary": "NPR launched NPR+ to give podcast listeners (a.k.a.",
   "topics": [
    "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "ea76914b-d814-418c-a153-5c7fc8f1307e": {
+  "id": "ea76914b-d814-418c-a153-5c7fc8f1307e",
+  "show": "Consider This",
+  "date": "2026-11-29T21:08:20Z",
+  "title": "After nearly dying fighting for ISIS, a Minnesota man starts new life back home",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6057202/after-nearly-dying-fighting-for-isis-a-minnesota-man-starts-new-life-back-home",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/dddeb713-df72-4af2-94e8-88508bc6b723/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=dddeb713-df72-4af2-94e8-88508bc6b723&feed=4XF9Dp_o&t=podcast&e=nx-s1-6057202&p=510355&d=905&size=14492778",
+  "secs": 905,
+  "story_id": "nx-s1-6057202",
+  "summary": "When Abdelhamid Al-Madioum was a teenager, he was radicalized online and left his family to fight for ISIS in Syria.",
+  "topics": [
+   "Culture",
+   "Justice"
   ],
   "tagged_by": "keywords"
  }
