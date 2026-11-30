@@ -1,20 +1,4 @@
 {
- "2c519c0b-ab80-4271-8b51-3cdcc8438b97": {
-  "id": "2c519c0b-ab80-4271-8b51-3cdcc8438b97",
-  "show": "Up First",
-  "date": "2026-11-22T08:00:00Z",
-  "title": "The booming cash advance industry trapping America’s small businesses",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6048657/the-booming-cash-advance-industry-trapping-americas-small-businesses",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/babf6e5c-0668-400e-9daf-98fb2d1eacb0/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=babf6e5c-0668-400e-9daf-98fb2d1eacb0&feed=HMwRVgVt&t=podcast&e=nx-s1-6048657&p=510318&d=2199&size=35193483",
-  "secs": 2199,
-  "story_id": "nx-s1-6048657",
-  "summary": "What would you do if a financial deal you believed was a lifeline blew up your life?",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "cbd42230-bf5b-4b07-a569-e8a54cb6b037": {
   "id": "cbd42230-bf5b-4b07-a569-e8a54cb6b037",
   "show": "Consider This",
@@ -3052,6 +3036,215 @@
   "topics": [
    "Culture",
    "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives": {
+  "id": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+  "show": "All Things Considered",
+  "date": "2026-11-29T22:23:49Z",
+  "title": "Spain's conservative party wins, but will need far-right to govern",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6054932",
+  "summary": "A far-right party is poised to play a key role in deciding who controls Spain's government following what many see as the most contentious election in recent memory.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/29/nx-s1-6057179/residents-rattled-in-la-as-quake-aftershocks-keep-coming": {
+  "id": "https://www.npr.org/2026/11/29/nx-s1-6057179/residents-rattled-in-la-as-quake-aftershocks-keep-coming",
+  "show": "All Things Considered",
+  "date": "2026-11-29T22:21:39Z",
+  "title": "Residents rattled in LA as quake aftershocks keep coming",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6057179/residents-rattled-in-la-as-quake-aftershocks-keep-coming",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6057179",
+  "summary": "Aftershocks continue to rattle Los Angeles after a magnitude 5 quake over the weekend.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives": {
+  "id": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+  "show": "All Things Considered",
+  "date": "2026-11-29T22:20:49Z",
+  "title": "Communities say race for Congo's cobalt is poisoning their lives",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6042912-e1",
+  "summary": "As global powers race for Congo's cobalt, communities living in the shadow of its mines are fighting for justice against toxic pollution they say is destroying their health and claiming lives.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct": {
+  "id": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
+  "show": "All Things Considered",
+  "date": "2026-11-29T22:20:48Z",
+  "title": "Why women in tech are reluctant to talk about Nvidia boss's conduct",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6052388/why-women-in-tech-are-reluctant-to-talk-about-nvidia-bosss-conduct",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6052388",
+  "summary": "NPR's Andrea Hsu talks about finding a reluctance among women in tech to discuss what they think about Nvidia CEO Jensen Huang's reinstatement after he violated the company's code of conduct, includin",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/29/nx-s1-6029336/new-album-by-don-was-takes-the-grateful-deads-blues-for-allah-and-runs-with-it": {
+  "id": "https://www.npr.org/2026/11/29/nx-s1-6029336/new-album-by-don-was-takes-the-grateful-deads-blues-for-allah-and-runs-with-it",
+  "show": "All Things Considered",
+  "date": "2026-11-29T22:20:45Z",
+  "title": "New album by Don Was takes the Grateful Dead's 'Blues for Allah' and runs with it",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6029336/new-album-by-don-was-takes-the-grateful-deads-blues-for-allah-and-runs-with-it",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6029336",
+  "summary": "Don Was speaks with NPR's Felix Contreras about his new record interpreting the Grateful Dead's Blues for Allah', and the late guitarist Bob Weir.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america": {
+  "id": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+  "show": "All Things Considered",
+  "date": "2026-11-29T22:20:43Z",
+  "title": "He nearly died fighting for ISIS. Now he's starting a new life back home in America",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6022397",
+  "summary": "A man is back in Minneapolis after fighting for ISIS and is now helping the US, and trying to start a new life.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/29/nx-s1-6048605/growing-use-of-1940s-tort-law-to-sue-the-government-over-immigration-policies": {
+  "id": "https://www.npr.org/2026/11/29/nx-s1-6048605/growing-use-of-1940s-tort-law-to-sue-the-government-over-immigration-policies",
+  "show": "All Things Considered",
+  "date": "2026-11-29T22:20:39Z",
+  "title": "Growing use of 1940s tort law to sue the government over immigration policies",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/29/nx-s1-6048605/growing-use-of-1940s-tort-law-to-sue-the-government-over-immigration-policies",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6048605",
+  "summary": "People who say they were harmed by the Trump administration's immigration policies are turning to a 1940's law in an attempt to sue the government for damages.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d9835c70-69c1-424a-a6eb-05cbd2d7294f": {
+  "id": "d9835c70-69c1-424a-a6eb-05cbd2d7294f",
+  "show": "Short Wave",
+  "date": "2026-11-30T08:00:00Z",
+  "title": "Use your dreams to get unstuck | Your Turn",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/affd9df9-f6a4-45a8-a1c0-3d964225a06e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=affd9df9-f6a4-45a8-a1c0-3d964225a06e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6051336&p=510351&d=2080&size=33281298",
+  "secs": 2080,
+  "story_id": "nx-s1-6051336",
+  "summary": "Recently, we’ve been listening to NPR’s newest podcast, Your Turn .",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "940a873d-26a9-4f5b-8bb9-b5949e77b969": {
+  "id": "940a873d-26a9-4f5b-8bb9-b5949e77b969",
+  "show": "The Indicator",
+  "date": "2026-11-30T08:00:00Z",
+  "title": "The Killing of an Invasive Deer",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
+  "secs": 513,
+  "story_id": "nx-s1-6054930",
+  "summary": "What happens when an ecological problem becomes big business?",
+  "topics": [
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "f4efb1e7-acb5-4194-8c46-c4c5706eea38": {
+  "id": "f4efb1e7-acb5-4194-8c46-c4c5706eea38",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-11-30T08:00:00Z",
+  "title": "Elsinore",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6051569/is-elsinore-andrew-scotts-best-role-that-is-the-question",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/4181898b-a737-4a4f-8b5d-3dcbb9e6906b/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=4181898b-a737-4a4f-8b5d-3dcbb9e6906b&feed=QGMNw0q1&t=podcast&e=nx-s1-6051569&p=510282&d=1209&size=19355316",
+  "secs": 1209,
+  "story_id": "nx-s1-6051569",
+  "summary": "In Elsinore , Andrew Scott plays the actor Ian Charleson, who in the late 1980’s tackled the role of a lifetime — Hamlet — while gravely ill from the AIDS virus.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "ab26b520-23c6-45bd-b3cf-2d013a179fc7": {
+  "id": "ab26b520-23c6-45bd-b3cf-2d013a179fc7",
+  "show": "It's Been a Minute",
+  "date": "2026-11-30T08:00:00Z",
+  "title": "The modern experience of hair loss",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6039237/the-modern-experience-of-hair-loss",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/eed582af-e82a-4932-9bae-6e9905df1336/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=eed582af-e82a-4932-9bae-6e9905df1336&feed=eQwWJH5j&t=podcast&e=nx-s1-6039237&p=510317&d=1900&size=30413262",
+  "secs": 1900,
+  "story_id": "nx-s1-6039237",
+  "summary": "Balding is often a natural process.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "80ce8c76-0f6f-4ba4-a377-300bd1c1828d": {
+  "id": "80ce8c76-0f6f-4ba4-a377-300bd1c1828d",
+  "show": "Life Kit",
+  "date": "2026-11-30T08:00:04Z",
+  "title": "Your path out of credit card debt",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6054162/your-path-out-of-credit-card-debt",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/4599b468-98b3-459b-bf1f-10e0cd7d5a76/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=4599b468-98b3-459b-bf1f-10e0cd7d5a76&feed=XkY2SBZJ&t=podcast&e=nx-s1-6054162&p=510338&d=1007&size=16114878",
+  "secs": 1007,
+  "story_id": "nx-s1-6054162",
+  "summary": "Credit card debt can make you feel stressed, ashamed and lonely.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3d42a18a-901e-42ec-b027-93fb93877df7": {
+  "id": "3d42a18a-901e-42ec-b027-93fb93877df7",
+  "show": "Book of the Day",
+  "date": "2026-11-30T08:00:00Z",
+  "title": "Marlon James' novel 'The Disappearers' chronicles the aftermath of a violent attack",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6057291/nprs-book-of-the-day-marlon-james-the-disappearers-encore",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/f93da065-4314-45fa-9801-ca4e99d11d2d/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=f93da065-4314-45fa-9801-ca4e99d11d2d&feed=tZrJMl4P&t=podcast&e=nx-s1-6057291&p=510364&d=535&size=8575313",
+  "secs": 535,
+  "story_id": "nx-s1-6057291",
+  "summary": "In 1988, a group of gay men gathered in Kingston, Jamaica to put on a play.",
+  "topics": [
+   "Culture"
   ],
   "tagged_by": "keywords"
  }
