@@ -1,152 +1,4 @@
 {
- "cbd42230-bf5b-4b07-a569-e8a54cb6b037": {
-  "id": "cbd42230-bf5b-4b07-a569-e8a54cb6b037",
-  "show": "Consider This",
-  "date": "2026-11-22T20:45:37Z",
-  "title": "Villagers say they, not Jared Kushner, own land earmarked for luxury resort",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6050277/villagers-say-they-not-jared-kushner-own-land-earmarked-for-luxury-resort",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/24ced488-3d11-41f5-81a1-1548c9ebc663/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=24ced488-3d11-41f5-81a1-1548c9ebc663&feed=4XF9Dp_o&t=podcast&e=nx-s1-6050277&p=510355&d=786&size=12577689",
-  "secs": 786,
-  "story_id": "nx-s1-6050277",
-  "summary": "President Trump's son-in-law Jared Kushner has plans to build a luxury resort on the Albanian coast.",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6034981/some-kids-movies-are-even-better-when-you-see-them-as-an-adult": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6034981/some-kids-movies-are-even-better-when-you-see-them-as-an-adult",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:42:31Z",
-  "title": "Some kids movies are even better when you see them as an adult",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6034981/some-kids-movies-are-even-better-when-you-see-them-as-an-adult",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6034981",
-  "summary": "Kids movies often hold riches that only adults can appreciate.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6043839/lael-neale-brings-1980s-omnichord-back-to-life-on-new-album-as-killers-do": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6043839/lael-neale-brings-1980s-omnichord-back-to-life-on-new-album-as-killers-do",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:42:29Z",
-  "title": "Lael Neale brings 1980's omnichord back to life on new album, 'As Killers Do'",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6043839/lael-neale-brings-1980s-omnichord-back-to-life-on-new-album-as-killers-do",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6043839",
-  "summary": "NPR's Rob Schmitz speaks with Lael Neale about her new album, As Killers Do.",
-  "topics": [
-   "Tech & AI",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6037724/how-rivals-ted-kennedy-and-mitt-romney-united-on-health-care": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6037724/how-rivals-ted-kennedy-and-mitt-romney-united-on-health-care",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:42:28Z",
-  "title": "How rivals Ted Kennedy and Mitt Romney united on health care",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6037724/how-rivals-ted-kennedy-and-mitt-romney-united-on-health-care",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6037724",
-  "summary": "NPR's Rob Schmitz speaks with Ian Coss, host of the The Big Dig Season 4: Mitt & Ted, a healthcare story , about how political foes joined together to pass landmark health care legislation.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6050248/what-its-like-at-a-climate-conference-as-talks-collapse": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6050248/what-its-like-at-a-climate-conference-as-talks-collapse",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:40:23Z",
-  "title": "What it's like at a climate conference as talks collapse",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6050248/what-its-like-at-a-climate-conference-as-talks-collapse",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6050248",
-  "summary": "After two weeks of negotiations, international climate talks fail to reach an agreement.",
-  "topics": [
-   "World",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6050236/ukraine-war-spilling-into-nato-territory": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6050236/ukraine-war-spilling-into-nato-territory",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:40:22Z",
-  "title": "Ukraine war spilling into NATO territory",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6050236/ukraine-war-spilling-into-nato-territory",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6050236",
-  "summary": "The war between Russia and Ukraine once again creeps onto European territory – from attacks on ships to missiles in Poland and fresh allegations of Russian operations inside Denmark.",
-  "topics": [
-   "World",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6048751/rising-costs-leave-consumers-looking-for-thanksgiving-bargains": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6048751/rising-costs-leave-consumers-looking-for-thanksgiving-bargains",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:40:20Z",
-  "title": "Rising costs leave consumers looking for Thanksgiving bargains",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6048751/rising-costs-leave-consumers-looking-for-thanksgiving-bargains",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6048751",
-  "summary": "It's Thanksgiving week and you may have seen that turkey and gravy are more expensive.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6038939/philly-festival-goers-say-pickles-are-a-real-big-dill": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6038939/philly-festival-goers-say-pickles-are-a-real-big-dill",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:40:19Z",
-  "title": "Philly festival-goers say pickles are a real big dill",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6038939/philly-festival-goers-say-pickles-are-a-real-big-dill",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6038939",
-  "summary": "Influencer and pickle enthusiast Dan Pancoast gives a first hand account of the festivities at the \"The Big Dill\" festival in Philadelphia.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/22/nx-s1-6012022/luxury-development-planned-on-land-some-albanians-say-is-theirs-not-jared-kushners": {
-  "id": "https://www.npr.org/2026/11/22/nx-s1-6012022/luxury-development-planned-on-land-some-albanians-say-is-theirs-not-jared-kushners",
-  "show": "All Things Considered",
-  "date": "2026-11-22T22:39:47Z",
-  "title": "Luxury development planned on land some Albanians say is theirs, not Jared Kushner's",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/22/nx-s1-6012022/luxury-development-planned-on-land-some-albanians-say-is-theirs-not-jared-kushners",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6012022",
-  "summary": "A company working for President Trump's son-in-law Jared Kushner purchased 300 acres of Albanian land for more than $130 million in April.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
  "1a53cf9b-907d-4fd7-baa7-7fff7ef5210d": {
   "id": "1a53cf9b-907d-4fd7-baa7-7fff7ef5210d",
   "show": "Short Wave",
@@ -3245,6 +3097,440 @@
   "summary": "In 1988, a group of gay men gathered in Kingston, Jamaica to put on a play.",
   "topics": [
    "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
+  "show": "Morning Edition",
+  "date": "2026-11-30T11:52:42Z",
+  "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6055616",
+  "summary": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
+  "topics": [
+   "Politics",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6057206/congress-returns-to-d-c-with-government-funding-and-nvidia-hearing-on-its-agenda": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6057206/congress-returns-to-d-c-with-government-funding-and-nvidia-hearing-on-its-agenda",
+  "show": "Morning Edition",
+  "date": "2026-11-30T11:52:36Z",
+  "title": "Congress returns to D.C. with government funding and Nvidia hearing on its agenda",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6057206/congress-returns-to-d-c-with-government-funding-and-nvidia-hearing-on-its-agenda",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6057206",
+  "summary": "Congress returns to work this week with a big agenda that includes government funding and hearings with Nvidia CEO Jensen Huang over his ties to someone connected with Chinese intelligence.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6053100/russia-wants-to-return-to-international-competition-some-countries-are-pushing-back": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6053100/russia-wants-to-return-to-international-competition-some-countries-are-pushing-back",
+  "show": "Morning Edition",
+  "date": "2026-11-30T11:52:31Z",
+  "title": "Russia wants to return to international competition. Some countries are pushing back",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6053100/russia-wants-to-return-to-international-competition-some-countries-are-pushing-back",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6053100",
+  "summary": "Russia is pushing for its athletes to return to full international sports competition this winter.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+  "show": "Morning Edition",
+  "date": "2026-11-30T10:00:00Z",
+  "title": "A simple sleep hack could improve your health",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6048723",
+  "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
+  "topics": [
+   "Culture",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+  "show": "Morning Edition",
+  "date": "2026-11-30T10:00:00Z",
+  "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6051040",
+  "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday.",
+  "topics": [
+   "World",
+   "Science & health",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+  "show": "Morning Edition",
+  "date": "2026-11-30T09:39:27Z",
+  "title": "Morning news brief",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6051584",
+  "summary": "Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6036800/isabel-allende-archive-new-york-public-library": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6036800/isabel-allende-archive-new-york-public-library",
+  "show": "Morning Edition",
+  "date": "2026-11-30T09:38:44Z",
+  "title": "Author Isabel Allende's archive is coming to the New York Public Library",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6036800/isabel-allende-archive-new-york-public-library",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6036800",
+  "summary": "The New York Public Library has acquired the archive of author Isabel Allende.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge",
+  "show": "Morning Edition",
+  "date": "2026-11-30T09:38:34Z",
+  "title": "Fort Hood shooter seeks to delay execution with last-minute legal challenge",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6057149",
+  "summary": "Nidal Hasan, the former Army psychiatrist who killed 13 people in a mass shooting at Fort Hood in 2009, argues in a District Court Monday for his execution to be postponed.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
+  "show": "Morning Edition",
+  "date": "2026-11-30T09:38:29Z",
+  "title": "San Francisco officials want to make life more affordable for residents amid AI boom",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6019616",
+  "summary": "As the AI boom draws more people to San Francisco and raises the price of rent, local leaders are trying to roll out new policies that make life more affordable for families.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6055557/top-shanghai-official-is-latest-target-of-xi-jinpings-anti-corruption-campaign": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6055557/top-shanghai-official-is-latest-target-of-xi-jinpings-anti-corruption-campaign",
+  "show": "Morning Edition",
+  "date": "2026-11-30T09:38:15Z",
+  "title": "Top Shanghai official is latest target of Xi Jinping's anti-corruption campaign",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6055557/top-shanghai-official-is-latest-target-of-xi-jinpings-anti-corruption-campaign",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6055557",
+  "summary": "A surprise corruption investigation targets Shanghai's top official, widening Chinese leader Xi Jinping's sweeping anti-corruption campaign ahead of next year's Communist Party Congress.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:47:20Z",
+  "title": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6058085",
+  "summary": "The man convicted of the 2009 Fort Hood shooting has gone to court in a last-minute bid to stop his execution by U.S.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:41:03Z",
+  "title": "School districts look to close public schools amid declining enrollment",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6045761",
+  "summary": "Tucson is a microcosm of the national wave of public school closures across the country due to falling birthrates, vouchers and aggressive immigration enforcement.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:33:13Z",
+  "title": "Researchers use seabirds as spies to learn how many are being killed by fishing boats",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6053180",
+  "summary": "Fishing vessels attract a lot of attention from seabirds looking for a meal.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6034584/the-percentage-of-jobs-held-by-men-has-been-falling-whats-going-on": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6034584/the-percentage-of-jobs-held-by-men-has-been-falling-whats-going-on",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:20:19Z",
+  "title": "The percentage of jobs held by men has been falling. What's going on?",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6034584/the-percentage-of-jobs-held-by-men-has-been-falling-whats-going-on",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6034584",
+  "summary": "For decades, men have held most of the jobs in the U.S.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6057275/former-philippine-president-rodrigo-duterte-faces-trial-at-the-hague": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6057275/former-philippine-president-rodrigo-duterte-faces-trial-at-the-hague",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:16:39Z",
+  "title": "Former Philippine President Rodrigo Duterte faces trial at The Hague",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6057275/former-philippine-president-rodrigo-duterte-faces-trial-at-the-hague",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6057275",
+  "summary": "In a first for Asia, ex-Philippine President Rodrigo Duterte faces trial at the International Criminal Court in The Hague, as supporters rally for his release and victims' families demand justice.",
+  "topics": [
+   "World",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6058077/the-latest-from-the-board-of-peace-trumps-group-to-oversee-ceasefire-in-gaza": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6058077/the-latest-from-the-board-of-peace-trumps-group-to-oversee-ceasefire-in-gaza",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:15:35Z",
+  "title": "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6058077/the-latest-from-the-board-of-peace-trumps-group-to-oversee-ceasefire-in-gaza",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6058077",
+  "summary": "A year into a ceasefire in Gaza, President Trump's Board of Peace is still trying to get an international stabilization force in and disarm Hamas.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:05:14Z",
+  "title": "The future of abortion policy in Texas",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6039271",
+  "summary": "Democrats in Texas won races for governor, attorney general and a U.S.",
+  "topics": [
+   "Politics",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:03:36Z",
+  "title": "How to stay safe against deceptive marketing, according to an expert",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6058083",
+  "summary": "NPR's Sacha Pfeiffer speaks with Bonnie Patten, executive director of Truth in Advertising, on one of the biggest online shopping days of the year.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6026500/some-older-players-are-opting-for-walking-soccer-to-avoid-injury": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6026500/some-older-players-are-opting-for-walking-soccer-to-avoid-injury",
+  "show": "All Things Considered",
+  "date": "2026-11-30T23:01:14Z",
+  "title": "Some older players are opting for \"walking soccer\" to avoid injury",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6026500/some-older-players-are-opting-for-walking-soccer-to-avoid-injury",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6026500",
+  "summary": "Walking soccer is low-impact version of the game, in which the players speed walk and the ball mostly stays close to the ground.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/11/30/nx-s1-6050956/vaccines-to-fight-ebola-are-now-being-tested-in-the-democratic-republic-of-congo": {
+  "id": "https://www.npr.org/2026/11/30/nx-s1-6050956/vaccines-to-fight-ebola-are-now-being-tested-in-the-democratic-republic-of-congo",
+  "show": "All Things Considered",
+  "date": "2026-11-30T22:59:59Z",
+  "title": "Vaccines to fight Ebola are now being tested in the Democratic Republic of Congo",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6050956/vaccines-to-fight-ebola-are-now-being-tested-in-the-democratic-republic-of-congo",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6050956",
+  "summary": "New vaccines designed to target the kind of Ebola spreading in DRC begin Monday, just six months after the outbreak was declared.",
+  "topics": [
+   "Politics",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "73a84d2f-2ac0-492d-9669-1cf17b93f04d": {
+  "id": "73a84d2f-2ac0-492d-9669-1cf17b93f04d",
+  "show": "Up First",
+  "date": "2026-11-30T10:44:53Z",
+  "title": "Congress' Busy Week Ahead, Conservatives Win Spain Election, Record Holiday Spending",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6057832/congress-busy-week-ahead-conservatives-win-spain-election-record-holiday-spending",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/b46fb749-0710-46f4-bec9-9e5cb9ceca8d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=b46fb749-0710-46f4-bec9-9e5cb9ceca8d&feed=HMwRVgVt&t=podcast&e=nx-s1-6057832&p=510318&d=829&size=13270667",
+  "secs": 829,
+  "story_id": "nx-s1-6057832",
+  "summary": "Congress returns from Thanksgiving with less than two weeks to avoid a government shutdown, as lawmakers also weigh new restrictions on stock trading by elected officials and prepare to question Nvidi",
+  "topics": [
+   "Politics",
+   "Tech & AI",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "b0ec4e4c-191f-4889-ba28-0c53e2e78ece": {
+  "id": "b0ec4e4c-191f-4889-ba28-0c53e2e78ece",
+  "show": "Fresh Air",
+  "date": "2026-11-30T18:46:38Z",
+  "title": "Post-divorce, Chef Carla Lalli fell back in love with cooking",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6058136/post-divorce-chef-carla-lalli-fell-back-in-love-with-cooking",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/87c1b544-08b3-4901-be57-16fbd2702cf8/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=87c1b544-08b3-4901-be57-16fbd2702cf8&feed=jBsBZBHh&t=podcast&e=nx-s1-6058136&p=381444908&d=2724&size=43597806",
+  "secs": 2724,
+  "story_id": "nx-s1-6058136",
+  "summary": "What do you cook for dinner when you’re telling your kids that their parents are separating?",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "c7763b5d-2c36-4d3f-8333-f686e5820cbc": {
+  "id": "c7763b5d-2c36-4d3f-8333-f686e5820cbc",
+  "show": "Consider This",
+  "date": "2026-11-30T21:49:28Z",
+  "title": "Why one mayor is still a 'yes' on data centers",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6058229/why-one-mayor-is-still-a-yes-on-data-centers",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/87f876c2-3119-40f3-97af-6877ac21a104/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=87f876c2-3119-40f3-97af-6877ac21a104&feed=4XF9Dp_o&t=podcast&e=nx-s1-6058229&p=510355&d=480&size=7696344",
+  "secs": 480,
+  "story_id": "nx-s1-6058229",
+  "summary": "Data Centers became politically toxic in the lead up to the midterm elections.",
+  "topics": [
+   "Politics",
+   "Tech & AI",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "9a984b7f-e44c-4b4c-9e7b-dc16b394f0c7": {
+  "id": "9a984b7f-e44c-4b4c-9e7b-dc16b394f0c7",
+  "show": "NPR Politics Podcast",
+  "date": "2026-11-30T21:04:34Z",
+  "title": "Dems prepare to investigate Trump & his allies",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6057909/dems-prepare-to-investigate-trump-his-allies",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/d208db25-a678-469d-a2b0-634e84b3decf/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=d208db25-a678-469d-a2b0-634e84b3decf&feed=iDPaKWvZ&t=podcast&e=nx-s1-6057909&p=510310&d=1193&size=19094091",
+  "secs": 1193,
+  "story_id": "nx-s1-6057909",
+  "summary": "After Democrats won a resounding victory in the 2026 midterms, the incoming Democratic head of the House Oversight committee issued a simple statement to President Trump and his allies: \"Lawyer up.\" O",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "4bcfeb5a-59dd-4009-bde0-a96a57d9dfb8": {
+  "id": "4bcfeb5a-59dd-4009-bde0-a96a57d9dfb8",
+  "show": "Here & Now",
+  "date": "2026-11-30T20:18:11Z",
+  "title": "What lawmakers want to ask Jensen Huang",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6058201/what-lawmakers-want-to-ask-jensen-huang",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/0a9b2a07-f480-4e13-9859-b1d707bc4514/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=0a9b2a07-f480-4e13-9859-b1d707bc4514&feed=XciAg_Eg&t=podcast&e=nx-s1-6058201&p=510051&d=1454&size=23277069",
+  "secs": 1454,
+  "story_id": "nx-s1-6058201",
+  "summary": "Nvidia CEO Jensen Huang is set to sit down with lawmakers this week as Congress investigates whether Huang put national security at risk when he engaged in an affair with a woman U.S.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "ab2a0e5c-f762-4e37-a1c5-ad9fc1ebc94d": {
+  "id": "ab2a0e5c-f762-4e37-a1c5-ad9fc1ebc94d",
+  "show": "State of the World",
+  "date": "2026-11-30T21:29:43Z",
+  "title": "Are European voters shifting to the right?",
+  "description": null,
+  "page": "https://www.npr.org/2026/11/30/nx-s1-6058312/are-european-voters-shifting-to-the-right",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/9a36c1d3-0026-4434-b14c-2bf9b987fcbf/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=9a36c1d3-0026-4434-b14c-2bf9b987fcbf&feed=eZ65RO4U&t=podcast&e=nx-s1-6058312&p=510366&d=261&size=4188831",
+  "secs": 261,
+  "story_id": "nx-s1-6058312",
+  "summary": "In much of Europe, nationalist parties are on the rise.",
+  "topics": [
+   "Politics",
+   "World"
   ],
   "tagged_by": "keywords"
  }
