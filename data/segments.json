@@ -1,685 +1,4 @@
 {
- "1a53cf9b-907d-4fd7-baa7-7fff7ef5210d": {
-  "id": "1a53cf9b-907d-4fd7-baa7-7fff7ef5210d",
-  "show": "Short Wave",
-  "date": "2026-11-23T08:00:00Z",
-  "title": "Your favorite apple is a cloned ovary – and other apple facts",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050315/apple-orchard-harvest-ovary-clone",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/799b2c97-989d-4a8d-916f-cf393258e6b1/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=799b2c97-989d-4a8d-916f-cf393258e6b1&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050315&p=510351&d=892&size=14277529",
-  "secs": 892,
-  "story_id": "nx-s1-6050315",
-  "summary": "What’s your favorite apple?",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "48c0daf9-915f-48fd-8566-3501cb73c548": {
-  "id": "48c0daf9-915f-48fd-8566-3501cb73c548",
-  "show": "The Indicator",
-  "date": "2026-11-23T08:00:00Z",
-  "title": "How American money is changing Europe's defense strategy",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6048592/how-american-money-is-changing-europes-defense-strategy",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/684789e8-f22c-4d22-b71b-2e4288fcdc59/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=684789e8-f22c-4d22-b71b-2e4288fcdc59&feed=IFy3imsg&t=podcast&e=nx-s1-6048592&p=510325&d=548&size=8776811",
-  "secs": 548,
-  "story_id": "nx-s1-6048592",
-  "summary": "European Union countries are boosting their defense spending while billions of dollars in private American investment pour in.",
-  "topics": [
-   "World",
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "de37edfa-b5e1-47da-bee3-366b77297419": {
-  "id": "de37edfa-b5e1-47da-bee3-366b77297419",
-  "show": "It's Been a Minute",
-  "date": "2026-11-23T08:00:00Z",
-  "title": "Why the music industry feels so “fake”",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6043091/why-the-music-industry-feels-so-fake",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/b64c2a17-af2f-451b-9b1c-9aa9cc6f773f/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=b64c2a17-af2f-451b-9b1c-9aa9cc6f773f&feed=eQwWJH5j&t=podcast&e=nx-s1-6043091&p=510317&d=3290&size=52654959",
-  "secs": 3290,
-  "story_id": "nx-s1-6043091",
-  "summary": "What does “authentic” music actually sound like?",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "e5d3763d-6a83-4404-8007-293cf6cf2fc1": {
-  "id": "e5d3763d-6a83-4404-8007-293cf6cf2fc1",
-  "show": "Life Kit",
-  "date": "2026-11-23T08:05:06Z",
-  "title": "Video chatting with kids is chaos. It can be so much better",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6049553/video-chatting-with-kids-is-chaos-it-can-be-so-much-better",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/bc7f285b-9adb-4cc4-9072-245b1395540a/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=bc7f285b-9adb-4cc4-9072-245b1395540a&feed=XkY2SBZJ&t=podcast&e=nx-s1-6049553&p=510338&d=1159&size=18553295",
-  "secs": 1159,
-  "story_id": "nx-s1-6049553",
-  "summary": "Staying in touch with far-flung family members and friends is an important part of building a strong support network.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "e95cac77-b4bf-4222-9de5-d4fb745312e6": {
-  "id": "e95cac77-b4bf-4222-9de5-d4fb745312e6",
-  "show": "Book of the Day",
-  "date": "2026-11-23T08:00:00Z",
-  "title": "Rachel Maddow on why the DOJ is on the brink of collapse",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050782/nprs-book-of-the-day-rachel-maddow-department-of-fate",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/9207cb49-de46-4197-8ac3-9f93f91bbc97/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=9207cb49-de46-4197-8ac3-9f93f91bbc97&feed=tZrJMl4P&t=podcast&e=nx-s1-6050782&p=510364&d=462&size=7393741",
-  "secs": 462,
-  "story_id": "nx-s1-6050782",
-  "summary": "Rachel Maddow is out with a new book called Department of Fate , which argues the Department of Justice is the most consequential American institution and one on the brink of collapse.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6050911/nvidia-reinstates-huang": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6050911/nvidia-reinstates-huang",
-  "show": "Morning Edition",
-  "date": "2026-11-23T16:12:00Z",
-  "title": "NVIDIA REINSTATES HUANG",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050911/nvidia-reinstates-huang",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6050911",
-  "summary": "Nvidia has reinstated Jensen Huang as CEO.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6048690/from-wall-street-to-main-street-how-artificial-intelligence-is-affecting-the-economy": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6048690/from-wall-street-to-main-street-how-artificial-intelligence-is-affecting-the-economy",
-  "show": "Morning Edition",
-  "date": "2026-11-23T11:46:29Z",
-  "title": "From Wall Street to Main Street, how artificial intelligence is affecting the economy",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6048690/from-wall-street-to-main-street-how-artificial-intelligence-is-affecting-the-economy",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6048690",
-  "summary": "Artificial intelligence is sending shock waves through the stock market, as investors try to predict how their big bets will pay off.",
-  "topics": [
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6048611/chief-economist-for-moodys-analytics-on-why-anthropics-ipo-caused-market-volatility": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6048611/chief-economist-for-moodys-analytics-on-why-anthropics-ipo-caused-market-volatility",
-  "show": "Morning Edition",
-  "date": "2026-11-23T11:46:24Z",
-  "title": "Chief economist for Moody's Analytics on why Anthropic's IPO caused market volatility",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6048611/chief-economist-for-moodys-analytics-on-why-anthropics-ipo-caused-market-volatility",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6048611",
-  "summary": "NPR's Michel Martin speaks with Mark Zandi, chief economist for Moody's Analytics, about Anthropic's Wall Street debut and why it seems to have triggered recent market volatility.",
-  "topics": [
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6050268/thanksgiving-storms-threaten-travel-on-both-coasts": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6050268/thanksgiving-storms-threaten-travel-on-both-coasts",
-  "show": "Morning Edition",
-  "date": "2026-11-23T11:46:18Z",
-  "title": "Thanksgiving storms threaten travel on both coasts",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050268/thanksgiving-storms-threaten-travel-on-both-coasts",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6050268",
-  "summary": "Both coasts are going to be battered by Thanksgiving storms, just as millions travel to share the holiday with family and friends.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6027946/ian-charleson-elsinore-andrew-scott-chariots-of-fire-gandhi": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6027946/ian-charleson-elsinore-andrew-scott-chariots-of-fire-gandhi",
-  "show": "Morning Edition",
-  "date": "2026-11-23T10:00:00Z",
-  "title": "Ian Charleson played Hamlet while he was dying. Still, he was 'dazzling'",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6027946/ian-charleson-elsinore-andrew-scott-chariots-of-fire-gandhi",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6027946",
-  "summary": "The new movie Elsinore is about the late Scottish actor's critically-acclaimed performance as Hamlet while he was dying of AIDS.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6035702/kindness-kids-sesame-street-parents-survey": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6035702/kindness-kids-sesame-street-parents-survey",
-  "show": "Morning Edition",
-  "date": "2026-11-23T10:00:00Z",
-  "title": "K is for kindness, but families worry the world has less of it",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6035702/kindness-kids-sesame-street-parents-survey",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6035702",
-  "summary": "A decade after first asking families about kindness, Sesame Workshop asked parents similar questions.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6047791/mushroom-supplements-health-research": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6047791/mushroom-supplements-health-research",
-  "show": "Morning Edition",
-  "date": "2026-11-23T10:00:00Z",
-  "title": "Mushroom supplements promise health benefits. What does the science say?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6047791/mushroom-supplements-health-research",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6047791",
-  "summary": "Wellness influencers say mushroom supplements can help with your gut health, focus and immune system.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6044207/thanksgiving-meal-costs": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6044207/thanksgiving-meal-costs",
-  "show": "Morning Edition",
-  "date": "2026-11-23T10:00:00Z",
-  "title": "Let's talk turkey: Here's how Thanksgiving meal costs have changed this year",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6044207/thanksgiving-meal-costs",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6044207",
-  "summary": "Grocery costs have been on the rise, but food-price analysts say it's unclear if you'll spend more on the Thanksgiving meal this year.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6045619/morning-news-brief": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6045619/morning-news-brief",
-  "show": "Morning Edition",
-  "date": "2026-11-23T09:45:21Z",
-  "title": "Morning news brief",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6045619/morning-news-brief",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6045619",
-  "summary": "A look at how artificial intelligence is affecting the economy, NATO to meet after Russian missiles hit Poland, negotiators fail to reach a deal as COP31 comes to an end.",
-  "topics": [
-   "World",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6044259/after-midterm-losses-republicans-debate-whats-next-for-the-party": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6044259/after-midterm-losses-republicans-debate-whats-next-for-the-party",
-  "show": "Morning Edition",
-  "date": "2026-11-23T09:45:06Z",
-  "title": "After midterm losses, Republicans debate what's next for the party",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6044259/after-midterm-losses-republicans-debate-whats-next-for-the-party",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6044259",
-  "summary": "In the wake of their midterm election losses, Republicans are discussing what happened and what the future might be for their party.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6037814/invading-armies-subterfuge-and-conquest-how-fire-ant-wars-affect-ecosystems": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6037814/invading-armies-subterfuge-and-conquest-how-fire-ant-wars-affect-ecosystems",
-  "show": "All Things Considered",
-  "date": "2026-11-23T23:12:05Z",
-  "title": "Invading armies, subterfuge and conquest: How fire ant wars affect ecosystems",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6037814/invading-armies-subterfuge-and-conquest-how-fire-ant-wars-affect-ecosystems",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6037814",
-  "summary": "Ants disperse seeds, scavenge, turn soil and serve as a food source in their ecosystems.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6044656/this-seven-course-dinner-of-airline-food-featured-caviar-and-kangaroo-soup": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6044656/this-seven-course-dinner-of-airline-food-featured-caviar-and-kangaroo-soup",
-  "show": "All Things Considered",
-  "date": "2026-11-23T23:11:13Z",
-  "title": "This seven-course dinner of airline food featured caviar and kangaroo soup",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6044656/this-seven-course-dinner-of-airline-food-featured-caviar-and-kangaroo-soup",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6044656",
-  "summary": "At Seattle's Museum of Flight, 150 guests enjoyed a seven-course seated dinner of airline food through the ages.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6036731/federal-judges-in-colorado-are-fed-up-with-ice-re-arresting-the-same-immigrants": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6036731/federal-judges-in-colorado-are-fed-up-with-ice-re-arresting-the-same-immigrants",
-  "show": "All Things Considered",
-  "date": "2026-11-23T23:11:13Z",
-  "title": "Federal judges in Colorado are fed up with ICE re-arresting the same immigrants",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6036731/federal-judges-in-colorado-are-fed-up-with-ice-re-arresting-the-same-immigrants",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6036731",
-  "summary": "A federal judge in Colorado has found ICE in contempt for ignoring court orders to not immediately re-arrest detainees they've ordered released.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6051013/russian-incursions-into-nato-territory-are-increasing": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6051013/russian-incursions-into-nato-territory-are-increasing",
-  "show": "All Things Considered",
-  "date": "2026-11-23T23:08:51Z",
-  "title": "Russian incursions into NATO territory are increasing",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6051013/russian-incursions-into-nato-territory-are-increasing",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051013",
-  "summary": "NATO Secretary General Mark Rutte is seeking to reassure the alliance's eastern European members after three Russian cruise missiles landed in Poland on Friday.",
-  "topics": [
-   "World",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6047516/democratic-sweep-doubles-their-number-of-vets-in-congress": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6047516/democratic-sweep-doubles-their-number-of-vets-in-congress",
-  "show": "All Things Considered",
-  "date": "2026-11-23T23:05:18Z",
-  "title": "Democratic sweep doubles their number of vets in Congress",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6047516/democratic-sweep-doubles-their-number-of-vets-in-congress",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6047516",
-  "summary": "The incoming 120th Congress will be made up of at least 80 military veterans, including more female vets than ever.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6050936/ex-white-house-ai-advisor-weighs-in-on-national-security-as-huang-is-back-as-nvidia-ceo": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6050936/ex-white-house-ai-advisor-weighs-in-on-national-security-as-huang-is-back-as-nvidia-ceo",
-  "show": "All Things Considered",
-  "date": "2026-11-23T22:23:29Z",
-  "title": "Ex-White House AI advisor weighs in on national security as Huang is back as Nvidia CEO",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050936/ex-white-house-ai-advisor-weighs-in-on-national-security-as-huang-is-back-as-nvidia-ceo",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6050936",
-  "summary": "Nvidia CEO Jensen Huang is back in leadership after resigning recently.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6035860/npr-staffs-2026-picks-for-books-we-love": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6035860/npr-staffs-2026-picks-for-books-we-love",
-  "show": "All Things Considered",
-  "date": "2026-11-23T22:19:07Z",
-  "title": "NPR staff's 2026 picks for Books We Love",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6035860/npr-staffs-2026-picks-for-books-we-love",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6035860",
-  "summary": "NPR's annual books recommendation engine, Books We Love, is out now.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6045883/they-attended-trumps-controversial-meme-coin-dinner-it-didnt-go-well": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6045883/they-attended-trumps-controversial-meme-coin-dinner-it-didnt-go-well",
-  "show": "All Things Considered",
-  "date": "2026-11-23T22:17:59Z",
-  "title": "They attended Trump's controversial meme coin dinner. It didn't go well",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6045883/they-attended-trumps-controversial-meme-coin-dinner-it-didnt-go-well",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6045883",
-  "summary": "Trump held another meme coin dinner for top holders of his cryptocurrency — an event that has raised intense controversy.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6049124/virginia-oregon-sue-elon-musks-spacexsi-over-deepfake-nonconsensual-sexual-images": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6049124/virginia-oregon-sue-elon-musks-spacexsi-over-deepfake-nonconsensual-sexual-images",
-  "show": "All Things Considered",
-  "date": "2026-11-23T22:16:52Z",
-  "title": "Virginia, Oregon sue Elon Musk's SpaceXSI over deepfake nonconsensual sexual images",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6049124/virginia-oregon-sue-elon-musks-spacexsi-over-deepfake-nonconsensual-sexual-images",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6049124",
-  "summary": "The attorney generals of Oregon and Virginia are suing Elon Musk's AI company for allowing its users to make nonconsensual sexualized images of real people using chatbot Grok.",
-  "topics": [
-   "Tech & AI",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/23/nx-s1-6038839-e1/chicago-now-has-the-worst-traffic-in-the-u-s-heres-why": {
-  "id": "https://www.npr.org/2026/11/23/nx-s1-6038839-e1/chicago-now-has-the-worst-traffic-in-the-u-s-heres-why",
-  "show": "All Things Considered",
-  "date": "2026-11-23T22:05:12Z",
-  "title": "Chicago now has the worst traffic in the U.S. — here's why",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6038839-e1/chicago-now-has-the-worst-traffic-in-the-u-s-heres-why",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6038839-e1",
-  "summary": "Chicago takes the top ranking for traffic jams according to a pair of new analyses, and according to its many, many frustrated drivers who waste hours of their lives stuck in them.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "0bc333b2-84aa-4375-9df5-b4221e7e9eb3": {
-  "id": "0bc333b2-84aa-4375-9df5-b4221e7e9eb3",
-  "show": "Up First",
-  "date": "2026-11-23T11:01:52Z",
-  "title": "AI Impact On Economy, Russia-Ukraine War Spills Into Poland, No Deal At COP31",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050781/ai-impact-on-economy-russia-ukraine-war-spills-into-poland-no-deal-at-cop31",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5ed55f35-ad34-4ac9-9417-564dcf9d6f12/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5ed55f35-ad34-4ac9-9417-564dcf9d6f12&feed=HMwRVgVt&t=podcast&e=nx-s1-6050781&p=510318&d=831&size=13299923",
-  "secs": 831,
-  "story_id": "nx-s1-6050781",
-  "summary": "The AI boom is driving huge investment across the economy, but the buildout is also pushing up prices and adding new pressure to inflation.",
-  "topics": [
-   "World",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "f375556c-ebaa-4db6-b2cb-2d86678ecce1": {
-  "id": "f375556c-ebaa-4db6-b2cb-2d86678ecce1",
-  "show": "Fresh Air",
-  "date": "2026-11-23T18:39:58Z",
-  "title": "Jefferson Airplane guitarist Jorma Kaukonen",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050908/jefferson-airplane-guitarist-jorma-kaukonen",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/05bde6f4-e37b-4ba6-aabc-f5dad2d65be7/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=05bde6f4-e37b-4ba6-aabc-f5dad2d65be7&feed=jBsBZBHh&t=podcast&e=nx-s1-6050908&p=381444908&d=2754&size=44075115",
-  "secs": 2754,
-  "story_id": "nx-s1-6050908",
-  "summary": "Kaukonen was the lead guitar player and a founding member of Jefferson Airplane, one of the bands that defined psychedelic rock of the 1960s and served as the soundtrack for San Francisco’s summer of love.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "96dfd607-55a1-4e8b-b9c7-3b696cedeabb": {
-  "id": "96dfd607-55a1-4e8b-b9c7-3b696cedeabb",
-  "show": "Consider This",
-  "date": "2026-11-23T21:57:27Z",
-  "title": "This holiday travel season is expected to be the most costly in years",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050939/this-holiday-travel-season-is-expected-to-be-the-most-costly-in-years",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/cf9f8b63-4d92-4c87-8909-25f34efa39c1/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=cf9f8b63-4d92-4c87-8909-25f34efa39c1&feed=4XF9Dp_o&t=podcast&e=nx-s1-6050939&p=510355&d=505&size=8091733",
-  "secs": 505,
-  "story_id": "nx-s1-6050939",
-  "summary": "AAA expects 81.5 million people to travel this week for the Thanksgiving holiday.",
-  "topics": [
-   "Economy",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "6ff1f09a-8180-40cc-b5f7-f5aa10798558": {
-  "id": "6ff1f09a-8180-40cc-b5f7-f5aa10798558",
-  "show": "NPR Politics Podcast",
-  "date": "2026-11-23T20:42:45Z",
-  "title": "At Trump's behest, NVIDIA's CEO gets his job back",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6050883/at-trumps-behest-nvidias-ceo-gets-his-job-back",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/35e71cc7-9f5d-4abe-8f59-05253324224d/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=35e71cc7-9f5d-4abe-8f59-05253324224d&feed=iDPaKWvZ&t=podcast&e=nx-s1-6050883&p=510310&d=1015&size=16244445",
-  "secs": 1015,
-  "story_id": "nx-s1-6050883",
-  "summary": "Huang, who resigned after admitting to an affair with someone suspected of being a spy for China, was reinstated as NVIDIA's CEO with the backing of one powerful figure: Donald Trump.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "cfa147ca-30ba-48ac-8f05-0be30e877363": {
-  "id": "cfa147ca-30ba-48ac-8f05-0be30e877363",
-  "show": "Here & Now",
-  "date": "2026-11-23T20:07:48Z",
-  "title": "Trump called for Jensen Huang’s return. Nvidia listened",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6051042/trump-called-for-jensen-huangs-return-nvidia-listened",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/fb112a65-9578-4e8d-abf9-fb3683b4520e/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=fb112a65-9578-4e8d-abf9-fb3683b4520e&feed=XciAg_Eg&t=podcast&e=nx-s1-6051042&p=510051&d=1342&size=21472719",
-  "secs": 1342,
-  "story_id": "nx-s1-6051042",
-  "summary": "Nvidia’s board unanimously reinstated Jensen Huang as CEO after his affair with an alleged Chinese spy roiled the artificial intelligence industry.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "18c2c720-4afb-4e43-b7d3-0d8dd31710ba": {
-  "id": "18c2c720-4afb-4e43-b7d3-0d8dd31710ba",
-  "show": "State of the World",
-  "date": "2026-11-23T22:14:45Z",
-  "title": "Should Ukraine use AI in its battlefield weapons?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/23/nx-s1-6051570/should-ukraine-use-ai-in-its-battlefield-weapons",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/5cbc827e-aa41-477d-b60f-3f347d069b39/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=5cbc827e-aa41-477d-b60f-3f347d069b39&feed=eZ65RO4U&t=podcast&e=nx-s1-6051570&p=510366&d=489&size=7836778",
-  "secs": 489,
-  "story_id": "nx-s1-6051570",
-  "summary": "It has been nearly five years since Russia’s full-scale invasion of Ukraine.",
-  "topics": [
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6051045/trump-takes-credit-for-jensen-huang-returns-to-nvidia-says-its-good-for-the-economy": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6051045/trump-takes-credit-for-jensen-huang-returns-to-nvidia-says-its-good-for-the-economy",
-  "show": "Morning Edition",
-  "date": "2026-11-24T11:42:24Z",
-  "title": "Trump takes credit for Jensen Huang returns to Nvidia, says its good for the economy",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6051045/trump-takes-credit-for-jensen-huang-returns-to-nvidia-says-its-good-for-the-economy",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051045",
-  "summary": "President Trump touted the return of Jensen Huang to Nvidia's C-suite as good for the company -- and good for the United States economy.",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6051027/rep-raja-krishnamoorthi-d-ill-on-trumps-involvement-in-the-stock-market": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6051027/rep-raja-krishnamoorthi-d-ill-on-trumps-involvement-in-the-stock-market",
-  "show": "Morning Edition",
-  "date": "2026-11-24T11:42:20Z",
-  "title": "Rep. Raja Krishnamoorthi, D-Ill., on Trump's involvement in the stock market",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6051027/rep-raja-krishnamoorthi-d-ill-on-trumps-involvement-in-the-stock-market",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051027",
-  "summary": "How will a Democratic-majority Congress view President Trump's involvement in business and the stock market?",
-  "topics": [
-   "Politics",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6051547/court-lifts-administrative-stay-allowing-lead-azide-detonation-to-move-forward": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6051547/court-lifts-administrative-stay-allowing-lead-azide-detonation-to-move-forward",
-  "show": "Morning Edition",
-  "date": "2026-11-24T11:42:15Z",
-  "title": "Court lifts administrative stay, allowing lead azide detonation to move forward",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6051547/court-lifts-administrative-stay-allowing-lead-azide-detonation-to-move-forward",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051547",
-  "summary": "It's been an on-off-and-on again schedule for the Army's plan to detonate tons of unusable bomb-making material in Iowa with even President Trump weighing in on what should happen.",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6038806/colombia-water-plants-frailejons": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6038806/colombia-water-plants-frailejons",
-  "show": "Morning Edition",
-  "date": "2026-11-24T10:00:00Z",
-  "title": "Meet Colombia's fuzzy 'water guardians'",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6038806/colombia-water-plants-frailejons",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6038806",
-  "summary": "High in the Colombian Andes, a growing number of volunteers are racing to save an unusual plant that helps supply water to millions — one tiny seedling at a time.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6047113/morning-news-brief": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6047113/morning-news-brief",
-  "show": "Morning Edition",
-  "date": "2026-11-24T09:54:18Z",
-  "title": "Morning news brief",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6047113/morning-news-brief",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6047113",
-  "summary": "President Trump is taking credit for the return of his close ally Jensen Huang as Nvidia's CEO, Nvidia's stock rose after Huang was reinstated, the Russia-Ukraine war is spilling into other countries.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-5759049/bob-woodward-secrets-memoir": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-5759049/bob-woodward-secrets-memoir",
-  "show": "Morning Edition",
-  "date": "2026-11-24T09:54:13Z",
-  "title": "Bob Woodward spent a lifetime uncovering secrets. Now he's revealing his own",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-5759049/bob-woodward-secrets-memoir",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-5759049",
-  "summary": "The investigative journalist sits down with Morning Edition's Steve Inskeep to discuss his new memoir, the secrets that shaped his life and what a lifetime of chasing stories has taught him.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6051358/trump-administrations-plan-to-convert-warehouses-into-ice-facilities-face-backlash": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6051358/trump-administrations-plan-to-convert-warehouses-into-ice-facilities-face-backlash",
-  "show": "Morning Edition",
-  "date": "2026-11-24T09:53:59Z",
-  "title": "Trump administration's plan to convert warehouses into ICE facilities face backlash",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6051358/trump-administrations-plan-to-convert-warehouses-into-ice-facilities-face-backlash",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051358",
-  "summary": "The Trump administration is facing fierce backlash for its newly resurrected plans to convert warehouses into ICE detention centers",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6051054/families-of-sailors-in-the-middle-east-remain-concerned-about-their-mental-health": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6051054/families-of-sailors-in-the-middle-east-remain-concerned-about-their-mental-health",
-  "show": "Morning Edition",
-  "date": "2026-11-24T09:52:56Z",
-  "title": "Families of sailors in the Middle East remain concerned about their mental health",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6051054/families-of-sailors-in-the-middle-east-remain-concerned-about-their-mental-health",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051054",
-  "summary": "Families say U.S. sailors in the Middle East are increasingly showing signs of strain as the U.S.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6044239/this-group-of-seamstresses-mends-shirts-to-make-dressing-easier-for-cancer-patients": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6044239/this-group-of-seamstresses-mends-shirts-to-make-dressing-easier-for-cancer-patients",
-  "show": "Morning Edition",
-  "date": "2026-11-24T09:52:48Z",
-  "title": "This group of seamstresses mends shirts to make chemo easier for cancer patients",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6044239/this-group-of-seamstresses-mends-shirts-to-make-dressing-easier-for-cancer-patients",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6044239",
-  "summary": "Seamstresses in Ohio and other states are making zippered shirts for cancer patients so they can more comfortably undergo chemotherapy treatments.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/24/nx-s1-6051361/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment": {
-  "id": "https://www.npr.org/2026/11/24/nx-s1-6051361/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
-  "show": "Morning Edition",
-  "date": "2026-11-24T09:52:43Z",
-  "title": "Oil slicks in the Strait of Hormuz are harming the environment",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6051361/oil-slicks-in-the-strait-of-hormuz-are-harming-the-environment",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051361",
-  "summary": "More than 600 oil slicks threaten marine life in the Strait of Hormuz as war and tanker attacks turn vital waters into an environmental disaster.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/11/24/nx-s1-6049617/after-losing-federal-food-aid-more-people-turn-to-food-pantries-this-thanksgiving": {
   "id": "https://www.npr.org/2026/11/24/nx-s1-6049617/after-losing-federal-food-aid-more-people-turn-to-food-pantries-this-thanksgiving",
   "show": "All Things Considered",
@@ -840,24 +159,6 @@
   ],
   "tagged_by": "keywords"
  },
- "be333a95-a7a7-4061-9731-63adbdcb1393": {
-  "id": "be333a95-a7a7-4061-9731-63adbdcb1393",
-  "show": "Up First",
-  "date": "2026-11-24T11:01:14Z",
-  "title": "Trump's Push To Reinstate Huang, Market Reacts To Nvidia, Russia-Ukraine War Widening",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6052075/trumps-push-to-reinstate-huang-market-reacts-to-nvidia-russia-ukraine-war-widening",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5e7452ac-2de2-4336-8d0b-8f08ad9a0495/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5e7452ac-2de2-4336-8d0b-8f08ad9a0495&feed=HMwRVgVt&t=podcast&e=nx-s1-6052075&p=510318&d=796&size=12745709",
-  "secs": 796,
-  "story_id": "nx-s1-6052075",
-  "summary": "President Trump says he pushed Nvidia to bring Jensen Huang back as CEO, raising questions about why the White House is getting involved in who runs a private company.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
  "51527f07-4fb6-472d-b317-98a1532d21b2": {
   "id": "51527f07-4fb6-472d-b317-98a1532d21b2",
   "show": "Fresh Air",
@@ -889,40 +190,6 @@
    "Tech & AI",
    "Economy",
    "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "929f985c-ffb1-4d57-a026-ef6e375919e2": {
-  "id": "929f985c-ffb1-4d57-a026-ef6e375919e2",
-  "show": "Short Wave",
-  "date": "2026-11-24T08:00:00Z",
-  "title": "Wild turkeys are in peril again — can researchers save them?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6042518/thanksgiving-american-wild-turkey-science",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/61f84333-b405-483b-a331-15d1c2df8c7d/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=61f84333-b405-483b-a331-15d1c2df8c7d&feed=F0qJcgXZ&t=podcast&e=nx-s1-6042518&p=510351&d=901&size=14420472",
-  "secs": 901,
-  "story_id": "nx-s1-6042518",
-  "summary": "As a teen, Mike Chamberlain spent all his free time hunting turkeys.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "cbc4c13f-f631-46bc-8677-187fff50ccc0": {
-  "id": "cbc4c13f-f631-46bc-8677-187fff50ccc0",
-  "show": "The Indicator",
-  "date": "2026-11-24T08:00:07Z",
-  "title": "Is Jensen Huang too big to fail?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6051562/is-nvidias-jensen-huang-too-big-to-fail",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/847a48ee-4e48-47d5-9d3a-ae9acac40684/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=847a48ee-4e48-47d5-9d3a-ae9acac40684&feed=IFy3imsg&t=podcast&e=nx-s1-6051562&p=510325&d=569&size=9111994",
-  "secs": 569,
-  "story_id": "nx-s1-6051562",
-  "summary": "A couple of weeks ago, Jensen Huang resigned as CEO of Nvidia due to a flurry of scandals.",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Culture"
   ],
   "tagged_by": "keywords"
  },
@@ -960,22 +227,6 @@
   ],
   "tagged_by": "keywords"
  },
- "e563bc3d-1404-4539-b7d3-d3d936bd894c": {
-  "id": "e563bc3d-1404-4539-b7d3-d3d936bd894c",
-  "show": "Pop Culture Happy Hour",
-  "date": "2026-11-24T08:00:00Z",
-  "title": "Dig and What's Making Us Happy",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6050256/youll-dig-amy-poehlers-dig",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/16387654-f838-41fd-a436-2eace79e5f49/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=16387654-f838-41fd-a436-2eace79e5f49&feed=QGMNw0q1&t=podcast&e=nx-s1-6050256&p=510282&d=1472&size=23564583",
-  "secs": 1472,
-  "story_id": "nx-s1-6050256",
-  "summary": "The new Peacock comedy series Dig is a great hang.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
  "86712a8f-af1d-4610-adc1-3ca08d3d2f41": {
   "id": "86712a8f-af1d-4610-adc1-3ca08d3d2f41",
   "show": "State of the World",
@@ -989,56 +240,6 @@
   "summary": "In this episode episode we go to Albania for a story that features organized crime, allegedly stolen land, and President Trump’s daughter Ivanka and his son-in-law, Jared Kushner, who is a U.S.",
   "topics": [
    "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "8b715804-4369-486c-a289-ac5fd911a61b": {
-  "id": "8b715804-4369-486c-a289-ac5fd911a61b",
-  "show": "It's Been a Minute",
-  "date": "2026-11-24T08:00:00Z",
-  "title": "How do we care for aging parents?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6047651/how-do-we-care-for-aging-parents",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/f5380cac-c8de-411e-b44b-d114a7d98567/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=f5380cac-c8de-411e-b44b-d114a7d98567&feed=eQwWJH5j&t=podcast&e=nx-s1-6047651&p=510317&d=2220&size=35522814",
-  "secs": 2220,
-  "story_id": "nx-s1-6047651",
-  "summary": "Caring for parents that may not have cared for you is hard.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "4aaa32a6-5e69-465a-abb5-fb2a93f997da": {
-  "id": "4aaa32a6-5e69-465a-abb5-fb2a93f997da",
-  "show": "Code Switch",
-  "date": "2026-11-24T08:00:03Z",
-  "title": "What’s waiting for deportees? Inside the Haitian TPS crisis",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6040237/whats-waiting-for-deportees-inside-the-haitian-tps-crisis",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/8651b407-b353-4e2d-8c99-4bc6e6674ea6/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=8651b407-b353-4e2d-8c99-4bc6e6674ea6&feed=KTjArdE7&t=podcast&e=nx-s1-6040237&p=510312&d=2042&size=32672771",
-  "secs": 2042,
-  "story_id": "nx-s1-6040237",
-  "summary": "The Trump administration has ended temporary protected status for about a million people who had been living in the U.S.",
-  "topics": [
-   "Politics",
-   "Science & health",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "130e7b2e-bf57-423e-a663-f8f5b4df8cc5": {
-  "id": "130e7b2e-bf57-423e-a663-f8f5b4df8cc5",
-  "show": "Book of the Day",
-  "date": "2026-11-24T08:00:00Z",
-  "title": "In 'Uprising,' a woman leads an island of sex workers in Bangladesh to rebellion",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/24/nx-s1-6052076/nprs-book-of-the-day-tahmima-anam-uprising",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/d6991deb-7dcf-4589-94fc-79b84a1e4b0a/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=d6991deb-7dcf-4589-94fc-79b84a1e4b0a&feed=tZrJMl4P&t=podcast&e=nx-s1-6052076&p=510364&d=490&size=7856004",
-  "secs": 490,
-  "story_id": "nx-s1-6052076",
-  "summary": "In a new novel, a small island off the coast of Bangladesh is home to sex workers bought and sold by a ruthless madam who runs the island with an iron fist.",
-  "topics": [
-   "Tech & AI"
   ],
   "tagged_by": "keywords"
  },
@@ -3531,6 +2732,651 @@
   "topics": [
    "Politics",
    "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california",
+  "show": "Morning Edition",
+  "date": "2026-12-02T11:48:59Z",
+  "title": "Massive storm brings flooding and debris flows to Southern California",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060507",
+  "summary": "One person is presumed dead and dozens had to be rescued after a massive storm triggered dangerous flooding and debris flows in Southern California.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6060860/first-responder-discusses-heavy-rain-flooding-that-hit-southern-california": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6060860/first-responder-discusses-heavy-rain-flooding-that-hit-southern-california",
+  "show": "Morning Edition",
+  "date": "2026-12-02T11:48:32Z",
+  "title": "First responder discusses heavy rain, flooding that hit Southern California",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060860/first-responder-discusses-heavy-rain-flooding-that-hit-southern-california",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060860",
+  "summary": "NPR's Michel Martin speaks with Andrew Dowd of the Ventura County Fire Department about the massive storm that hit southern California Tuesday.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+  "show": "Morning Edition",
+  "date": "2026-12-02T10:00:00Z",
+  "title": "The U.S. faces likely population loss for first time in nation's history",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060320",
+  "summary": "The U.S. is expected to join countries like Japan, Italy and China that are grappling with sustained population loss.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+  "show": "Morning Edition",
+  "date": "2026-12-02T10:00:00Z",
+  "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6037796",
+  "summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
+  "show": "Morning Edition",
+  "date": "2026-12-02T09:44:00Z",
+  "title": "Morning news brief",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6047122",
+  "summary": "Lawmakers say Jensen Huang's closed-door testimony raises concerns about the CEO's behavior, massive storm triggers flooding in Southern California, investor Warren Buffett dies at 96.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth",
+  "show": "Morning Edition",
+  "date": "2026-12-02T09:43:56Z",
+  "title": "Pedro Pascal recalls traumatic, nomadic childhood",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-5893354",
+  "summary": "For his first solo lead role in a feature film, the Chilean-American actor plays a celebrated cellist who returns to Los Angeles while navigating a midlife crisis after two decades of travel and performance.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6060556/house-sends-legislation-that-aims-to-cut-red-tape-for-energy-projects-to-trumps-desk": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6060556/house-sends-legislation-that-aims-to-cut-red-tape-for-energy-projects-to-trumps-desk",
+  "show": "Morning Edition",
+  "date": "2026-12-02T09:43:48Z",
+  "title": "House sends legislation that aims to cut red tape for energy projects to Trump's desk",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060556/house-sends-legislation-that-aims-to-cut-red-tape-for-energy-projects-to-trumps-desk",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060556",
+  "summary": "The House of Representatives sent President Trump a sweeping piece of legislation Tuesday that overhauls the country's permitting process.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6060464/senate-democrats-select-chuck-schumer-to-serve-as-majority-leader": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6060464/senate-democrats-select-chuck-schumer-to-serve-as-majority-leader",
+  "show": "Morning Edition",
+  "date": "2026-12-02T09:43:34Z",
+  "title": "Senate Democrats select Chuck Schumer to serve as majority leader",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060464/senate-democrats-select-chuck-schumer-to-serve-as-majority-leader",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060464",
+  "summary": "Chuck Schumer defeated a challenge from Chris Van Hollen and is now on track to be the next majority leader when Democrats take back the Senate in January.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6060331/israel-likely-committed-war-crimes-in-lebanon-un-investigators-say": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6060331/israel-likely-committed-war-crimes-in-lebanon-un-investigators-say",
+  "show": "Morning Edition",
+  "date": "2026-12-02T09:43:29Z",
+  "title": "Israel likely committed war crimes in Lebanon, UN investigators say",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060331/israel-likely-committed-war-crimes-in-lebanon-un-investigators-say",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060331",
+  "summary": "UN investigation says Israel likely committed war crimes and crimes against humanity in Lebanon",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang": {
+  "id": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
+  "show": "Morning Edition",
+  "date": "2026-12-02T09:43:02Z",
+  "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060363",
+  "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6060580/los-angeles-mayor-karen-bass-talks-on-how-the-city-is-handling-rains-flood-warnings": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6060580/los-angeles-mayor-karen-bass-talks-on-how-the-city-is-handling-rains-flood-warnings",
+  "show": "All Things Considered",
+  "date": "2026-12-02T00:02:13Z",
+  "title": "Los Angeles Mayor Karen Bass talks on how the city is handling rains, flood warnings",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060580/los-angeles-mayor-karen-bass-talks-on-how-the-city-is-handling-rains-flood-warnings",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060580",
+  "summary": "NPR's Sacha Pfeiffer talks with Los Angeles mayor Karen Bass about how the city is handling torrential rains in the region.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+  "show": "All Things Considered",
+  "date": "2026-12-02T00:01:48Z",
+  "title": "Keeping a car on the road in Gaza has become an extraordinary challenge",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6057132/keeping-a-car-on-the-road-in-gaza-has-become-an-extraordinary-challenge",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6057132",
+  "summary": "After more than three years of war, keeping a car on the road in Gaza has become an extraordinary challenge and cost, with drivers turning to cooking oil for fuel and hay to keep their tires inflated.",
+  "topics": [
+   "World",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6058222/faa-head-testifies-on-capitol-hill-and-defends-agencys-50-billion-funding-request": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6058222/faa-head-testifies-on-capitol-hill-and-defends-agencys-50-billion-funding-request",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:57:31Z",
+  "title": "FAA head testifies on Capitol Hill and defends agency's $50 billion funding request",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6058222/faa-head-testifies-on-capitol-hill-and-defends-agencys-50-billion-funding-request",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6058222",
+  "summary": "The head of the FAA testified before a House committee on the state of upgrades to the nation's outdated air traffic control system.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6060146/kim-jong-un-makes-first-state-visit-to-china-by-a-north-korean-leader-in-44-years": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6060146/kim-jong-un-makes-first-state-visit-to-china-by-a-north-korean-leader-in-44-years",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:55:38Z",
+  "title": "Kim Jong Un makes first state visit to China by a North Korean leader in 44 years",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060146/kim-jong-un-makes-first-state-visit-to-china-by-a-north-korean-leader-in-44-years",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060146",
+  "summary": "Kim Jong Un is on the first state visit to China by a North Korean leader in 44 years.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6005325/new-hbo-documentary-seized-examines-the-2023-police-raid-on-a-small-kansas-newspaper": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6005325/new-hbo-documentary-seized-examines-the-2023-police-raid-on-a-small-kansas-newspaper",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:54:38Z",
+  "title": "New HBO documentary 'Seized' examines the 2023 police raid on a small Kansas newspaper",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6005325/new-hbo-documentary-seized-examines-the-2023-police-raid-on-a-small-kansas-newspaper",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6005325",
+  "summary": "NPR's Ailsa Chang speak with Seized director Sharon Liese to discuss the raid and its lasting impact on The Marion County Record and its community.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6058300/a-look-at-the-far-right-in-europe-ahead-of-consequential-2027-elections": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6058300/a-look-at-the-far-right-in-europe-ahead-of-consequential-2027-elections",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:52:18Z",
+  "title": "A look at the far right in Europe, ahead of consequential 2027 elections",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6058300/a-look-at-the-far-right-in-europe-ahead-of-consequential-2027-elections",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6058300",
+  "summary": "Sunday's elections in Spain have left the far-right party Vox with a much bigger say in how the country's run.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6058156/the-only-man-nyc-trusts-with-its-subway-tile-mosaics": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6058156/the-only-man-nyc-trusts-with-its-subway-tile-mosaics",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:51:19Z",
+  "title": "The only man NYC trusts with its subway tile mosaics",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6058156/the-only-man-nyc-trusts-with-its-subway-tile-mosaics",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6058156",
+  "summary": "The intricate tile mosaics on the walls of New York City's subway stops can only be restored or repaired by one man, in Syracuse, N.Y.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6037733/former-solicitor-general-to-defend-ban-on-ar-15s": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6037733/former-solicitor-general-to-defend-ban-on-ar-15s",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:48:59Z",
+  "title": "Former solicitor general to defend ban on AR-15s",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6037733/former-solicitor-general-to-defend-ban-on-ar-15s",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6037733",
+  "summary": "The former Solicitor General is one of the best Supreme Court advocates of her generation.",
+  "topics": [
+   "Science & health",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6060313/rain-pummels-southern-california-creating-flood-risks": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6060313/rain-pummels-southern-california-creating-flood-risks",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:48:16Z",
+  "title": "Rain pummels Southern California, creating flood risks",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060313/rain-pummels-southern-california-creating-flood-risks",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060313",
+  "summary": "Heavy rain has been pounding Los Angeles on Tuesday.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/01/nx-s1-6054013/screwworm-spreads-across-the-southwest-as-sterile-fly-shortage-complicates-response": {
+  "id": "https://www.npr.org/2026/12/01/nx-s1-6054013/screwworm-spreads-across-the-southwest-as-sterile-fly-shortage-complicates-response",
+  "show": "All Things Considered",
+  "date": "2026-12-01T23:45:18Z",
+  "title": "Screwworm spreads across the Southwest as sterile fly shortage complicates response",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6054013/screwworm-spreads-across-the-southwest-as-sterile-fly-shortage-complicates-response",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6054013",
+  "summary": "As New World screwworm spreads across Texas and the Southwest, veterinarians are on the front lines of efforts to protect livestock and pets from a parasite once eradicated from the U.S.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "96a5f9f8-01b5-4f9a-a11a-37c75dc3bdbb": {
+  "id": "96a5f9f8-01b5-4f9a-a11a-37c75dc3bdbb",
+  "show": "Up First",
+  "date": "2026-12-02T10:59:26Z",
+  "title": "Nvidia CEO Jensen Huang's Testimony, California Storm, Warren Buffet Remembered",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6061672/nvidia-ceo-jensen-huangs-testimony-california-storm-warren-buffet-remembered",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dc0357f0-db57-4417-8eac-26d443908362/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dc0357f0-db57-4417-8eac-26d443908362&feed=HMwRVgVt&t=podcast&e=nx-s1-6061672&p=510318&d=765&size=12256280",
+  "secs": 765,
+  "story_id": "nx-s1-6061672",
+  "summary": "Nvidia CEO Jensen Huang faced nearly twelve hours of questioning on Capitol Hill, as lawmakers signal their national security investigation could extend to members of the Trump administration.",
+  "topics": [
+   "Politics",
+   "Tech & AI",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "cb630fa3-247e-41ec-ba70-436b65eba404": {
+  "id": "cb630fa3-247e-41ec-ba70-436b65eba404",
+  "show": "Up First",
+  "date": "2026-12-01T10:44:43Z",
+  "title": "Senate Leadership Vote, Jensen Huang On Capitol Hill, Lawmakers Question FAA Head",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6059973/senate-leadership-vote-jensen-huang-on-capitol-hill-lawmakers-question-faa-head",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/ddabad50-7633-49ea-9489-c495e5c8cb9c/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=ddabad50-7633-49ea-9489-c495e5c8cb9c&feed=HMwRVgVt&t=podcast&e=nx-s1-6059973&p=510318&d=812&size=12996066",
+  "secs": 812,
+  "story_id": "nx-s1-6059973",
+  "summary": "Senate Democrats hold a leadership vote today as Maryland Senator Chris Van Hollen challenges longtime leader Chuck Schumer over how the party should wield its new majority.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3a4d9195-b705-43ea-9e05-222e383f7e36": {
+  "id": "3a4d9195-b705-43ea-9e05-222e383f7e36",
+  "show": "Fresh Air",
+  "date": "2026-12-01T19:24:53Z",
+  "title": "Why Scott Bessent is a “transformational\" Treasury Secretary",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060265/why-scott-bessent-is-a-transformational-treasury-secretary",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/5cd9b240-cb37-475d-8d8d-e97ce631a296/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=5cd9b240-cb37-475d-8d8d-e97ce631a296&feed=jBsBZBHh&t=podcast&e=nx-s1-6060265&p=381444908&d=2751&size=44024981",
+  "secs": 2751,
+  "story_id": "nx-s1-6060265",
+  "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Treasury Secretary Scott Bessent, who made a fortune working for billionaire George Soros before becoming MAGA.",
+  "topics": [
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "143cde4c-634b-4ffe-90ad-f495138c1363": {
+  "id": "143cde4c-634b-4ffe-90ad-f495138c1363",
+  "show": "Consider This",
+  "date": "2026-12-01T22:04:36Z",
+  "title": "A severe storm threatens Southern California",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060291/a-severe-storm-threatens-southern-california",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/fb7a986d-284e-40bb-bc59-550c2ae84620/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=fb7a986d-284e-40bb-bc59-550c2ae84620&feed=4XF9Dp_o&t=podcast&e=nx-s1-6060291&p=510355&d=472&size=7570121",
+  "secs": 472,
+  "story_id": "nx-s1-6060291",
+  "summary": "A city known for droughts and water shortages faced the opposite problem Tuesday: extreme amounts of rain.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec": {
+  "id": "8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec",
+  "show": "Short Wave",
+  "date": "2026-12-02T08:00:00Z",
+  "title": "Could we treat cancer with personalized vaccines?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=700&size=11203857",
+  "secs": 700,
+  "story_id": "nx-s1-6036788",
+  "summary": "It sounds futuristic, almost delusional: a vaccine that could cure cancer.",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "332fa5a3-0229-4472-810c-f62e94602ee5": {
+  "id": "332fa5a3-0229-4472-810c-f62e94602ee5",
+  "show": "Short Wave",
+  "date": "2026-12-01T08:00:00Z",
+  "title": "Are mushroom supplements legit?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6050957/mushroom-supplement-health-hype-science",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/edf65996-7669-4705-8a42-9eee467d22dd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=edf65996-7669-4705-8a42-9eee467d22dd&feed=F0qJcgXZ&t=podcast&e=nx-s1-6050957&p=510351&d=605&size=9690009",
+  "secs": 605,
+  "story_id": "nx-s1-6050957",
+  "summary": "Today, we sort fact from fungal fiction.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722": {
+  "id": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
+  "show": "Planet Money",
+  "date": "2026-12-02T08:00:00Z",
+  "title": "Remembering Warren Buffett’s big bet",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
+  "secs": 1268,
+  "story_id": "nx-s1-6060870",
+  "summary": "Warren Buffett has died.",
+  "topics": [
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "533a7f61-0266-4b64-a97a-7bfea32375d6": {
+  "id": "533a7f61-0266-4b64-a97a-7bfea32375d6",
+  "show": "The Indicator",
+  "date": "2026-12-02T08:00:00Z",
+  "title": "The spite acquisition that launched Warren Buffett (encore)",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060852/the-spite-acquisition-that-launched-warren-buffett-encore",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6060852&p=510325&d=541&size=8666888",
+  "secs": 541,
+  "story_id": "nx-s1-6060852",
+  "summary": "Legendary investor Warren Buffett died Tuesday at the age of 96.",
+  "topics": [
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "8484d879-11a8-4bec-a473-875ce4153269": {
+  "id": "8484d879-11a8-4bec-a473-875ce4153269",
+  "show": "The Indicator",
+  "date": "2026-12-01T08:00:00Z",
+  "title": "Data center backlash, GTA VI, and an econ teacher from Jersey",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6059392/data-center-backlash-gta-vi-and-an-econ-teacher-from-jersey",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/4d9f4b27-d336-46b9-83ac-ca3551abd33f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=4d9f4b27-d336-46b9-83ac-ca3551abd33f&feed=IFy3imsg&t=podcast&e=nx-s1-6059392&p=510325&d=599&size=9598916",
+  "secs": 599,
+  "story_id": "nx-s1-6059392",
+  "summary": "It’s time for another Indicator Quiz!",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "aa5e4f3a-00a3-48a4-9801-78bb92d286c7": {
+  "id": "aa5e4f3a-00a3-48a4-9801-78bb92d286c7",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-01T21:03:59Z",
+  "title": "How states may make voting easier",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060143/how-states-may-make-voting-easier",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/2fb716d0-d523-4b80-90d0-07675c2c1019/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=2fb716d0-d523-4b80-90d0-07675c2c1019&feed=iDPaKWvZ&t=podcast&e=nx-s1-6060143&p=510310&d=1138&size=18209689",
+  "secs": 1138,
+  "story_id": "nx-s1-6060143",
+  "summary": "The blue wave that swept Democrats into power in Congress also came ashore at the state level.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "24014b1e-fd6f-436d-923c-8f0b0c84ea15": {
+  "id": "24014b1e-fd6f-436d-923c-8f0b0c84ea15",
+  "show": "Here & Now",
+  "date": "2026-12-01T19:59:56Z",
+  "title": "How does China’s spy agency operate?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060343/how-does-chinas-spy-agency-operate",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/32c94c41-7839-4f39-a1bd-7ccd153617d0/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=32c94c41-7839-4f39-a1bd-7ccd153617d0&feed=XciAg_Eg&t=podcast&e=nx-s1-6060343&p=510051&d=1282&size=20512666",
+  "secs": 1282,
+  "story_id": "nx-s1-6060343",
+  "summary": "Alice Huang, the Chinese businesswoman who had an affair with Nvidia CEO Jensen Huang, was an executive at the Singapore-based company Megaspeed.",
+  "topics": [
+   "World",
+   "Tech & AI",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "e612c93f-8357-463e-8941-1a828682d4bd": {
+  "id": "e612c93f-8357-463e-8941-1a828682d4bd",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-12-01T08:00:00Z",
+  "title": "Winter Guide",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6058045/the-movies-and-tv-were-most-excited-about-this-winter",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/a9b4259f-4035-44a8-b70b-e12be35cbd07/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=a9b4259f-4035-44a8-b70b-e12be35cbd07&feed=QGMNw0q1&t=podcast&e=nx-s1-6058045&p=510282&d=1856&size=29706494",
+  "secs": 1856,
+  "story_id": "nx-s1-6058045",
+  "summary": "This winter, there are a number of movies and TV shows we’re excited to check out.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "8fbd43a5-81eb-4117-87ba-bef7810dc1a0": {
+  "id": "8fbd43a5-81eb-4117-87ba-bef7810dc1a0",
+  "show": "State of the World",
+  "date": "2026-12-01T23:03:40Z",
+  "title": "How Cuba is changing",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6060771/how-cuba-is-changing",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/ae456dcc-1ea0-4762-ab71-8b35a8e3b768/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=ae456dcc-1ea0-4762-ab71-8b35a8e3b768&feed=eZ65RO4U&t=podcast&e=nx-s1-6060771&p=510366&d=1075&size=17204080",
+  "secs": 1075,
+  "story_id": "nx-s1-6060771",
+  "summary": "Cuba has been ruled by the Communist Party for decades.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "0c9127f9-248b-42bf-9196-1e25bb4f1c7e": {
+  "id": "0c9127f9-248b-42bf-9196-1e25bb4f1c7e",
+  "show": "It's Been a Minute",
+  "date": "2026-12-02T08:45:23Z",
+  "title": "AI Bots are taking over your inbox",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6061677/ai-bots-are-taking-over-your-inbox",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/090e927a-dcce-403d-b8e2-63e26f88a781/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=090e927a-dcce-403d-b8e2-63e26f88a781&feed=eQwWJH5j&t=podcast&e=nx-s1-6061677&p=510317&d=1544&size=24719821",
+  "secs": 1544,
+  "story_id": "nx-s1-6061677",
+  "summary": "AI Bots are calling. What do they want?",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "e3dbe4c4-0fcd-45c2-97ed-af90b423a2c6": {
+  "id": "e3dbe4c4-0fcd-45c2-97ed-af90b423a2c6",
+  "show": "It's Been a Minute",
+  "date": "2026-12-01T08:00:00Z",
+  "title": "How to be less useful",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6054112/how-to-be-less-useful",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/3ef30e9d-10c7-43fa-9ca9-41979f17d7a5/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=3ef30e9d-10c7-43fa-9ca9-41979f17d7a5&feed=eQwWJH5j&t=podcast&e=nx-s1-6054112&p=510317&d=2335&size=37373119",
+  "secs": 2335,
+  "story_id": "nx-s1-6054112",
+  "summary": "In a world full of optimization there is an alternative.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "c4310e8d-8227-4771-a47a-2aee36f23585": {
+  "id": "c4310e8d-8227-4771-a47a-2aee36f23585",
+  "show": "Code Switch",
+  "date": "2026-12-01T08:00:02Z",
+  "title": "Not prepped for doomsday? Maybe you should be",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6048732/not-prepped-for-doomsday-maybe-you-should-be",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/21ed3e13-97e8-45f0-9201-303fcdad8611/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=21ed3e13-97e8-45f0-9201-303fcdad8611&feed=KTjArdE7&t=podcast&e=nx-s1-6048732&p=510312&d=1870&size=29920511",
+  "secs": 1870,
+  "story_id": "nx-s1-6048732",
+  "summary": "Electrical grid and tech outages, AI-supercharged cyberattacks and climate disasters have become more and more present in our lives.",
+  "topics": [
+   "Tech & AI",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "bd698d3d-5de6-4df3-8caf-dbad02a9ba19": {
+  "id": "bd698d3d-5de6-4df3-8caf-dbad02a9ba19",
+  "show": "Life Kit",
+  "date": "2026-12-02T08:00:01Z",
+  "title": "Dear Life Kit: I’m dreading dealing with my family",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060302/dear-life-kit-im-dreading-dealing-with-my-family",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/fa33f47e-3ce0-489d-8835-2ccf2c596288/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=fa33f47e-3ce0-489d-8835-2ccf2c596288&feed=XkY2SBZJ&t=podcast&e=nx-s1-6060302&p=510338&d=849&size=13589569",
+  "secs": 849,
+  "story_id": "nx-s1-6060302",
+  "summary": "In this edition of Dear Life Kit, more wisdom from our vast archives to help you figure out: -How to share important life updates with family -Visiting a partner’s family on your terms -When to set bo",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "db8578f5-da75-4884-a8df-c6784fa87f14": {
+  "id": "db8578f5-da75-4884-a8df-c6784fa87f14",
+  "show": "Book of the Day",
+  "date": "2026-12-02T08:00:00Z",
+  "title": "'The Renovation' is a novel with a surrealist take on prison structures big and small",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/02/nx-s1-6060874/nprs-book-of-the-day-kenan-orhan-the-renovation-encore",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/4a191e18-0158-4a45-8a79-f3023c70cf04/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=4a191e18-0158-4a45-8a79-f3023c70cf04&feed=tZrJMl4P&t=podcast&e=nx-s1-6060874&p=510364&d=577&size=9244884",
+  "secs": 577,
+  "story_id": "nx-s1-6060874",
+  "summary": "There are many ways that a home renovation project can become a nightmare for all involved.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "db7113d2-7e25-413d-b33b-b3afbb964c83": {
+  "id": "db7113d2-7e25-413d-b33b-b3afbb964c83",
+  "show": "Book of the Day",
+  "date": "2026-12-01T08:00:00Z",
+  "title": "In the novel 'Black Bag,' a classroom experiment invites questions about masculinity",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/01/nx-s1-6059524/nprs-book-of-the-day-luke-kennard-black-bag",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/2a16c8ea-b09c-4bcf-a607-849c3db6af4a/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=2a16c8ea-b09c-4bcf-a607-849c3db6af4a&feed=tZrJMl4P&t=podcast&e=nx-s1-6059524&p=510364&d=465&size=7453510",
+  "secs": 465,
+  "story_id": "nx-s1-6059524",
+  "summary": "The narrator in Black Bag is an unnamed and mostly unemployed actor until a professor offers him the starring role in an experiment.",
+  "topics": [
+   "Culture"
   ],
   "tagged_by": "keywords"
  }
