@@ -1,36 +1,4 @@
 {
- "https://www.npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners",
-  "show": "Morning Edition",
-  "date": "2026-11-26T11:43:47Z",
-  "title": "Trump administration proposes new tariffs on goods from major U.S. trading partners",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6054103",
-  "summary": "President Trump's new proposed tariffs are already meeting pushback from Democrats and some free trade advocates.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/26/nx-s1-6053944/sen-tim-kaine-d-va-shares-why-he-opposes-trumps-proposed-tariffs": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6053944/sen-tim-kaine-d-va-shares-why-he-opposes-trumps-proposed-tariffs",
-  "show": "Morning Edition",
-  "date": "2026-11-26T11:43:10Z",
-  "title": "Sen. Tim Kaine, D-Va., shares why he opposes Trump's proposed tariffs",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6053944/sen-tim-kaine-d-va-shares-why-he-opposes-trumps-proposed-tariffs",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6053944",
-  "summary": "NPR's A Martinez speaks with Virginia Sen.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/11/26/nx-s1-6031460/how-260-tons-of-thanksgiving-leftovers-inspired-an-american-icon-the-tv-dinner": {
   "id": "https://www.npr.org/2026/11/26/nx-s1-6031460/how-260-tons-of-thanksgiving-leftovers-inspired-an-american-icon-the-tv-dinner",
   "show": "All Things Considered",
@@ -109,186 +77,6 @@
   "summary": "Ethnomusicologist Charrise Barron's new book, The Platinum Age of Gospel , looks at a ten year period between 1993 and 2013, when new artists pushed gospel beyond the church.",
   "topics": [
    "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/26/nx-s1-6030630/a-wisconsin-mayor-makes-a-case-for-data-centers": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6030630/a-wisconsin-mayor-makes-a-case-for-data-centers",
-  "show": "All Things Considered",
-  "date": "2026-11-26T22:24:00Z",
-  "title": "A Wisconsin mayor makes a case For data centers",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6030630/a-wisconsin-mayor-makes-a-case-for-data-centers",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6030630",
-  "summary": "Most Americans do not like data centers.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/26/nx-s1-6051337/the-math-community-reacts-to-an-ai-generated-solution-to-a-century-old-math-problem": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6051337/the-math-community-reacts-to-an-ai-generated-solution-to-a-century-old-math-problem",
-  "show": "All Things Considered",
-  "date": "2026-11-26T22:13:39Z",
-  "title": "The math community reacts to an AI-generated solution to a century-old math problem",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6051337/the-math-community-reacts-to-an-ai-generated-solution-to-a-century-old-math-problem",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051337",
-  "summary": "A century's old hypothesis has been verified correct by AI.",
-  "topics": [
-   "Tech & AI",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/26/nx-s1-6044077/nprs-here-to-help-series-looks-back-at-volunteers-helping-older-americans": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6044077/nprs-here-to-help-series-looks-back-at-volunteers-helping-older-americans",
-  "show": "All Things Considered",
-  "date": "2026-11-26T22:13:36Z",
-  "title": "NPR's 'Here to Help' series looks back at volunteers helping older Americans",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6044077/nprs-here-to-help-series-looks-back-at-volunteers-helping-older-americans",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6044077",
-  "summary": "NPR's \"Here to Help\" series looks back at some volunteers featured in 2026 who focus on helping seniors in their communities.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/26/nx-s1-6010507/17-films-to-see-before-new-years-from-oscar-bait-to-blockbusters": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6010507/17-films-to-see-before-new-years-from-oscar-bait-to-blockbusters",
-  "show": "All Things Considered",
-  "date": "2026-11-26T22:05:35Z",
-  "title": "17 films to see before New Year's, from Oscar-bait to blockbusters",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6010507/17-films-to-see-before-new-years-from-oscar-bait-to-blockbusters",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6010507",
-  "summary": "a selective peek at what Hollywood has in store for the rest of the year, from awards contenders to romcoms to potential blockbusters.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/26/nx-s1-6001875/high-profile-tech-outages-show-how-vulnerable-our-tech-is-even-fridges": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6001875/high-profile-tech-outages-show-how-vulnerable-our-tech-is-even-fridges",
-  "show": "All Things Considered",
-  "date": "2026-11-26T22:05:10Z",
-  "title": "High-profile tech outages show how vulnerable our tech is — even fridges",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6001875/high-profile-tech-outages-show-how-vulnerable-our-tech-is-even-fridges",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6001875",
-  "summary": "Recent high-profile tech outages show how vulnerable our tech is.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "55da3020-b3e8-4c94-b077-85b06dd3bd39": {
-  "id": "55da3020-b3e8-4c94-b077-85b06dd3bd39",
-  "show": "Up First",
-  "date": "2026-11-26T10:46:47Z",
-  "title": "Storm Postpones Thanksgiving Day Parade, Trump's New Tariffs, Iowa Post-Detonation",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6054761/storm-postpones-thanksgiving-day-parade-trumps-new-tariffs-iowa-post-detonation",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/279fc4ff-e0a4-439a-94e6-b438da225b54/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=279fc4ff-e0a4-439a-94e6-b438da225b54&feed=HMwRVgVt&t=podcast&e=nx-s1-6054761&p=510318&d=740&size=11846261",
-  "secs": 740,
-  "story_id": "nx-s1-6054761",
-  "summary": "Powerful storms threaten to disrupt Thanksgiving travel for millions of Americans and have forced the Macy’s Thanksgiving Day Parade to be postponed for the first time in its history.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "443c7997-853d-4f01-85d7-917f04b94657": {
-  "id": "443c7997-853d-4f01-85d7-917f04b94657",
-  "show": "Consider This",
-  "date": "2026-11-26T18:58:45Z",
-  "title": "What’s the real history of the TV dinner?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6054065/whats-the-real-history-of-the-tv-dinner",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/4077ab53-dce3-4277-b58b-7bbf8a8d174d/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=4077ab53-dce3-4277-b58b-7bbf8a8d174d&feed=4XF9Dp_o&t=podcast&e=nx-s1-6054065&p=510355&d=537&size=8610003",
-  "secs": 537,
-  "story_id": "nx-s1-6054065",
-  "summary": "The company behind the first TV dinner ties its history to Thanksgiving and tons of leftover frozen turkeys.",
-  "topics": [
-   "Culture",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "8f811a95-f4c1-4c91-9649-adbd55821b10": {
-  "id": "8f811a95-f4c1-4c91-9649-adbd55821b10",
-  "show": "NPR Politics Podcast",
-  "date": "2026-11-26T17:00:00Z",
-  "title": "How Democrats could shift AI policy | Machine Gods",
-  "description": null,
-  "page": null,
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/3dd0b1d4-50e7-409f-aae6-8eab8f008e79/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=3dd0b1d4-50e7-409f-aae6-8eab8f008e79&feed=iDPaKWvZ&t=podcast&e=nx-s1-6045642&p=510310&d=1791&size=28664102",
-  "secs": 1791,
-  "story_id": "nx-s1-6045642",
-  "summary": "Did a big tech backlash swing the midterms?",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "e0ae977c-7206-4a4e-9c4d-07af48fe3587": {
-  "id": "e0ae977c-7206-4a4e-9c4d-07af48fe3587",
-  "show": "Here & Now",
-  "date": "2026-11-26T17:00:00Z",
-  "title": "Why gratitude isn't just for Thanksgiving",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6054092/why-gratitude-isnt-just-for-thanksgiving",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/bc826f39-8e2f-48f2-b629-2c64a604ecb9/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=bc826f39-8e2f-48f2-b629-2c64a604ecb9&feed=XciAg_Eg&t=podcast&e=nx-s1-6054092&p=510051&d=1767&size=28284617",
-  "secs": 1767,
-  "story_id": "nx-s1-6054092",
-  "summary": "Sharing what we're thankful for is a tradition at many Thanksgiving tables.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "7012622c-9df8-4c81-8020-31fdf079bb26": {
-  "id": "7012622c-9df8-4c81-8020-31fdf079bb26",
-  "show": "State of the World",
-  "date": "2026-11-26T19:00:00Z",
-  "title": "Why there’s oil on Persian Gulf beaches; France’s November celebration",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6054148/why-theres-oil-on-persian-gulf-beaches-frances-november-celebration",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/ff275073-5cd2-43d6-a767-3203d477ee28/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=ff275073-5cd2-43d6-a767-3203d477ee28&feed=eZ65RO4U&t=podcast&e=nx-s1-6054148&p=510366&d=460&size=7370754",
-  "secs": 460,
-  "story_id": "nx-s1-6054148",
-  "summary": "Iran’s Revolutionary Guard Corps has been attacking oil tankers in the Persian Gulf at a record pace.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/26/nx-s1-6030630/the-case-for-data-centers": {
-  "id": "https://www.npr.org/2026/11/26/nx-s1-6030630/the-case-for-data-centers",
-  "show": "All Things Considered",
-  "date": "2026-11-26T22:24:00Z",
-  "title": "The case for data centers",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/26/nx-s1-6030630/the-case-for-data-centers",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6030630",
-  "summary": "Most Americans do not like data centers.",
-  "topics": [
-   "Tech & AI"
   ],
   "tagged_by": "keywords"
  },
@@ -2878,7 +2666,7 @@
   "id": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
   "show": "Morning Edition",
   "date": "2026-12-04T09:43:48Z",
-  "title": "Number of new unemployment applications falls to lowest level since the 1960s",
+  "title": "U.S. employers cut more jobs in November than they added",
   "description": null,
   "page": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
   "audio": null,
@@ -3396,6 +3184,259 @@
   "summary": "Why do some of us feel so tired, while others seem to have endless energy?",
   "topics": [
    "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6062503/nvidia-ceo-jensen-huang-faces-barrage-of-questions-at-contentious-senate-hearing": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6062503/nvidia-ceo-jensen-huang-faces-barrage-of-questions-at-contentious-senate-hearing",
+  "show": "Morning Edition",
+  "date": "2026-12-04T11:43:55Z",
+  "title": "Nvidia CEO Jensen Huang faces barrage of questions at contentious Senate hearing",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6062503/nvidia-ceo-jensen-huang-faces-barrage-of-questions-at-contentious-senate-hearing",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6062503",
+  "summary": "Jensen Huang acknowledged for the first time that Nvidia's AI chips were smuggled to China.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+  "show": "Morning Edition",
+  "date": "2026-12-04T11:42:37Z",
+  "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6063602",
+  "summary": "Sen. Chris Van Hollen says Commerce Secretary Howard Lutnick knew about warnings of Nvidia chip smuggling to China and \"did nothing about it.\"",
+  "topics": [
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6064088/john-bolton-trumps-former-national-security-adviser-to-be-sentenced": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6064088/john-bolton-trumps-former-national-security-adviser-to-be-sentenced",
+  "show": "Morning Edition",
+  "date": "2026-12-04T11:42:29Z",
+  "title": "John Bolton, Trump's former national security adviser, to be sentenced",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6064088/john-bolton-trumps-former-national-security-adviser-to-be-sentenced",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6064088",
+  "summary": "President Trump's former national security adviser, John Bolton, will be sentenced in federal court Friday over his handling of classified documents.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+  "show": "All Things Considered",
+  "date": "2026-12-04T22:16:55Z",
+  "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6043191",
+  "summary": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight requests.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6063941/looking-back-at-a-rocky-week-for-nvidia": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6063941/looking-back-at-a-rocky-week-for-nvidia",
+  "show": "All Things Considered",
+  "date": "2026-12-04T22:15:56Z",
+  "title": "Looking back at a rocky week for NVIDIA",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6063941/looking-back-at-a-rocky-week-for-nvidia",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6063941",
+  "summary": "Kevin Roose of NPR's Machine Gods podcast recaps a week of hearings where NVIDIA CEO Jensen Huang was very publicly criticized by members of Congress.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6063579/the-grand-theft-auto-vi-soundtrack-goes-to-1-on-the-billboard-charts": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6063579/the-grand-theft-auto-vi-soundtrack-goes-to-1-on-the-billboard-charts",
+  "show": "All Things Considered",
+  "date": "2026-12-04T21:22:42Z",
+  "title": "The Grand Theft Auto VI soundtrack goes to #1 on the Billboard charts",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6063579/the-grand-theft-auto-vi-soundtrack-goes-to-1-on-the-billboard-charts",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6063579",
+  "summary": "The wildly popular video game soundtrack is the first to ever hit the top of the Billboard 200.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+  "show": "All Things Considered",
+  "date": "2026-12-04T20:55:52Z",
+  "title": "Federal court allows Kennedy Center's main building to close for renovations",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6065248",
+  "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping": {
+  "id": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+  "show": "All Things Considered",
+  "date": "2026-12-04T10:00:00Z",
+  "title": "AI agents can save you money — but this is what you have to give up",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6037745",
+  "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+  "topics": [
+   "Tech & AI",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "9cf546b2-8896-4dc9-afdb-1f38d70186cc": {
+  "id": "9cf546b2-8896-4dc9-afdb-1f38d70186cc",
+  "show": "Up First",
+  "date": "2026-12-04T10:46:34Z",
+  "title": "Senators Grill Jensen Huang, AI Threat to Encryption, Strait Of Hormuz Fighting",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6064745/senators-grill-jensen-huang-ai-threat-to-encryption-strait-of-hormuz-fighting",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d590802f-c3ff-4233-a36e-8a246b0b9cac/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=d590802f-c3ff-4233-a36e-8a246b0b9cac&feed=HMwRVgVt&t=podcast&e=nx-s1-6064745&p=510318&d=734&size=11750967",
+  "secs": 734,
+  "story_id": "nx-s1-6064745",
+  "summary": "Nvidia CEO Jensen Huang acknowledged for the first time publicly that the company’s advanced chips are being smuggled into China, drawing sharp criticism from lawmakers on both sides of the aisle.",
+  "topics": [
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "25f2f2a8-7d1e-49af-8411-7a48d75e94eb": {
+  "id": "25f2f2a8-7d1e-49af-8411-7a48d75e94eb",
+  "show": "Fresh Air",
+  "date": "2026-12-04T18:39:27Z",
+  "title": "Remembering Michael Caine",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6064019/remembering-michael-caine",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/a9634783-00f2-4fd2-a819-27d0f8eeb2ed/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=a9634783-00f2-4fd2-a819-27d0f8eeb2ed&feed=jBsBZBHh&t=podcast&e=nx-s1-6064019&p=381444908&d=2706&size=43304420",
+  "secs": 2706,
+  "story_id": "nx-s1-6064019",
+  "summary": "Beloved British actor Michael Caine died Tuesday at the age of 93.",
+  "topics": [
+   "Politics",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "42bc795b-b6f5-4a92-bd6f-232743126111": {
+  "id": "42bc795b-b6f5-4a92-bd6f-232743126111",
+  "show": "Consider This",
+  "date": "2026-12-04T21:35:25Z",
+  "title": "Patti Smith says the state of the world is ‘heartbreaking.’ She’s finding hope anyway",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6065204/patti-smith-says-the-state-of-the-world-is-heartbreaking-shes-finding-hope-anyway",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/dbb56550-2399-4e7a-ba47-f0ae77cda120/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=dbb56550-2399-4e7a-ba47-f0ae77cda120&feed=4XF9Dp_o&t=podcast&e=nx-s1-6065204&p=510355&d=570&size=9126182",
+  "secs": 570,
+  "story_id": "nx-s1-6065204",
+  "summary": "At nearly 80 years old, the multi-hyphenate Patti Smith has seemingly done it all.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "f65b7858-a4e4-4528-ba8d-b569609a792e": {
+  "id": "f65b7858-a4e4-4528-ba8d-b569609a792e",
+  "show": "The Indicator",
+  "date": "2026-12-04T15:48:34Z",
+  "title": "Is America’s creative class shrinking?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6064856/is-americas-creative-class-shrinking",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/f5eb4857-4c25-4dc6-8e06-036b7f25bde1/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=f5eb4857-4c25-4dc6-8e06-036b7f25bde1&feed=IFy3imsg&t=podcast&e=nx-s1-6064856&p=510325&d=537&size=8601687",
+  "secs": 537,
+  "story_id": "nx-s1-6064856",
+  "summary": "Is the creative class in the U.S.",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "147aca5a-c571-4a8b-b8c0-4e86395431f9": {
+  "id": "147aca5a-c571-4a8b-b8c0-4e86395431f9",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-04T21:09:44Z",
+  "title": "Senators grill Huang; SCOTUS talks about guns",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6064838/senators-grill-huang-scotus-talks-about-guns",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/b7c62f7c-6b89-44cb-a685-8a304e74e870/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=b7c62f7c-6b89-44cb-a685-8a304e74e870&feed=iDPaKWvZ&t=podcast&e=nx-s1-6064838&p=510310&d=1820&size=29135142",
+  "secs": 1820,
+  "story_id": "nx-s1-6064838",
+  "summary": "Embattled NVIDIA CEO Jensen Huang faced tough bipartisan questioning from senators this week as they continue to investigate how AI chips his company makes ended up in China and elsewhere.",
+  "topics": [
+   "World",
+   "Tech & AI",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "632a5e5d-a5d7-4196-acbb-5c38b4f24225": {
+  "id": "632a5e5d-a5d7-4196-acbb-5c38b4f24225",
+  "show": "Here & Now",
+  "date": "2026-12-04T17:08:54Z",
+  "title": "How hormone therapy can alleviate menopause symptoms",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6065206/how-hormone-therapy-can-alleviate-menopause-symptoms",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/40adf406-31aa-48a2-9246-4cdcf7a44ca1/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=40adf406-31aa-48a2-9246-4cdcf7a44ca1&feed=XciAg_Eg&t=podcast&e=nx-s1-6065206&p=510051&d=1319&size=21104498",
+  "secs": 1319,
+  "story_id": "nx-s1-6065206",
+  "summary": "The American College of Obstetricians and Gynecologists has released new guidelines recommending hormone therapy as a first-line treatment for many women experiencing menopause symptoms, including hot",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "858823a5-6534-47ed-8931-b349fc31456d": {
+  "id": "858823a5-6534-47ed-8931-b349fc31456d",
+  "show": "State of the World",
+  "date": "2026-12-04T21:39:56Z",
+  "title": "Now that Venezuela's leadership has changed, why are there still political prisoners?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/04/nx-s1-6065796/now-that-venezuelas-leadership-has-changed-why-are-there-still-political-prisoners",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/f282b971-1d18-48d8-baeb-4eef8281d438/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=f282b971-1d18-48d8-baeb-4eef8281d438&feed=eZ65RO4U&t=podcast&e=nx-s1-6065796&p=510366&d=271&size=4350582",
+  "secs": 271,
+  "story_id": "nx-s1-6065796",
+  "summary": "It’s been nearly a year since American troops removed Venezuelan dictator Nicolás Maduro.",
+  "topics": [
+   "Politics",
+   "Justice"
   ],
   "tagged_by": "keywords"
  }
