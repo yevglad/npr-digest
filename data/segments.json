@@ -1,38 +1,4 @@
 {
- "c1ab0185-8b56-4dc3-b778-b7420ac78f44": {
-  "id": "c1ab0185-8b56-4dc3-b778-b7420ac78f44",
-  "show": "Up First",
-  "date": "2026-11-28T13:44:15Z",
-  "title": "Congress Investigates NVIDIA, Schools Clash with Google, How to Store Leftovers",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/28/nx-s1-6055721/congress-investigates-nvidia-schools-clash-with-google-how-to-store-leftovers",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/05ff6b5d-36fd-41f4-aefe-0e92b0dd24d5/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=05ff6b5d-36fd-41f4-aefe-0e92b0dd24d5&feed=HMwRVgVt&t=podcast&e=nx-s1-6055721&p=510318&d=862&size=13793950",
-  "secs": 862,
-  "story_id": "nx-s1-6055721",
-  "summary": "Jensen Huang, NVIDIA's newly reinstated CEO, will be in Washington next week facing tough questions from lawmakers.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "7f8430f3-82b7-42a1-b67a-cf21134276cb": {
-  "id": "7f8430f3-82b7-42a1-b67a-cf21134276cb",
-  "show": "Fresh Air",
-  "date": "2026-11-28T10:04:59Z",
-  "title": "Best Of: Filmmaker Ava DuVernay / Jefferson Airplane guitarist Jorma Kaukonen",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/28/nx-s1-6053002/best-of-filmmaker-ava-duvernay-jefferson-airplane-guitarist-jorma-kaukonen",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/8e31c339-ae37-4c3f-b9c4-5eaf17945abb/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=8e31c339-ae37-4c3f-b9c4-5eaf17945abb&feed=jBsBZBHh&t=podcast&e=nx-s1-6053002&p=381444908&d=2902&size=46436167",
-  "secs": 2902,
-  "story_id": "nx-s1-6053002",
-  "summary": "Filmmaker Ava DuVernay’s new documentary examines the history of the 14th Amendment and the ongoing struggle over birthright citizenship and equal rights in America.",
-  "topics": [
-   "Culture",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups": {
   "id": "https://www.npr.org/2026/11/28/nx-s1-6053348/from-mispronunciation-to-malapropism-this-podcast-looks-at-common-language-mess-ups",
   "show": "All Things Considered",
@@ -3174,6 +3140,22 @@
   "summary": "With The Incredibles, The Incredibles 2, and Ratoutouille , Brad Bird has written and directed some of the most popular animated films of the past 30 years.",
   "topics": [
    "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models": {
+  "id": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+  "show": "Morning Edition",
+  "date": "2026-12-06T12:38:44Z",
+  "title": "California could be the first state to require standards for powerful AI models",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-5094150",
+  "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+  "topics": [
+   "Tech & AI"
   ],
   "tagged_by": "keywords"
  }
