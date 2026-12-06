@@ -1,68 +1,4 @@
 {
- "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood": {
-  "id": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-  "show": "All Things Considered",
-  "date": "2026-11-27T22:54:53Z",
-  "title": "Sudan's lost generation: War is stealing the childhood of millions",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6053049",
-  "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/27/nx-s1-6051369/a-postcard-from-philadelphias-wild-forested-trail-system": {
-  "id": "https://www.npr.org/2026/11/27/nx-s1-6051369/a-postcard-from-philadelphias-wild-forested-trail-system",
-  "show": "All Things Considered",
-  "date": "2026-11-27T22:53:49Z",
-  "title": "A postcard from Philadelphia's wild, forested trail system",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/27/nx-s1-6051369/a-postcard-from-philadelphias-wild-forested-trail-system",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051369",
-  "summary": "NPR's Brian Mann sends an audio postcard from a hike through Philadelphia's wild, forested trail system, which winds through dense gritty neighborhoods.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/27/nx-s1-5837917/a-new-biography-of-frank-capra-tells-the-story-of-making-its-a-wonderful-life": {
-  "id": "https://www.npr.org/2026/11/27/nx-s1-5837917/a-new-biography-of-frank-capra-tells-the-story-of-making-its-a-wonderful-life",
-  "show": "All Things Considered",
-  "date": "2026-11-27T22:52:52Z",
-  "title": "A new biography of Frank Capra tells the story of making 'It's a Wonderful Life'",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/27/nx-s1-5837917/a-new-biography-of-frank-capra-tells-the-story-of-making-its-a-wonderful-life",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-5837917",
-  "summary": "NPR's Scott Detrow speaks with Sam Wasson about his new biography of legendary director Frank Capra.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas": {
-  "id": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
-  "show": "All Things Considered",
-  "date": "2026-11-27T22:20:33Z",
-  "title": "With Abbott out, what does the future look like for data centers in Texas?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/27/nx-s1-6048749/with-abbott-out-what-does-the-future-look-like-for-data-centers-in-texas",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6048749",
-  "summary": "Texas has been one of the most welcoming states for data centers, but that might change with a new governor coming in.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
  "c1ab0185-8b56-4dc3-b778-b7420ac78f44": {
   "id": "c1ab0185-8b56-4dc3-b778-b7420ac78f44",
   "show": "Up First",
@@ -3093,6 +3029,151 @@
    "Politics",
    "Tech & AI",
    "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker": {
+  "id": "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker",
+  "show": "All Things Considered",
+  "date": "2026-12-05T23:19:11Z",
+  "title": "SNL's music director remembers saxophone legend Maceo Parker",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6062487",
+  "summary": "NPR's Felix Contreras speaks with Lenny Pickett, music director of Saturday Night Live , about one of his influences, Maceo Parker, who died this week.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/05/nx-s1-6029647/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices": {
+  "id": "https://www.npr.org/2026/12/05/nx-s1-6029647/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices",
+  "show": "All Things Considered",
+  "date": "2026-12-05T23:16:13Z",
+  "title": "Charles de Gaulle biopic is a tour de force at French box offices",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/05/nx-s1-6029647/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6029647",
+  "summary": "A sweeping historical film about Gen.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms": {
+  "id": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+  "show": "All Things Considered",
+  "date": "2026-12-05T22:48:43Z",
+  "title": "Young Nigerians going off campus and getting online as social media industry booms",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6035811",
+  "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/05/nx-s1-6049131/2026-was-a-banner-year-in-sports": {
+  "id": "https://www.npr.org/2026/12/05/nx-s1-6049131/2026-was-a-banner-year-in-sports",
+  "show": "All Things Considered",
+  "date": "2026-12-05T22:46:17Z",
+  "title": "2026 was a banner year in sports",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/05/nx-s1-6049131/2026-was-a-banner-year-in-sports",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6049131",
+  "summary": "After a banner year in sports history, NPR's Becky Sullivan breaks down the most important, and most moving, stories that defined it.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota": {
+  "id": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
+  "show": "All Things Considered",
+  "date": "2026-12-05T22:42:54Z",
+  "title": "This podcast brings you to the frontlines of Operation Metro Surge in Minnesota",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6060535",
+  "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress": {
+  "id": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
+  "show": "All Things Considered",
+  "date": "2026-12-05T22:41:20Z",
+  "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6062185",
+  "summary": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad": {
+  "id": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
+  "show": "All Things Considered",
+  "date": "2026-12-05T22:30:54Z",
+  "title": "Fort Hood shooter executed by army firing squad",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6065766",
+  "summary": "The U.S. Military has executed the Fort Hood shooter Nidal Hassan by firing squad.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "f7f2bffb-cd3d-4571-87a3-a5a69839de94": {
+  "id": "f7f2bffb-cd3d-4571-87a3-a5a69839de94",
+  "show": "Up First",
+  "date": "2026-12-06T08:00:00Z",
+  "title": "Can discipline come from a wooden paddle? These schools think so",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/06/nx-s1-6062430/can-discipline-come-from-a-wooden-paddle-these-schools-think-so",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/b09c1901-2967-4e61-8a7b-faa93ff3d043/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=b09c1901-2967-4e61-8a7b-faa93ff3d043&feed=HMwRVgVt&t=podcast&e=nx-s1-6062430&p=510318&d=1296&size=20746327",
+  "secs": 1296,
+  "story_id": "nx-s1-6062430",
+  "summary": "Fifteen states still allow the use of corporal punishment in public schools.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "98200a13-1e12-4ac9-b2e7-0af2ec24e87b": {
+  "id": "98200a13-1e12-4ac9-b2e7-0af2ec24e87b",
+  "show": "Fresh Air",
+  "date": "2026-12-06T08:04:59Z",
+  "title": "Brad Bird explains what an animation director does (NPR+)",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/06/nx-s1-6058171/brad-bird-explains-what-an-animation-director-does-npr",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/79fb830e-ffa8-469e-acca-d8e44d0f9ff8/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=79fb830e-ffa8-469e-acca-d8e44d0f9ff8&feed=jBsBZBHh&t=podcast&e=nx-s1-6058171&p=381444908&d=2254&size=36075796",
+  "secs": 2254,
+  "story_id": "nx-s1-6058171",
+  "summary": "With The Incredibles, The Incredibles 2, and Ratoutouille , Brad Bird has written and directed some of the most popular animated films of the past 30 years.",
+  "topics": [
+   "Culture"
   ],
   "tagged_by": "keywords"
  }
