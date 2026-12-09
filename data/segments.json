@@ -1,535 +1,4 @@
 {
- "d9835c70-69c1-424a-a6eb-05cbd2d7294f": {
-  "id": "d9835c70-69c1-424a-a6eb-05cbd2d7294f",
-  "show": "Short Wave",
-  "date": "2026-11-30T08:00:00Z",
-  "title": "Use your dreams to get unstuck | Your Turn",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6051336/dream-science-analysis-mind-conscious",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/affd9df9-f6a4-45a8-a1c0-3d964225a06e/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=affd9df9-f6a4-45a8-a1c0-3d964225a06e&feed=F0qJcgXZ&t=podcast&e=nx-s1-6051336&p=510351&d=2080&size=33281298",
-  "secs": 2080,
-  "story_id": "nx-s1-6051336",
-  "summary": "Recently, we’ve been listening to NPR’s newest podcast, Your Turn .",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "940a873d-26a9-4f5b-8bb9-b5949e77b969": {
-  "id": "940a873d-26a9-4f5b-8bb9-b5949e77b969",
-  "show": "The Indicator",
-  "date": "2026-11-30T08:00:00Z",
-  "title": "The Killing of an Invasive Deer",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6054930/the-killing-of-an-invasive-deer",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/1f305ee3-77ae-400c-9559-1dbdc3d43268/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=1f305ee3-77ae-400c-9559-1dbdc3d43268&feed=IFy3imsg&t=podcast&e=nx-s1-6054930&p=510325&d=513&size=8219672",
-  "secs": 513,
-  "story_id": "nx-s1-6054930",
-  "summary": "What happens when an ecological problem becomes big business?",
-  "topics": [
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "f4efb1e7-acb5-4194-8c46-c4c5706eea38": {
-  "id": "f4efb1e7-acb5-4194-8c46-c4c5706eea38",
-  "show": "Pop Culture Happy Hour",
-  "date": "2026-11-30T08:00:00Z",
-  "title": "Elsinore",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6051569/is-elsinore-andrew-scotts-best-role-that-is-the-question",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/4181898b-a737-4a4f-8b5d-3dcbb9e6906b/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=4181898b-a737-4a4f-8b5d-3dcbb9e6906b&feed=QGMNw0q1&t=podcast&e=nx-s1-6051569&p=510282&d=1209&size=19355316",
-  "secs": 1209,
-  "story_id": "nx-s1-6051569",
-  "summary": "In Elsinore , Andrew Scott plays the actor Ian Charleson, who in the late 1980’s tackled the role of a lifetime — Hamlet — while gravely ill from the AIDS virus.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "ab26b520-23c6-45bd-b3cf-2d013a179fc7": {
-  "id": "ab26b520-23c6-45bd-b3cf-2d013a179fc7",
-  "show": "It's Been a Minute",
-  "date": "2026-11-30T08:00:00Z",
-  "title": "The modern experience of hair loss",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6039237/the-modern-experience-of-hair-loss",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/eed582af-e82a-4932-9bae-6e9905df1336/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=eed582af-e82a-4932-9bae-6e9905df1336&feed=eQwWJH5j&t=podcast&e=nx-s1-6039237&p=510317&d=1900&size=30413262",
-  "secs": 1900,
-  "story_id": "nx-s1-6039237",
-  "summary": "Balding is often a natural process.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "80ce8c76-0f6f-4ba4-a377-300bd1c1828d": {
-  "id": "80ce8c76-0f6f-4ba4-a377-300bd1c1828d",
-  "show": "Life Kit",
-  "date": "2026-11-30T08:00:04Z",
-  "title": "Your path out of credit card debt",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6054162/your-path-out-of-credit-card-debt",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/4599b468-98b3-459b-bf1f-10e0cd7d5a76/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=4599b468-98b3-459b-bf1f-10e0cd7d5a76&feed=XkY2SBZJ&t=podcast&e=nx-s1-6054162&p=510338&d=1007&size=16114878",
-  "secs": 1007,
-  "story_id": "nx-s1-6054162",
-  "summary": "Credit card debt can make you feel stressed, ashamed and lonely.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "3d42a18a-901e-42ec-b027-93fb93877df7": {
-  "id": "3d42a18a-901e-42ec-b027-93fb93877df7",
-  "show": "Book of the Day",
-  "date": "2026-11-30T08:00:00Z",
-  "title": "Marlon James' novel 'The Disappearers' chronicles the aftermath of a violent attack",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6057291/nprs-book-of-the-day-marlon-james-the-disappearers-encore",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/f93da065-4314-45fa-9801-ca4e99d11d2d/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=f93da065-4314-45fa-9801-ca4e99d11d2d&feed=tZrJMl4P&t=podcast&e=nx-s1-6057291&p=510364&d=535&size=8575313",
-  "secs": 535,
-  "story_id": "nx-s1-6057291",
-  "summary": "In 1988, a group of gay men gathered in Kingston, Jamaica to put on a play.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
-  "show": "Morning Edition",
-  "date": "2026-11-30T11:52:42Z",
-  "title": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6055616",
-  "summary": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
-  "topics": [
-   "Politics",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6057206/congress-returns-to-d-c-with-government-funding-and-nvidia-hearing-on-its-agenda": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6057206/congress-returns-to-d-c-with-government-funding-and-nvidia-hearing-on-its-agenda",
-  "show": "Morning Edition",
-  "date": "2026-11-30T11:52:36Z",
-  "title": "Congress returns to D.C. with government funding and Nvidia hearing on its agenda",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6057206/congress-returns-to-d-c-with-government-funding-and-nvidia-hearing-on-its-agenda",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6057206",
-  "summary": "Congress returns to work this week with a big agenda that includes government funding and hearings with Nvidia CEO Jensen Huang over his ties to someone connected with Chinese intelligence.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6053100/russia-wants-to-return-to-international-competition-some-countries-are-pushing-back": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6053100/russia-wants-to-return-to-international-competition-some-countries-are-pushing-back",
-  "show": "Morning Edition",
-  "date": "2026-11-30T11:52:31Z",
-  "title": "Russia wants to return to international competition. Some countries are pushing back",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6053100/russia-wants-to-return-to-international-competition-some-countries-are-pushing-back",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6053100",
-  "summary": "Russia is pushing for its athletes to return to full international sports competition this winter.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
-  "show": "Morning Edition",
-  "date": "2026-11-30T10:00:00Z",
-  "title": "A simple sleep hack could improve your health",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6048723/sleep-bedtime-health",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6048723",
-  "summary": "A growing body of evidence makes a strong case that maintaining a regular sleep schedule is a powerful factor in better health.",
-  "topics": [
-   "Culture",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-  "show": "Morning Edition",
-  "date": "2026-11-30T10:00:00Z",
-  "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051040",
-  "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday.",
-  "topics": [
-   "World",
-   "Science & health",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
-  "show": "Morning Edition",
-  "date": "2026-11-30T09:39:27Z",
-  "title": "Morning news brief",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6051584/morning-news-brief",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6051584",
-  "summary": "Congress returns with budget negotiations and Nvidia hearing on its agenda, Spain's conservative party wins election, holiday spending expected to break records.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6036800/isabel-allende-archive-new-york-public-library": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6036800/isabel-allende-archive-new-york-public-library",
-  "show": "Morning Edition",
-  "date": "2026-11-30T09:38:44Z",
-  "title": "Author Isabel Allende's archive is coming to the New York Public Library",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6036800/isabel-allende-archive-new-york-public-library",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6036800",
-  "summary": "The New York Public Library has acquired the archive of author Isabel Allende.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge",
-  "show": "Morning Edition",
-  "date": "2026-11-30T09:38:34Z",
-  "title": "Fort Hood shooter seeks to delay execution with last-minute legal challenge",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6057149/fort-hood-shooter-seeks-to-delay-execution-with-last-minute-legal-challenge",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6057149",
-  "summary": "Nidal Hasan, the former Army psychiatrist who killed 13 people in a mass shooting at Fort Hood in 2009, argues in a District Court Monday for his execution to be postponed.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
-  "show": "Morning Edition",
-  "date": "2026-11-30T09:38:29Z",
-  "title": "San Francisco officials want to make life more affordable for residents amid AI boom",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6019616",
-  "summary": "As the AI boom draws more people to San Francisco and raises the price of rent, local leaders are trying to roll out new policies that make life more affordable for families.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6055557/top-shanghai-official-is-latest-target-of-xi-jinpings-anti-corruption-campaign": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6055557/top-shanghai-official-is-latest-target-of-xi-jinpings-anti-corruption-campaign",
-  "show": "Morning Edition",
-  "date": "2026-11-30T09:38:15Z",
-  "title": "Top Shanghai official is latest target of Xi Jinping's anti-corruption campaign",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6055557/top-shanghai-official-is-latest-target-of-xi-jinpings-anti-corruption-campaign",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6055557",
-  "summary": "A surprise corruption investigation targets Shanghai's top official, widening Chinese leader Xi Jinping's sweeping anti-corruption campaign ahead of next year's Communist Party Congress.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:47:20Z",
-  "title": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6058085",
-  "summary": "The man convicted of the 2009 Fort Hood shooting has gone to court in a last-minute bid to stop his execution by U.S.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:41:03Z",
-  "title": "School districts look to close public schools amid declining enrollment",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6045761/school-districts-look-to-close-public-schools-amid-declining-enrollment",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6045761",
-  "summary": "Tucson is a microcosm of the national wave of public school closures across the country due to falling birthrates, vouchers and aggressive immigration enforcement.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:33:13Z",
-  "title": "Researchers use seabirds as spies to learn how many are being killed by fishing boats",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6053180",
-  "summary": "Fishing vessels attract a lot of attention from seabirds looking for a meal.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6034584/the-percentage-of-jobs-held-by-men-has-been-falling-whats-going-on": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6034584/the-percentage-of-jobs-held-by-men-has-been-falling-whats-going-on",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:20:19Z",
-  "title": "The percentage of jobs held by men has been falling. What's going on?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6034584/the-percentage-of-jobs-held-by-men-has-been-falling-whats-going-on",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6034584",
-  "summary": "For decades, men have held most of the jobs in the U.S.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6057275/former-philippine-president-rodrigo-duterte-faces-trial-at-the-hague": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6057275/former-philippine-president-rodrigo-duterte-faces-trial-at-the-hague",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:16:39Z",
-  "title": "Former Philippine President Rodrigo Duterte faces trial at The Hague",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6057275/former-philippine-president-rodrigo-duterte-faces-trial-at-the-hague",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6057275",
-  "summary": "In a first for Asia, ex-Philippine President Rodrigo Duterte faces trial at the International Criminal Court in The Hague, as supporters rally for his release and victims' families demand justice.",
-  "topics": [
-   "World",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6058077/the-latest-from-the-board-of-peace-trumps-group-to-oversee-ceasefire-in-gaza": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6058077/the-latest-from-the-board-of-peace-trumps-group-to-oversee-ceasefire-in-gaza",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:15:35Z",
-  "title": "The latest from the Board of Peace, Trump's group to oversee ceasefire in Gaza",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6058077/the-latest-from-the-board-of-peace-trumps-group-to-oversee-ceasefire-in-gaza",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6058077",
-  "summary": "A year into a ceasefire in Gaza, President Trump's Board of Peace is still trying to get an international stabilization force in and disarm Hamas.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:05:14Z",
-  "title": "The future of abortion policy in Texas",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6039271/the-future-of-abortion-policy-in-texas",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6039271",
-  "summary": "Democrats in Texas won races for governor, attorney general and a U.S.",
-  "topics": [
-   "Politics",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:03:36Z",
-  "title": "How to stay safe against deceptive marketing, according to an expert",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6058083/how-to-stay-safe-against-deceptive-marketing-according-to-an-expert",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6058083",
-  "summary": "NPR's Sacha Pfeiffer speaks with Bonnie Patten, executive director of Truth in Advertising, on one of the biggest online shopping days of the year.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6026500/some-older-players-are-opting-for-walking-soccer-to-avoid-injury": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6026500/some-older-players-are-opting-for-walking-soccer-to-avoid-injury",
-  "show": "All Things Considered",
-  "date": "2026-11-30T23:01:14Z",
-  "title": "Some older players are opting for \"walking soccer\" to avoid injury",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6026500/some-older-players-are-opting-for-walking-soccer-to-avoid-injury",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6026500",
-  "summary": "Walking soccer is low-impact version of the game, in which the players speed walk and the ball mostly stays close to the ground.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/11/30/nx-s1-6050956/vaccines-to-fight-ebola-are-now-being-tested-in-the-democratic-republic-of-congo": {
-  "id": "https://www.npr.org/2026/11/30/nx-s1-6050956/vaccines-to-fight-ebola-are-now-being-tested-in-the-democratic-republic-of-congo",
-  "show": "All Things Considered",
-  "date": "2026-11-30T22:59:59Z",
-  "title": "Vaccines to fight Ebola are now being tested in the Democratic Republic of Congo",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6050956/vaccines-to-fight-ebola-are-now-being-tested-in-the-democratic-republic-of-congo",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6050956",
-  "summary": "New vaccines designed to target the kind of Ebola spreading in DRC begin Monday, just six months after the outbreak was declared.",
-  "topics": [
-   "Politics",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "73a84d2f-2ac0-492d-9669-1cf17b93f04d": {
-  "id": "73a84d2f-2ac0-492d-9669-1cf17b93f04d",
-  "show": "Up First",
-  "date": "2026-11-30T10:44:53Z",
-  "title": "Congress' Busy Week Ahead, Conservatives Win Spain Election, Record Holiday Spending",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6057832/congress-busy-week-ahead-conservatives-win-spain-election-record-holiday-spending",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/b46fb749-0710-46f4-bec9-9e5cb9ceca8d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=b46fb749-0710-46f4-bec9-9e5cb9ceca8d&feed=HMwRVgVt&t=podcast&e=nx-s1-6057832&p=510318&d=829&size=13270667",
-  "secs": 829,
-  "story_id": "nx-s1-6057832",
-  "summary": "Congress returns from Thanksgiving with less than two weeks to avoid a government shutdown, as lawmakers also weigh new restrictions on stock trading by elected officials and prepare to question Nvidi",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "b0ec4e4c-191f-4889-ba28-0c53e2e78ece": {
-  "id": "b0ec4e4c-191f-4889-ba28-0c53e2e78ece",
-  "show": "Fresh Air",
-  "date": "2026-11-30T18:46:38Z",
-  "title": "Post-divorce, Chef Carla Lalli fell back in love with cooking",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6058136/post-divorce-chef-carla-lalli-fell-back-in-love-with-cooking",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/87c1b544-08b3-4901-be57-16fbd2702cf8/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=87c1b544-08b3-4901-be57-16fbd2702cf8&feed=jBsBZBHh&t=podcast&e=nx-s1-6058136&p=381444908&d=2724&size=43597806",
-  "secs": 2724,
-  "story_id": "nx-s1-6058136",
-  "summary": "What do you cook for dinner when you’re telling your kids that their parents are separating?",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "c7763b5d-2c36-4d3f-8333-f686e5820cbc": {
-  "id": "c7763b5d-2c36-4d3f-8333-f686e5820cbc",
-  "show": "Consider This",
-  "date": "2026-11-30T21:49:28Z",
-  "title": "Why one mayor is still a 'yes' on data centers",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6058229/why-one-mayor-is-still-a-yes-on-data-centers",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/87f876c2-3119-40f3-97af-6877ac21a104/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=87f876c2-3119-40f3-97af-6877ac21a104&feed=4XF9Dp_o&t=podcast&e=nx-s1-6058229&p=510355&d=480&size=7696344",
-  "secs": 480,
-  "story_id": "nx-s1-6058229",
-  "summary": "Data Centers became politically toxic in the lead up to the midterm elections.",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "9a984b7f-e44c-4b4c-9e7b-dc16b394f0c7": {
-  "id": "9a984b7f-e44c-4b4c-9e7b-dc16b394f0c7",
-  "show": "NPR Politics Podcast",
-  "date": "2026-11-30T21:04:34Z",
-  "title": "Dems prepare to investigate Trump & his allies",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6057909/dems-prepare-to-investigate-trump-his-allies",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/d208db25-a678-469d-a2b0-634e84b3decf/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=d208db25-a678-469d-a2b0-634e84b3decf&feed=iDPaKWvZ&t=podcast&e=nx-s1-6057909&p=510310&d=1193&size=19094091",
-  "secs": 1193,
-  "story_id": "nx-s1-6057909",
-  "summary": "After Democrats won a resounding victory in the 2026 midterms, the incoming Democratic head of the House Oversight committee issued a simple statement to President Trump and his allies: \"Lawyer up.\" O",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "4bcfeb5a-59dd-4009-bde0-a96a57d9dfb8": {
-  "id": "4bcfeb5a-59dd-4009-bde0-a96a57d9dfb8",
-  "show": "Here & Now",
-  "date": "2026-11-30T20:18:11Z",
-  "title": "What lawmakers want to ask Jensen Huang",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6058201/what-lawmakers-want-to-ask-jensen-huang",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/0a9b2a07-f480-4e13-9859-b1d707bc4514/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=0a9b2a07-f480-4e13-9859-b1d707bc4514&feed=XciAg_Eg&t=podcast&e=nx-s1-6058201&p=510051&d=1454&size=23277069",
-  "secs": 1454,
-  "story_id": "nx-s1-6058201",
-  "summary": "Nvidia CEO Jensen Huang is set to sit down with lawmakers this week as Congress investigates whether Huang put national security at risk when he engaged in an affair with a woman U.S.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "ab2a0e5c-f762-4e37-a1c5-ad9fc1ebc94d": {
-  "id": "ab2a0e5c-f762-4e37-a1c5-ad9fc1ebc94d",
-  "show": "State of the World",
-  "date": "2026-11-30T21:29:43Z",
-  "title": "Are European voters shifting to the right?",
-  "description": null,
-  "page": "https://www.npr.org/2026/11/30/nx-s1-6058312/are-european-voters-shifting-to-the-right",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/9a36c1d3-0026-4434-b14c-2bf9b987fcbf/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=9a36c1d3-0026-4434-b14c-2bf9b987fcbf&feed=eZ65RO4U&t=podcast&e=nx-s1-6058312&p=510366&d=261&size=4188831",
-  "secs": 261,
-  "story_id": "nx-s1-6058312",
-  "summary": "In much of Europe, nationalist parties are on the rise.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california": {
   "id": "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california",
   "show": "Morning Edition",
@@ -3490,6 +2959,548 @@
   "summary": "Israeli opposition leader Gadi Eisenkot says he has secured enough support to form a new government that would end Benjamin Netanyahu’s time as prime minister.",
   "topics": [
    "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+  "show": "Morning Edition",
+  "date": "2026-12-08T13:58:43Z",
+  "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069286",
+  "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
+  "show": "Morning Edition",
+  "date": "2026-12-08T11:52:40Z",
+  "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068144",
+  "summary": "President Trump has defended plans to pay for his triumphal arch with money from a TikTok child privacy settlement, though Democrats call it illegal.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+  "show": "Morning Edition",
+  "date": "2026-12-08T11:52:35Z",
+  "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068099",
+  "summary": "The source of $300 million for Trump's Washington makeover is no longer a mystery.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
+  "show": "Morning Edition",
+  "date": "2026-12-08T11:52:28Z",
+  "title": "The merger between Tesla and SpaceX has been called off",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068287",
+  "summary": "A merger between the two tech giants would have consolidated enormous power with Elon Musk, the CEO of both.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+  "show": "Morning Edition",
+  "date": "2026-12-08T10:00:00Z",
+  "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068029",
+  "summary": "Most economists and demographers are warning that U.S.",
+  "topics": [
+   "Politics",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief",
+  "show": "Morning Edition",
+  "date": "2026-12-08T09:46:02Z",
+  "title": "Morning news brief",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6064815",
+  "summary": "Trump administration plans to use TikTok settlement to fund D.C.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068190/2-teens-face-second-degree-murder-charges-in-fatal-new-york-subway-beating": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068190/2-teens-face-second-degree-murder-charges-in-fatal-new-york-subway-beating",
+  "show": "Morning Edition",
+  "date": "2026-12-08T09:45:50Z",
+  "title": "2 teens face second-degree murder charges in fatal New York subway beating",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068190/2-teens-face-second-degree-murder-charges-in-fatal-new-york-subway-beating",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068190",
+  "summary": "A 17-year-old boy and a 13-year-old boy are facing second-degree murder charges in the fatal beating of a 42-year-old Chinese immigrant on a New York City subway platform last month.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068117/juvenile-justice-expert-discusses-fatal-new-york-subway-beating-case": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068117/juvenile-justice-expert-discusses-fatal-new-york-subway-beating-case",
+  "show": "Morning Edition",
+  "date": "2026-12-08T09:45:46Z",
+  "title": "Juvenile justice expert discusses fatal New York subway beating case",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068117/juvenile-justice-expert-discusses-fatal-new-york-subway-beating-case",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068117",
+  "summary": "NPR's Michel Martin asks juvenile justice expert Vincent Schiraldi what justice should look like in the case of three minors who allegedly beat a man to death on the New York subway.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+  "show": "Morning Edition",
+  "date": "2026-12-08T09:45:39Z",
+  "title": "Public health group releases new definition for measles-related death",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068167",
+  "summary": "A group of state epidemiologists voted Monday on a definition of measles-related deaths.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
+  "show": "Morning Edition",
+  "date": "2026-12-08T09:45:14Z",
+  "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6052466",
+  "summary": "Scientists are hunting for neutrinos deep in Lake Superior.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+  "show": "All Things Considered",
+  "date": "2026-12-08T23:15:44Z",
+  "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6061951",
+  "summary": "Before this year, Russians attacked at night with drones that were easier to intercept.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068258/hundreds-are-on-hunger-strike-in-ice-detention-centers-to-protest-conditions": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068258/hundreds-are-on-hunger-strike-in-ice-detention-centers-to-protest-conditions",
+  "show": "All Things Considered",
+  "date": "2026-12-08T22:59:51Z",
+  "title": "Hundreds are on hunger strike in ICE detention centers to protest conditions",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068258/hundreds-are-on-hunger-strike-in-ice-detention-centers-to-protest-conditions",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068258",
+  "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+  "show": "All Things Considered",
+  "date": "2026-12-08T22:56:49Z",
+  "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068032",
+  "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
+  "show": "All Things Considered",
+  "date": "2026-12-08T22:26:44Z",
+  "title": "Pentagon signals it's ready to halt aid to Ukraine as government shutdown looms",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069519",
+  "summary": "The Trump administration has been saying that if the government shuts down, countries like Ukraine would bear the brunt.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6069753/comics-creator-frank-miller-who-changed-batman-forever-has-died": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6069753/comics-creator-frank-miller-who-changed-batman-forever-has-died",
+  "show": "All Things Considered",
+  "date": "2026-12-08T22:25:41Z",
+  "title": "Comics creator Frank Miller, who changed Batman forever, has died",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069753/comics-creator-frank-miller-who-changed-batman-forever-has-died",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069753",
+  "summary": "The comic book artist and writer Frank Miller has died at 69.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
+  "show": "All Things Considered",
+  "date": "2026-12-08T22:25:29Z",
+  "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068640",
+  "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
+  "show": "All Things Considered",
+  "date": "2026-12-08T21:27:21Z",
+  "title": "Syria celebrates two years after Assad's fall",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6054883",
+  "summary": "Two years after Assad's fall, Syrians mark the anniversary with celebrations and reflection.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6069346/for-the-first-time-since-world-war-ii-a-far-right-party-will-lead-a-german-state": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6069346/for-the-first-time-since-world-war-ii-a-far-right-party-will-lead-a-german-state",
+  "show": "All Things Considered",
+  "date": "2026-12-08T21:24:31Z",
+  "title": "For the first time since World War II, a far-right party will lead a German state",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069346/for-the-first-time-since-world-war-ii-a-far-right-party-will-lead-a-german-state",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069346",
+  "summary": "For the first time since World War II, the far right is taking control in a German state.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6065542-e1/cities-put-emergency-response-structures-in-place-ahead-of-new-medicaid-rules": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6065542-e1/cities-put-emergency-response-structures-in-place-ahead-of-new-medicaid-rules",
+  "show": "All Things Considered",
+  "date": "2026-12-08T21:21:29Z",
+  "title": "Cities put emergency response structures in place ahead of new Medicaid rules",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6065542-e1/cities-put-emergency-response-structures-in-place-ahead-of-new-medicaid-rules",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6065542-e1",
+  "summary": "Boston and Portland put emergency response structures in place to deal with the rollout of Medicaid work rules on Jan.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/08/nx-s1-6068239/why-even-in-the-21st-century-everyone-still-needs-a-wife": {
+  "id": "https://www.npr.org/2026/12/08/nx-s1-6068239/why-even-in-the-21st-century-everyone-still-needs-a-wife",
+  "show": "All Things Considered",
+  "date": "2026-12-08T21:21:23Z",
+  "title": "Why even in the 21st century, everyone still needs a wife",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068239/why-even-in-the-21st-century-everyone-still-needs-a-wife",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068239",
+  "summary": "NPR's Ailsa Chang speaks to the Atlantic's Ashley Parker about her latest cover story, \"Everyone Needs a Wife.\"",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "dd45e198-1161-436c-b229-e68d51cddd5f": {
+  "id": "dd45e198-1161-436c-b229-e68d51cddd5f",
+  "show": "Up First",
+  "date": "2026-12-08T10:49:29Z",
+  "title": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069095/trump-arch-and-tiktok-settlement-scotus-arizona-voting-laws-kennedy-center-honors",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/72383fee-98ec-4aca-89ae-22e7a3fb0dc9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=72383fee-98ec-4aca-89ae-22e7a3fb0dc9&feed=HMwRVgVt&t=podcast&e=nx-s1-6069095&p=510318&d=802&size=12838497",
+  "secs": 802,
+  "story_id": "nx-s1-6069095",
+  "summary": "President Trump plans to fund his triumphal arch in Washington with $300 million from a TikTok settlement over children’s privacy, prompting legal questions and promises of congressional investigation",
+  "topics": [
+   "Politics",
+   "Tech & AI",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "bfb2eb4b-bcf3-404b-b61b-1d8fa8447a22": {
+  "id": "bfb2eb4b-bcf3-404b-b61b-1d8fa8447a22",
+  "show": "Fresh Air",
+  "date": "2026-12-08T20:36:06Z",
+  "title": "'NAZA' filmmakers expose Israeli military's killings of Gaza civilians",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069521/naza-filmmakers-expose-israeli-militarys-killings-of-gaza-civilians",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/4a8b89dc-e838-488b-830d-9aba10007a9c/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=4a8b89dc-e838-488b-830d-9aba10007a9c&feed=jBsBZBHh&t=podcast&e=nx-s1-6069521&p=381444908&d=2720&size=43528844",
+  "secs": 2720,
+  "story_id": "nx-s1-6069521",
+  "summary": "In the new documentary NAZA, Israeli soldiers give a chilling account of military attacks and surveillance in Gaza.",
+  "topics": [
+   "World",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "1bc47762-7366-4d48-aec5-2ffede0a23a3": {
+  "id": "1bc47762-7366-4d48-aec5-2ffede0a23a3",
+  "show": "Consider This",
+  "date": "2026-12-08T21:40:55Z",
+  "title": "What AOC's senate bid tells us about how much she has changed politics",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069457/what-aocs-senate-bid-tells-us-about-how-much-she-has-changed-politics",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/81eebf80-3a53-411e-8060-0a8cf249d520/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=81eebf80-3a53-411e-8060-0a8cf249d520&feed=4XF9Dp_o&t=podcast&e=nx-s1-6069457&p=510355&d=576&size=9233598",
+  "secs": 576,
+  "story_id": "nx-s1-6069457",
+  "summary": "Alexandria Ocasio-Ortez upended the idea of who gets to be in Congress.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "31553202-0c16-419f-8065-abc5c0e676e2": {
+  "id": "31553202-0c16-419f-8065-abc5c0e676e2",
+  "show": "Short Wave",
+  "date": "2026-12-08T08:00:00Z",
+  "title": "Trouble hearing in a crowd? You might have ‘hidden’ hearing loss",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/68f57f58-c411-49f2-bcd7-fe5cc5227edd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=68f57f58-c411-49f2-bcd7-fe5cc5227edd&feed=F0qJcgXZ&t=podcast&e=nx-s1-5958014&p=510351&d=789&size=12636205",
+  "secs": 789,
+  "story_id": "nx-s1-5958014",
+  "summary": "Do you struggle to hear someone in a noisy room even if they’re right next to you?",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "09df099f-de66-4f52-8afc-97dac6c11384": {
+  "id": "09df099f-de66-4f52-8afc-97dac6c11384",
+  "show": "The Indicator",
+  "date": "2026-12-08T08:00:00Z",
+  "title": "Will Anthropic and OpenAI be able to build a moat?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068274/will-anthropic-and-openai-be-able-to-build-a-moat",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/aa555475-0c8e-45a9-862c-078f3bbb0102/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=aa555475-0c8e-45a9-862c-078f3bbb0102&feed=IFy3imsg&t=podcast&e=nx-s1-6068274&p=510325&d=543&size=8703669",
+  "secs": 543,
+  "story_id": "nx-s1-6068274",
+  "summary": "AI companies are racing to become the default option for all your artificial intelligence needs.",
+  "topics": [
+   "Politics",
+   "Tech & AI",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "44586524-db18-40d3-8710-e67d8f5aec82": {
+  "id": "44586524-db18-40d3-8710-e67d8f5aec82",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-08T21:00:14Z",
+  "title": "How AOC's moves shake — and shape — the future for Democrats",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069317/how-aocs-moves-shake-and-shape-the-future-for-democrats",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/c45944ed-b135-414b-88c9-d35b6e1d5c03/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=c45944ed-b135-414b-88c9-d35b6e1d5c03&feed=iDPaKWvZ&t=podcast&e=nx-s1-6069317&p=510310&d=1264&size=20230105",
+  "secs": 1264,
+  "story_id": "nx-s1-6069317",
+  "summary": "Rep. Alexandria Ocasio-Cortez, D-N.Y., has been a leading progressive voice in the House since her 2018 election, and many in the Democratic Party's left wing wanted her to run for president in 2028.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3bf2c90d-fab6-48f1-9979-241f4ac9ae66": {
+  "id": "3bf2c90d-fab6-48f1-9979-241f4ac9ae66",
+  "show": "Here & Now",
+  "date": "2026-12-08T20:00:00Z",
+  "title": "AOC announces 2028 Senate run",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069750/aoc-announces-2028-senate-run",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/66758032-61be-4f4a-9011-71cd53346bd5/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=66758032-61be-4f4a-9011-71cd53346bd5&feed=XciAg_Eg&t=podcast&e=nx-s1-6069750&p=510051&d=978&size=15651384",
+  "secs": 978,
+  "story_id": "nx-s1-6069750",
+  "summary": "New York Rep. Alexandria Ocasio-Cortez announced on Tuesday she’s running for Senate in 2028, two days after incoming Senate Majority Leader Chuck Schumer said he wouldn’t seek a sixth term.",
+  "topics": [
+   "Politics",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d758b641-ef4f-487a-b0ab-80bc929fc003": {
+  "id": "d758b641-ef4f-487a-b0ab-80bc929fc003",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-12-08T08:00:00Z",
+  "title": "La Bola Negra",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6067958/la-bola-negra-is-epically-gorgeous",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/839b1636-4210-47cf-9f96-64a97b5714fd/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=839b1636-4210-47cf-9f96-64a97b5714fd&feed=QGMNw0q1&t=podcast&e=nx-s1-6067958&p=510282&d=1335&size=21372805",
+  "secs": 1335,
+  "story_id": "nx-s1-6067958",
+  "summary": "The Netflix film La Bola Negra has been generating a lot of buzz.",
+  "topics": [
+   "Culture",
+   "Science & health",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "0667dad6-6541-46e2-b882-c93f91d8db2c": {
+  "id": "0667dad6-6541-46e2-b882-c93f91d8db2c",
+  "show": "Throughline",
+  "date": "2026-12-08T08:10:00Z",
+  "title": "The hope for universal childcare",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068159/the-hope-for-universal-childcare",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/129ebe47-ae9c-4b58-8618-cd6a74d608d9/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=129ebe47-ae9c-4b58-8618-cd6a74d608d9&feed=gvAZ3nqF&t=podcast&e=nx-s1-6068159&p=510333&d=1421&size=22736648",
+  "secs": 1421,
+  "story_id": "nx-s1-6068159",
+  "summary": "A listener asked why childcare has become so expensive.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "6e6ca1dd-1397-4be0-ad53-8a5d39472c83": {
+  "id": "6e6ca1dd-1397-4be0-ad53-8a5d39472c83",
+  "show": "State of the World",
+  "date": "2026-12-08T22:02:55Z",
+  "title": "Syria celebrates two years since the overthrow of a dictator",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069896/syria-celebrates-two-years-since-the-overthrow-of-a-dictator",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/cd559e08-3282-4013-9fa5-a69495840e49/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=cd559e08-3282-4013-9fa5-a69495840e49&feed=eZ65RO4U&t=podcast&e=nx-s1-6069896&p=510366&d=258&size=4131988",
+  "secs": 258,
+  "story_id": "nx-s1-6069896",
+  "summary": "It has been two years since Syrian dictator Bashar al-Assad lost control of the country to opposition fighters who ?captured city after city from his forces in just 11 days.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d471bfa6-1327-47d8-adae-45f0468c3377": {
+  "id": "d471bfa6-1327-47d8-adae-45f0468c3377",
+  "show": "It's Been a Minute",
+  "date": "2026-12-08T08:00:00Z",
+  "title": "The quiet brainrot of iPad seniors",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6068137/the-quiet-brainrot-of-ipad-seniors",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/3c05b91f-7a31-4420-9b2f-db4943122031/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=3c05b91f-7a31-4420-9b2f-db4943122031&feed=eQwWJH5j&t=podcast&e=nx-s1-6068137&p=510317&d=1810&size=28971302",
+  "secs": 1810,
+  "story_id": "nx-s1-6068137",
+  "summary": "Too much screen time affects us all.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "653e164a-b7cc-49af-a72e-bf997cba28dc": {
+  "id": "653e164a-b7cc-49af-a72e-bf997cba28dc",
+  "show": "Code Switch",
+  "date": "2026-12-08T08:00:09Z",
+  "title": "He threw the sandwich. Would you convict?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6051044/he-threw-the-sandwich-would-you-convict",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/d019e454-e1f1-47a5-8b44-a7b8fb3b9e19/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=d019e454-e1f1-47a5-8b44-a7b8fb3b9e19&feed=KTjArdE7&t=podcast&e=nx-s1-6051044&p=510312&d=2147&size=34352550",
+  "secs": 2147,
+  "story_id": "nx-s1-6051044",
+  "summary": "Remember the DC Sandwich Guy?",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3d803143-c92c-4d67-99e2-1572038d92af": {
+  "id": "3d803143-c92c-4d67-99e2-1572038d92af",
+  "show": "Book of the Day",
+  "date": "2026-12-08T08:00:00Z",
+  "title": "How Edwidge Danticat's own experience shaped her National Book Award finalist 'Dèy'",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/08/nx-s1-6069089/nprs-book-of-the-day-edwidge-danticat-dey",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/b4eac65e-ef34-4d59-aa7a-461d5759497a/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=b4eac65e-ef34-4d59-aa7a-461d5759497a&feed=tZrJMl4P&t=podcast&e=nx-s1-6069089&p=510364&d=629&size=10068262",
+  "secs": 629,
+  "story_id": "nx-s1-6069089",
+  "summary": "Dèy in Haitian Creole means to mourn.",
+  "topics": [
+   "Culture"
   ],
   "tagged_by": "keywords"
  }
