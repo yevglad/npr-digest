@@ -1,287 +1,4 @@
 {
- "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california",
-  "show": "Morning Edition",
-  "date": "2026-12-02T11:48:59Z",
-  "title": "Massive storm brings flooding and debris flows to Southern California",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060507/massive-storm-brings-flooding-and-debris-flows-to-southern-california",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060507",
-  "summary": "One person is presumed dead and dozens had to be rescued after a massive storm triggered dangerous flooding and debris flows in Southern California.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060860/first-responder-discusses-heavy-rain-flooding-that-hit-southern-california": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060860/first-responder-discusses-heavy-rain-flooding-that-hit-southern-california",
-  "show": "Morning Edition",
-  "date": "2026-12-02T11:48:32Z",
-  "title": "First responder discusses heavy rain, flooding that hit Southern California",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060860/first-responder-discusses-heavy-rain-flooding-that-hit-southern-california",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060860",
-  "summary": "NPR's Michel Martin speaks with Andrew Dowd of the Ventura County Fire Department about the massive storm that hit southern California Tuesday.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
-  "show": "Morning Edition",
-  "date": "2026-12-02T10:00:00Z",
-  "title": "The U.S. faces likely population loss for first time in nation's history",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060320",
-  "summary": "The U.S. is expected to join countries like Japan, Italy and China that are grappling with sustained population loss.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-  "show": "Morning Edition",
-  "date": "2026-12-02T10:00:00Z",
-  "title": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapons bans",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6037796",
-  "summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
-  "show": "Morning Edition",
-  "date": "2026-12-02T09:44:00Z",
-  "title": "Morning news brief",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6047122",
-  "summary": "Lawmakers say Jensen Huang's closed-door testimony raises concerns about the CEO's behavior, massive storm triggers flooding in Southern California, investor Warren Buffett dies at 96.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth": {
-  "id": "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth",
-  "show": "Morning Edition",
-  "date": "2026-12-02T09:43:56Z",
-  "title": "Pedro Pascal recalls traumatic, nomadic childhood",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/01/nx-s1-5893354/pedro-pascal-film-behemoth",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-5893354",
-  "summary": "For his first solo lead role in a feature film, the Chilean-American actor plays a celebrated cellist who returns to Los Angeles while navigating a midlife crisis after two decades of travel and performance.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060556/house-sends-legislation-that-aims-to-cut-red-tape-for-energy-projects-to-trumps-desk": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060556/house-sends-legislation-that-aims-to-cut-red-tape-for-energy-projects-to-trumps-desk",
-  "show": "Morning Edition",
-  "date": "2026-12-02T09:43:48Z",
-  "title": "House sends legislation that aims to cut red tape for energy projects to Trump's desk",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060556/house-sends-legislation-that-aims-to-cut-red-tape-for-energy-projects-to-trumps-desk",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060556",
-  "summary": "The House of Representatives sent President Trump a sweeping piece of legislation Tuesday that overhauls the country's permitting process.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060464/senate-democrats-select-chuck-schumer-to-serve-as-majority-leader": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060464/senate-democrats-select-chuck-schumer-to-serve-as-majority-leader",
-  "show": "Morning Edition",
-  "date": "2026-12-02T09:43:34Z",
-  "title": "Senate Democrats select Chuck Schumer to serve as majority leader",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060464/senate-democrats-select-chuck-schumer-to-serve-as-majority-leader",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060464",
-  "summary": "Chuck Schumer defeated a challenge from Chris Van Hollen and is now on track to be the next majority leader when Democrats take back the Senate in January.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060331/israel-likely-committed-war-crimes-in-lebanon-un-investigators-say": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060331/israel-likely-committed-war-crimes-in-lebanon-un-investigators-say",
-  "show": "Morning Edition",
-  "date": "2026-12-02T09:43:29Z",
-  "title": "Israel likely committed war crimes in Lebanon, UN investigators say",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060331/israel-likely-committed-war-crimes-in-lebanon-un-investigators-say",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060331",
-  "summary": "UN investigation says Israel likely committed war crimes and crimes against humanity in Lebanon",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
-  "show": "Morning Edition",
-  "date": "2026-12-02T09:43:02Z",
-  "title": "Lawmakers describe closed-door testimony by Nvidia's Jensen Huang",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060363/lawmakers-describe-closed-door-testimony-by-nvidias-jensen-huang",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060363",
-  "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "96a5f9f8-01b5-4f9a-a11a-37c75dc3bdbb": {
-  "id": "96a5f9f8-01b5-4f9a-a11a-37c75dc3bdbb",
-  "show": "Up First",
-  "date": "2026-12-02T10:59:26Z",
-  "title": "Nvidia CEO Jensen Huang's Testimony, California Storm, Warren Buffet Remembered",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6061672/nvidia-ceo-jensen-huangs-testimony-california-storm-warren-buffet-remembered",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dc0357f0-db57-4417-8eac-26d443908362/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dc0357f0-db57-4417-8eac-26d443908362&feed=HMwRVgVt&t=podcast&e=nx-s1-6061672&p=510318&d=765&size=12256280",
-  "secs": 765,
-  "story_id": "nx-s1-6061672",
-  "summary": "Nvidia CEO Jensen Huang faced nearly twelve hours of questioning on Capitol Hill, as lawmakers signal their national security investigation could extend to members of the Trump administration.",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec": {
-  "id": "8fbfa7b8-f31e-4c64-997d-e6e0bc5101ec",
-  "show": "Short Wave",
-  "date": "2026-12-02T08:00:00Z",
-  "title": "Could we treat cancer with personalized vaccines?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6036788/cancer-vaccine-science-medicine",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/21103fa0-dc97-48fa-9c08-053ee0950167/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=21103fa0-dc97-48fa-9c08-053ee0950167&feed=F0qJcgXZ&t=podcast&e=nx-s1-6036788&p=510351&d=694&size=11109399",
-  "secs": 694,
-  "story_id": "nx-s1-6036788",
-  "summary": "It sounds futuristic, almost delusional: a vaccine that could cure cancer.",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722": {
-  "id": "e7faeb51-4a8e-4fa7-a421-fb1ddd0a0722",
-  "show": "Planet Money",
-  "date": "2026-12-02T08:00:00Z",
-  "title": "Remembering Warren Buffett’s big bet",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060870/warren-buffett-obituary-seides-bet-index-hedge",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/4b9b0914-6963-4cc2-82aa-387784a10e4c/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=4b9b0914-6963-4cc2-82aa-387784a10e4c&feed=hvWWWzRv&t=podcast&e=nx-s1-6060870&p=510289&d=1268&size=20289079",
-  "secs": 1268,
-  "story_id": "nx-s1-6060870",
-  "summary": "Warren Buffett has died.",
-  "topics": [
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "533a7f61-0266-4b64-a97a-7bfea32375d6": {
-  "id": "533a7f61-0266-4b64-a97a-7bfea32375d6",
-  "show": "The Indicator",
-  "date": "2026-12-02T08:00:00Z",
-  "title": "The spite acquisition that launched Warren Buffett (encore)",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060852/the-spite-acquisition-that-launched-warren-buffett-encore",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/557f3d34-b3a3-4a35-8958-b36123162143/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=557f3d34-b3a3-4a35-8958-b36123162143&feed=IFy3imsg&t=podcast&e=nx-s1-6060852&p=510325&d=541&size=8666888",
-  "secs": 541,
-  "story_id": "nx-s1-6060852",
-  "summary": "Legendary investor Warren Buffett died Tuesday at the age of 96.",
-  "topics": [
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "0c9127f9-248b-42bf-9196-1e25bb4f1c7e": {
-  "id": "0c9127f9-248b-42bf-9196-1e25bb4f1c7e",
-  "show": "It's Been a Minute",
-  "date": "2026-12-02T08:45:23Z",
-  "title": "AI Bots are taking over your inbox",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6061677/ai-bots-are-taking-over-your-inbox",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/090e927a-dcce-403d-b8e2-63e26f88a781/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=090e927a-dcce-403d-b8e2-63e26f88a781&feed=eQwWJH5j&t=podcast&e=nx-s1-6061677&p=510317&d=1544&size=24719821",
-  "secs": 1544,
-  "story_id": "nx-s1-6061677",
-  "summary": "AI Bots are calling. What do they want?",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "bd698d3d-5de6-4df3-8caf-dbad02a9ba19": {
-  "id": "bd698d3d-5de6-4df3-8caf-dbad02a9ba19",
-  "show": "Life Kit",
-  "date": "2026-12-02T08:00:01Z",
-  "title": "Dear Life Kit: I’m dreading dealing with my family",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060302/dear-life-kit-im-dreading-dealing-with-my-family",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/fa33f47e-3ce0-489d-8835-2ccf2c596288/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=fa33f47e-3ce0-489d-8835-2ccf2c596288&feed=XkY2SBZJ&t=podcast&e=nx-s1-6060302&p=510338&d=849&size=13589569",
-  "secs": 849,
-  "story_id": "nx-s1-6060302",
-  "summary": "In this edition of Dear Life Kit, more wisdom from our vast archives to help you figure out: -How to share important life updates with family -Visiting a partner’s family on your terms -When to set bo",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "db8578f5-da75-4884-a8df-c6784fa87f14": {
-  "id": "db8578f5-da75-4884-a8df-c6784fa87f14",
-  "show": "Book of the Day",
-  "date": "2026-12-02T08:00:00Z",
-  "title": "'The Renovation' is a novel with a surrealist take on prison structures big and small",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060874/nprs-book-of-the-day-kenan-orhan-the-renovation-encore",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/4a191e18-0158-4a45-8a79-f3023c70cf04/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=4a191e18-0158-4a45-8a79-f3023c70cf04&feed=tZrJMl4P&t=podcast&e=nx-s1-6060874&p=510364&d=577&size=9244884",
-  "secs": 577,
-  "story_id": "nx-s1-6060874",
-  "summary": "There are many ways that a home renovation project can become a nightmare for all involved.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/03/nx-s1-6062441/scotus-hears-arguments-on-whether-states-should-be-allowed-to-ban-ar-15-style-weapons": {
   "id": "https://www.npr.org/2026/12/03/nx-s1-6062441/scotus-hears-arguments-on-whether-states-should-be-allowed-to-ban-ar-15-style-weapons",
   "show": "Morning Edition",
@@ -445,166 +162,6 @@
   ],
   "tagged_by": "keywords"
  },
- "https://www.npr.org/2026/12/02/nx-s1-6061901/warren-buffett-was-an-advocate-to-tax-the-ultra-rich-like-himself": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6061901/warren-buffett-was-an-advocate-to-tax-the-ultra-rich-like-himself",
-  "show": "All Things Considered",
-  "date": "2026-12-03T00:03:35Z",
-  "title": "Warren Buffett was an advocate to tax the ultra-rich — like himself",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6061901/warren-buffett-was-an-advocate-to-tax-the-ultra-rich-like-himself",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6061901",
-  "summary": "NPR's Sacha Pfeiffer talks with Ray Madoff, a Boston College Law School professor, about Warren Buffett's tax reform advocacy.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060483/how-effective-have-weapons-bans-been-over-the-years": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060483/how-effective-have-weapons-bans-been-over-the-years",
-  "show": "All Things Considered",
-  "date": "2026-12-02T23:55:55Z",
-  "title": "How effective have weapons bans been over the years?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060483/how-effective-have-weapons-bans-been-over-the-years",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060483",
-  "summary": "The Supreme Court heard oral arguments around the legality of assault weapons bans today.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-  "show": "All Things Considered",
-  "date": "2026-12-02T23:53:57Z",
-  "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6061846",
-  "summary": "The Supreme Court heard arguments Tuesday in a case about whether states can ban AR-15-style weapons.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6061954/california-cleans-up-after-a-massive-storm-swamped-the-region": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6061954/california-cleans-up-after-a-massive-storm-swamped-the-region",
-  "show": "All Things Considered",
-  "date": "2026-12-02T23:21:05Z",
-  "title": "California cleans up after a massive storm swamped the region",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6061954/california-cleans-up-after-a-massive-storm-swamped-the-region",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6061954",
-  "summary": "The rain has stopped, but danger remains in Southern California after a major storm rolled through the region.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060469/why-the-case-against-the-accused-mastermind-of-the-u-s-s-cole-attack-is-so-complex": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060469/why-the-case-against-the-accused-mastermind-of-the-u-s-s-cole-attack-is-so-complex",
-  "show": "All Things Considered",
-  "date": "2026-12-02T22:50:51Z",
-  "title": "Why the case against the accused mastermind of the U.S.S. Cole attack is so complex",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060469/why-the-case-against-the-accused-mastermind-of-the-u-s-s-cole-attack-is-so-complex",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060469",
-  "summary": "A military trial has begun in Guantanamo Bay, Cuba, in the USS Cole bombing case, an attack that happened in October 2000.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060455/baseball-players-and-owners-are-in-for-a-long-fight-as-the-mlb-lockout-begins": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060455/baseball-players-and-owners-are-in-for-a-long-fight-as-the-mlb-lockout-begins",
-  "show": "All Things Considered",
-  "date": "2026-12-02T22:50:30Z",
-  "title": "Baseball players and owners are in for a long fight as the MLB lockout begins",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060455/baseball-players-and-owners-are-in-for-a-long-fight-as-the-mlb-lockout-begins",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060455",
-  "summary": "The league and its owners have locked out players as negotiations over a new union contract — and the owners' insistence on baseball's first-ever salary cap — threaten to disrupt the 2027 season.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6061864/remembering-maceo-parker-saxophonist-who-shaped-funk": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6061864/remembering-maceo-parker-saxophonist-who-shaped-funk",
-  "show": "All Things Considered",
-  "date": "2026-12-02T22:36:58Z",
-  "title": "Remembering Maceo Parker, saxophonist who shaped funk",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6061864/remembering-maceo-parker-saxophonist-who-shaped-funk",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6061864",
-  "summary": "Maceo Parker, the legendary R&B and funk saxophonist best known for his work with James Brown, died Tuesday at the age of 83.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060767/remembering-michael-caines-turn-as-ebenezer-scrooge": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060767/remembering-michael-caines-turn-as-ebenezer-scrooge",
-  "show": "All Things Considered",
-  "date": "2026-12-02T22:36:57Z",
-  "title": "Remembering Michael Caine's turn as Ebenezer Scrooge",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060767/remembering-michael-caines-turn-as-ebenezer-scrooge",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060767",
-  "summary": "NPR's Scott Detrow talks with Brian Henson, who directed The Muppet Christmas Carol , about Michael Caine's iconic role as Ebenezer Scrooge.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
-  "show": "All Things Considered",
-  "date": "2026-12-02T22:33:04Z",
-  "title": "NPR's Books We Love: Romance and sci-fi",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6036583/nprs-books-we-love-romance-and-sci-fi",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6036583",
-  "summary": "NPR's annual books recommendation engine, Books We Love, is out now.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation": {
-  "id": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
-  "show": "All Things Considered",
-  "date": "2026-12-02T22:32:14Z",
-  "title": "'No parent should have to fight this hard' says Nolan Wells' mother",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6060762/nolan-wells-parents-elmore-wonsley-christine-wonsley-death-congress-investigation",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060762",
-  "summary": "Nolan Wells' parents, Elmore Wonsley and Christine Wells-Wonsley, say the initial investigation into the death of their 18-year-old son has left them with more questions than answers",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "778178df-b9f2-4599-899d-8b9bcdd2b01d": {
   "id": "778178df-b9f2-4599-899d-8b9bcdd2b01d",
   "show": "Up First",
@@ -623,39 +180,6 @@
   ],
   "tagged_by": "keywords"
  },
- "4458823c-dfcc-498e-a28f-c5b58aecaa5a": {
-  "id": "4458823c-dfcc-498e-a28f-c5b58aecaa5a",
-  "show": "Fresh Air",
-  "date": "2026-12-02T19:02:02Z",
-  "title": "Uncovering the real life spy mystery of ‘Havana Syndrome’",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6062184/uncovering-the-real-life-spy-mystery-of-havana-syndrome",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/7a4510af-a033-49a6-8ccb-86247d9fa80c/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=7a4510af-a033-49a6-8ccb-86247d9fa80c&feed=jBsBZBHh&t=podcast&e=nx-s1-6062184&p=381444908&d=2646&size=42342258",
-  "secs": 2646,
-  "story_id": "nx-s1-6062184",
-  "summary": "In 2016, American diplomats in Cuba reported mysterious medical symptoms, eventually dismissed by some American authorities as psychosomatic.",
-  "topics": [
-   "Culture",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "32860aa9-400d-40da-9c4a-f46c85f0331f": {
-  "id": "32860aa9-400d-40da-9c4a-f46c85f0331f",
-  "show": "Consider This",
-  "date": "2026-12-02T22:52:40Z",
-  "title": "Nolan Wells’ parents want the U.S. government to investigate his death",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6062209/nolan-wells-parents-want-the-u-s-government-to-investigate-his-death",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/a6c48c4b-e95b-4605-8e41-079b98dc33bb/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=a6c48c4b-e95b-4605-8e41-079b98dc33bb&feed=4XF9Dp_o&t=podcast&e=nx-s1-6062209&p=510355&d=648&size=10381315",
-  "secs": 648,
-  "story_id": "nx-s1-6062209",
-  "summary": "Nolan Wells was found dead on Horn Island in Mississippi on July 6th.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
  "9a08d4bb-5d29-47f1-a9c8-69220ed92cca": {
   "id": "9a08d4bb-5d29-47f1-a9c8-69220ed92cca",
   "show": "The Indicator",
@@ -670,40 +194,6 @@
   "topics": [
    "Economy",
    "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "ebbe5ae2-487a-4673-9fbd-c6983a50680c": {
-  "id": "ebbe5ae2-487a-4673-9fbd-c6983a50680c",
-  "show": "NPR Politics Podcast",
-  "date": "2026-12-02T20:39:10Z",
-  "title": "Dems look to exert newfound power",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6061818/dems-look-to-exert-newfound-power",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/4f19df5e-2c8c-4d0b-8484-cdd28bdc755c/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=4f19df5e-2c8c-4d0b-8484-cdd28bdc755c&feed=iDPaKWvZ&t=podcast&e=nx-s1-6061818&p=510310&d=1090&size=17454855",
-  "secs": 1090,
-  "story_id": "nx-s1-6061818",
-  "summary": "The midterms gave Democrats six new state-level trifectas: situations where they control the governorship and both houses of the state's legislature.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "d0ea0e1b-fd18-4de8-99d4-2c94733bdb5f": {
-  "id": "d0ea0e1b-fd18-4de8-99d4-2c94733bdb5f",
-  "show": "Here & Now",
-  "date": "2026-12-02T20:47:12Z",
-  "title": "Nvidia CEO was ‘willfully blind’ to chip smuggling, biographer says",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6062196/nvidia-ceo-was-willfully-blind-to-chip-smuggling-biographer-says",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/4d5ea6f1-1386-4b13-b94c-de1f610dfe46/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=4d5ea6f1-1386-4b13-b94c-de1f610dfe46&feed=XciAg_Eg&t=podcast&e=nx-s1-6062196&p=510051&d=1348&size=21571357",
-  "secs": 1348,
-  "story_id": "nx-s1-6062196",
-  "summary": "Nvidia CEO Jensen Huang testified for nearly 12 hours behind closed doors before House committees on Tuesday about his affair with Alice Huang, who U.S.",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
   ],
   "tagged_by": "keywords"
  },
@@ -737,24 +227,6 @@
   "topics": [
    "Tech & AI",
    "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "7046efd4-3935-4489-8622-bebc0300cf5e": {
-  "id": "7046efd4-3935-4489-8622-bebc0300cf5e",
-  "show": "State of the World",
-  "date": "2026-12-02T21:56:26Z",
-  "title": "As Washington scrutinizes Nvidia’s CEO, how is his native Taiwan reacting?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/02/nx-s1-6062501/as-washington-scrutinizes-nvidias-ceo-how-is-his-native-taiwan-reacting",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/9fdf35fa-337d-47ff-a10c-e1dba29471fd/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=9fdf35fa-337d-47ff-a10c-e1dba29471fd&feed=eZ65RO4U&t=podcast&e=nx-s1-6062501&p=510366&d=267&size=4283289",
-  "secs": 267,
-  "story_id": "nx-s1-6062501",
-  "summary": "Nvidia CEO Jensen Huang is facing tough questions from U.S.",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Science & health"
   ],
   "tagged_by": "keywords"
  },
@@ -3688,6 +3160,500 @@
   "secs": 545,
   "story_id": "nx-s1-6069940",
   "summary": "An 18-story London high-rise is the setting for Ian Rankin’s latest mystery.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6069628/with-deadline-looming-lawmakers-race-to-make-deal-to-avert-government-shutdown": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6069628/with-deadline-looming-lawmakers-race-to-make-deal-to-avert-government-shutdown",
+  "show": "Morning Edition",
+  "date": "2026-12-10T11:43:06Z",
+  "title": "With deadline looming, lawmakers race to make deal to avert government shutdown",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6069628/with-deadline-looming-lawmakers-race-to-make-deal-to-avert-government-shutdown",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069628",
+  "summary": "With a Friday night deadline fast approaching, lawmakers in Congress are racing to find a way to fund the federal government and stave off another shutdown.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6070710/rep-rosa-delauro-d-conn-on-efforts-to-avert-government-shutdown": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6070710/rep-rosa-delauro-d-conn-on-efforts-to-avert-government-shutdown",
+  "show": "Morning Edition",
+  "date": "2026-12-10T11:42:52Z",
+  "title": "Rep. Rosa DeLauro, D-Conn., on efforts to avert government shutdown",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070710/rep-rosa-delauro-d-conn-on-efforts-to-avert-government-shutdown",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070710",
+  "summary": "NPR's Steve Inskeep speaks with Congresswoman Rosa DeLauro of Connecticut, ranking Democrat of the House Appropriations Committee, about lawmakers' efforts to fund the government.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6068610/oracle-chairman-larry-ellison-appears-before-house-veterans-affairs-committee": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6068610/oracle-chairman-larry-ellison-appears-before-house-veterans-affairs-committee",
+  "show": "Morning Edition",
+  "date": "2026-12-10T11:42:44Z",
+  "title": "Oracle Chairman Larry Ellison appears before House Veterans Affairs Committee",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6068610/oracle-chairman-larry-ellison-appears-before-house-veterans-affairs-committee",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068610",
+  "summary": "Oracle chairman Larry Ellison faces questions from the House Veterans Affairs Committee about the ballooning cost of electronic health record modernization at the VA.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief",
+  "show": "Morning Edition",
+  "date": "2026-12-10T09:47:41Z",
+  "title": "Morning news brief",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6064818/morning-news-brief",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6064818",
+  "summary": "Lawmakers race to avoid government shutdown, Labor Department cost-of-living report expected to show prices are still climbing, Israeli parliament to vote on opposition leader Gadi Eisenkot.",
+  "topics": [
+   "World",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6047466/stephen-a-smith-enters-the-political-commentary-arena": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6047466/stephen-a-smith-enters-the-political-commentary-arena",
+  "show": "Morning Edition",
+  "date": "2026-12-10T09:46:58Z",
+  "title": "Stephen A. Smith enters the political commentary arena",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6047466/stephen-a-smith-enters-the-political-commentary-arena",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6047466",
+  "summary": "Stephen A. Smith, one of ESPN's most well-known broadcasters, is branching into political commentary for his audience of millions.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6069777/nvidias-ceo-jensen-huang-returns-to-the-hill-for-another-congressional-hearing": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6069777/nvidias-ceo-jensen-huang-returns-to-the-hill-for-another-congressional-hearing",
+  "show": "Morning Edition",
+  "date": "2026-12-10T09:46:43Z",
+  "title": "Nvidia's CEO Jensen Huang returns to the Hill for another congressional hearing",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6069777/nvidias-ceo-jensen-huang-returns-to-the-hill-for-another-congressional-hearing",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069777",
+  "summary": "Nvidia aggressively lobbied against legal controls on where it could sell its advanced chips.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj",
+  "show": "Morning Edition",
+  "date": "2026-12-10T09:46:36Z",
+  "title": "The new BAAJA law gets its first test — in the fight over Trump's D.C. golf course",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6069629/baaja-east-potomac-golf-course-doj",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069629",
+  "summary": "Days after President Trump signed BAAJA, the DOJ argued a court now has less power to block his golf course redesign.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6064917/federal-restrictions-on-hemp-take-effect-friday": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6064917/federal-restrictions-on-hemp-take-effect-friday",
+  "show": "Morning Edition",
+  "date": "2026-12-10T09:46:29Z",
+  "title": "Federal restrictions on hemp take effect Friday",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6064917/federal-restrictions-on-hemp-take-effect-friday",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6064917",
+  "summary": "Federal THC restrictions take effect Friday.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6070971/marco-rubio-addresses-ukraine-iran-and-china-in-end-of-year-press-conference": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6070971/marco-rubio-addresses-ukraine-iran-and-china-in-end-of-year-press-conference",
+  "show": "Morning Edition",
+  "date": "2026-12-10T09:46:21Z",
+  "title": "Marco Rubio addresses Ukraine, Iran and China in end-of-year press conference",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070971/marco-rubio-addresses-ukraine-iran-and-china-in-end-of-year-press-conference",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070971",
+  "summary": "At his end-of-year press conference, Secretary of State Marco Rubio addresses Ukraine, Iran and China, but sidesteps questions about his own political future and a possible 2028 presidential run.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6070914/iran-shuts-down-country-for-a-day-to-contain-major-flu-outbreak-and-conserve-energy": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6070914/iran-shuts-down-country-for-a-day-to-contain-major-flu-outbreak-and-conserve-energy",
+  "show": "Morning Edition",
+  "date": "2026-12-10T09:46:15Z",
+  "title": "Iran shuts down country for a day to contain major flu outbreak and conserve energy",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070914/iran-shuts-down-country-for-a-day-to-contain-major-flu-outbreak-and-conserve-energy",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070914",
+  "summary": "As U.S. sanctions bite, Iran declared an impromptu public holiday, shutting schools and government buildings to save fuel.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
+  "show": "All Things Considered",
+  "date": "2026-12-10T23:03:20Z",
+  "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6071876",
+  "summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17 billion.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
+  "show": "All Things Considered",
+  "date": "2026-12-10T23:03:18Z",
+  "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6071867",
+  "summary": "During a Senate confirmation hearing for Lt.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6072192/remembering-singer-songwriter-don-mclean-american-pie-and-other-beloved-songs": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6072192/remembering-singer-songwriter-don-mclean-american-pie-and-other-beloved-songs",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:55:55Z",
+  "title": "Remembering singer-songwriter Don McLean, 'American Pie' and other beloved songs",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6072192/remembering-singer-songwriter-don-mclean-american-pie-and-other-beloved-songs",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6072192",
+  "summary": "Singer-songwriter Don Mclean has died at the age of 81.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6071651/education-dept-targets-american-bar-associations-ability-to-accredit-law-schools": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6071651/education-dept-targets-american-bar-associations-ability-to-accredit-law-schools",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:41:11Z",
+  "title": "Education Dept. targets American Bar Association's ability to accredit law schools",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071651/education-dept-targets-american-bar-associations-ability-to-accredit-law-schools",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6071651",
+  "summary": "The U.S. Education Department has revoked the American Bar Association's ability to accredit law schools.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6070868/congress-is-annoyed-by-repeated-shutdown-threats-too": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6070868/congress-is-annoyed-by-repeated-shutdown-threats-too",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:41:06Z",
+  "title": "Congress is annoyed by repeated shutdown threats, too",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070868/congress-is-annoyed-by-repeated-shutdown-threats-too",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070868",
+  "summary": "With Congress staring down the threat of a potential government shutdown this week, many lawmakers on Capitol Hill are frustrated by a sense of deja vu.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:40:57Z",
+  "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6028767",
+  "summary": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6068227/navajo-families-are-still-trying-to-recover-from-historic-flooding-this-fall": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6068227/navajo-families-are-still-trying-to-recover-from-historic-flooding-this-fall",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:26:59Z",
+  "title": "Navajo families are still trying to recover from historic flooding this fall",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6068227/navajo-families-are-still-trying-to-recover-from-historic-flooding-this-fall",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6068227",
+  "summary": "Families living in remote areas of the Navajo Nation were hard hit by recent record flooding.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6070953/judge-rules-that-mangione-will-face-new-york-trial-on-murder-weapons-charges": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6070953/judge-rules-that-mangione-will-face-new-york-trial-on-murder-weapons-charges",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:18:12Z",
+  "title": "Judge rules that Mangione will face New York trial on murder, weapons charges",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070953/judge-rules-that-mangione-will-face-new-york-trial-on-murder-weapons-charges",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070953",
+  "summary": "A judge in Manhattan allowed New York's prosecution to move forward despite the fact that Mangione already pleaded guilty to federal stalking charges earlier this year.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:08:49Z",
+  "title": "AI finds a dwarf planet",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070738/ai-finds-a-dwarf-planet",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070738",
+  "summary": "Astronomers have used AI to find a large dwarf planet circling the outer reaches of our solar system.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/10/nx-s1-6070679/israel-replaces-netanyahu-with-gadi-eisenkot-as-prime-minister": {
+  "id": "https://www.npr.org/2026/12/10/nx-s1-6070679/israel-replaces-netanyahu-with-gadi-eisenkot-as-prime-minister",
+  "show": "All Things Considered",
+  "date": "2026-12-10T22:07:58Z",
+  "title": "Israel replaces Netanyahu with Gadi Eisenkot as prime minister",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070679/israel-replaces-netanyahu-with-gadi-eisenkot-as-prime-minister",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070679",
+  "summary": "Israel's parliament held a key vote of confidence on Gadi Eisenkot's new coalition, replacing Benjamin Netanyahu's government.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "21f05ba6-ede4-45b1-b4aa-0623b91ab4cc": {
+  "id": "21f05ba6-ede4-45b1-b4aa-0623b91ab4cc",
+  "show": "Up First",
+  "date": "2026-12-10T18:00:00Z",
+  "title": "Stephen A. Smith on politics, sports and his relationship with Trump | Newsmakers",
+  "description": null,
+  "page": null,
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/34f95c53-10ae-4a1d-a1d2-32584c9552db/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=34f95c53-10ae-4a1d-a1d2-32584c9552db&feed=HMwRVgVt&t=podcast&e=nx-s1-6071877&p=510318&d=3270&size=52336057",
+  "secs": 3270,
+  "story_id": "nx-s1-6071877",
+  "summary": "Stephen A. Smith is one of the most well-known — and at times most-hated — voices in sports broadcasting.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "5d917f81-64c3-4f0e-8998-a7d7569e735b": {
+  "id": "5d917f81-64c3-4f0e-8998-a7d7569e735b",
+  "show": "Up First",
+  "date": "2026-12-10T10:52:25Z",
+  "title": "Government Funding Showdown, Interest Rates and Inflation, New Israeli Government",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071484/government-funding-showdown-interest-rates-and-inflation-new-israeli-government",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/09723375-fcc6-4f8b-ad01-f9cf93404bd3/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=09723375-fcc6-4f8b-ad01-f9cf93404bd3&feed=HMwRVgVt&t=podcast&e=nx-s1-6071484&p=510318&d=763&size=12222424",
+  "secs": 763,
+  "story_id": "nx-s1-6071484",
+  "summary": "Senate Republicans are turning to a narrower House funding bill after their broader legislative package failed to advance, offering a potential way to avoid a government shutdown Friday night.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "5f32ac98-14bb-4990-8480-f3576f353425": {
+  "id": "5f32ac98-14bb-4990-8480-f3576f353425",
+  "show": "Fresh Air",
+  "date": "2026-12-10T19:06:47Z",
+  "title": "The ‘Secret History’ of White Christian Women",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071943/the-secret-history-of-white-christian-women",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/aad7e0c0-1c3d-4e90-9ed9-2ed449329e08/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=aad7e0c0-1c3d-4e90-9ed9-2ed449329e08&feed=jBsBZBHh&t=podcast&e=nx-s1-6071943&p=381444908&d=2691&size=43070362",
+  "secs": 2691,
+  "story_id": "nx-s1-6071943",
+  "summary": "How has Evangelical Christian pop culture, including romance novels, wall art and clothing, shaped many Christian women’s understanding of their gender?",
+  "topics": [
+   "World",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "e8b6e9a1-db52-4c02-9353-fe03a8ceec18": {
+  "id": "e8b6e9a1-db52-4c02-9353-fe03a8ceec18",
+  "show": "Consider This",
+  "date": "2026-12-10T22:52:26Z",
+  "title": "Longtime public radio host Diane Rehm will seek physician-assisted death",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071862/longtime-public-radio-host-diane-rehm-will-seek-physician-assisted-death",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/6cca434e-58e3-4c26-b39e-f556d6a59291/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=6cca434e-58e3-4c26-b39e-f556d6a59291&feed=4XF9Dp_o&t=podcast&e=nx-s1-6071862&p=510355&d=792&size=12685523",
+  "secs": 792,
+  "story_id": "nx-s1-6071862",
+  "summary": "After a terminal cancer diagnosis, Diane Rehm says she will seek physician-assisted death when she’s ready.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "0c614e80-ecc7-46e0-a824-aadcb3d4b5e9": {
+  "id": "0c614e80-ecc7-46e0-a824-aadcb3d4b5e9",
+  "show": "The Indicator",
+  "date": "2026-12-10T08:00:00Z",
+  "title": "How GTA VI could fix the gender gap",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070960/how-gta-vi-could-fix-the-gender-gap",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/0406f248-5cf2-4b57-a22b-1bc40e43322f/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=0406f248-5cf2-4b57-a22b-1bc40e43322f&feed=IFy3imsg&t=podcast&e=nx-s1-6070960&p=510325&d=569&size=9106143",
+  "secs": 569,
+  "story_id": "nx-s1-6070960",
+  "summary": "Grand Theft Auto, the video game once criticized for its violent and misogynistic themes, is now getting attention for the opposite reason.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "95bf2920-043c-42d0-bbc1-4ad13361c10c": {
+  "id": "95bf2920-043c-42d0-bbc1-4ad13361c10c",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-10T20:58:25Z",
+  "title": "Congress stares down another shutdown",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071621/congress-stares-down-another-shutdown",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/fa178302-27db-4019-a9e2-4b6082d547d0/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=fa178302-27db-4019-a9e2-4b6082d547d0&feed=iDPaKWvZ&t=podcast&e=nx-s1-6071621&p=510310&d=973&size=15583234",
+  "secs": 973,
+  "story_id": "nx-s1-6071621",
+  "summary": "Lawmakers have until Friday to fund the government.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "78883207-2330-445a-85cb-457ae029add1": {
+  "id": "78883207-2330-445a-85cb-457ae029add1",
+  "show": "Here & Now",
+  "date": "2026-12-10T20:00:00Z",
+  "title": "AI-driven cyberattacks aren't going away",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071949/ai-driven-cyberattacks-arent-going-away",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/8e67c176-ab40-4d58-9cf3-5915a6c27ce0/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=8e67c176-ab40-4d58-9cf3-5915a6c27ce0&feed=XciAg_Eg&t=podcast&e=nx-s1-6071949&p=510051&d=1316&size=21056849",
+  "secs": 1316,
+  "story_id": "nx-s1-6071949",
+  "summary": "Cyberattacks driven by artificial intelligence are on the rise, and experts say the attacks on government infrastructure could be more widespread than we now realize.",
+  "topics": [
+   "Tech & AI",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "93254584-e8d3-41c0-b196-69037653c439": {
+  "id": "93254584-e8d3-41c0-b196-69037653c439",
+  "show": "Throughline",
+  "date": "2026-12-10T08:05:01Z",
+  "title": "The Communist Manifesto",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6069805/the-communist-manifesto",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/eb390766-e687-4748-ae9e-71ebae397bbc/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=eb390766-e687-4748-ae9e-71ebae397bbc&feed=gvAZ3nqF&t=podcast&e=nx-s1-6069805&p=510333&d=1504&size=24068684",
+  "secs": 1504,
+  "story_id": "nx-s1-6069805",
+  "summary": "Why do politicians invoke Karl Marx to criticize everything from universal health care to their political opponents?",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "71bb2bfe-4569-47c2-b907-7d02e9513fe0": {
+  "id": "71bb2bfe-4569-47c2-b907-7d02e9513fe0",
+  "show": "State of the World",
+  "date": "2026-12-10T21:01:00Z",
+  "title": "Now playing on heavy rotation in the West Bank: the traffic report",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6070813/now-playing-on-heavy-rotation-in-the-west-bank-the-traffic-report",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/726bc8b5-c932-4625-b7b8-ac4c15661421/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=726bc8b5-c932-4625-b7b8-ac4c15661421&feed=eZ65RO4U&t=podcast&e=nx-s1-6070813&p=510366&d=253&size=4064698",
+  "secs": 253,
+  "story_id": "nx-s1-6070813",
+  "summary": "In the Israeli-occupied West Bank, traffic jams are more than just annoying, they are day-ruining and frequent.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "203799ba-46ec-4646-9f5c-a4a18abe037b": {
+  "id": "203799ba-46ec-4646-9f5c-a4a18abe037b",
+  "show": "Book of the Day",
+  "date": "2026-12-10T08:00:00Z",
+  "title": "'Everything Everywhere All at Once' actor Ke Huy Quan on his new memoir",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/10/nx-s1-6071471/nprs-book-of-the-day-ke-huy-quan-never-say-die",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/ecdd419e-a6e1-4275-b0ab-1c3e41f26af7/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=ecdd419e-a6e1-4275-b0ab-1c3e41f26af7&feed=tZrJMl4P&t=podcast&e=nx-s1-6071471&p=510364&d=722&size=11554107",
+  "secs": 722,
+  "story_id": "nx-s1-6071471",
+  "summary": "Ke Huy Quan broke into acting as a child star in Indiana Jones and the Temple of Doom and The Goonies.",
   "topics": [
    "Culture"
   ],
