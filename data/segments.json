@@ -1,153 +1,4 @@
 {
- "3d62dcf0-0391-4b60-a601-a8c7bf01a11a": {
-  "id": "3d62dcf0-0391-4b60-a601-a8c7bf01a11a",
-  "show": "Short Wave",
-  "date": "2026-12-05T08:00:00Z",
-  "title": "Superintelligence predictions + test-driving personal AI agents | Machine Gods",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6060490/superintelligence-predictions-test-driving-personal-ai-agents-machine-gods",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1d3dbf43-5d13-41a2-a27f-62471b119413/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1d3dbf43-5d13-41a2-a27f-62471b119413&feed=F0qJcgXZ&t=podcast&e=nx-s1-6060490&p=510351&d=2793&size=44703704",
-  "secs": 2793,
-  "story_id": "nx-s1-6060490",
-  "summary": "Machine Gods is a new podcast from NPR about the people, ideas, and technology driving the AI revolution.",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "65ccb7e2-a8b5-489d-badc-e3ca6add9fd1": {
-  "id": "65ccb7e2-a8b5-489d-badc-e3ca6add9fd1",
-  "show": "Up First",
-  "date": "2026-12-05T14:54:37Z",
-  "title": "Trump and Semiconductors, Medicaid Cuts in Boston, Wall Street's New Trading Hours",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6064890/trump-and-semiconductors-medicaid-cuts-in-boston-wall-streets-new-trading-hours",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5eaf9d79-3a03-470f-bee3-d47dae3b5d62/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5eaf9d79-3a03-470f-bee3-d47dae3b5d62&feed=HMwRVgVt&t=podcast&e=nx-s1-6064890&p=510318&d=904&size=14466029",
-  "secs": 904,
-  "story_id": "nx-s1-6064890",
-  "summary": "President Trump travels to a key chip-making manufacturing site after bruising bipartisan scrutiny of Nvidia CEO Jensen Huang.",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker": {
-  "id": "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker",
-  "show": "All Things Considered",
-  "date": "2026-12-05T23:19:11Z",
-  "title": "SNL's music director remembers saxophone legend Maceo Parker",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6062487/snls-music-director-remembers-saxophone-legend-maceo-parker",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6062487",
-  "summary": "NPR's Felix Contreras speaks with Lenny Pickett, music director of Saturday Night Live , about one of his influences, Maceo Parker, who died this week.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/05/nx-s1-6029647/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices": {
-  "id": "https://www.npr.org/2026/12/05/nx-s1-6029647/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices",
-  "show": "All Things Considered",
-  "date": "2026-12-05T23:16:13Z",
-  "title": "Charles de Gaulle biopic is a tour de force at French box offices",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6029647/charles-de-gaulle-biopic-is-a-tour-de-force-at-french-box-offices",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6029647",
-  "summary": "A sweeping historical film about Gen.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms": {
-  "id": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-  "show": "All Things Considered",
-  "date": "2026-12-05T22:48:43Z",
-  "title": "Young Nigerians going off campus and getting online as social media industry booms",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6035811",
-  "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/05/nx-s1-6049131/2026-was-a-banner-year-in-sports": {
-  "id": "https://www.npr.org/2026/12/05/nx-s1-6049131/2026-was-a-banner-year-in-sports",
-  "show": "All Things Considered",
-  "date": "2026-12-05T22:46:17Z",
-  "title": "2026 was a banner year in sports",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6049131/2026-was-a-banner-year-in-sports",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6049131",
-  "summary": "After a banner year in sports history, NPR's Becky Sullivan breaks down the most important, and most moving, stories that defined it.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota": {
-  "id": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
-  "show": "All Things Considered",
-  "date": "2026-12-05T22:42:54Z",
-  "title": "This podcast brings you to the frontlines of Operation Metro Surge in Minnesota",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6060535",
-  "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress": {
-  "id": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
-  "show": "All Things Considered",
-  "date": "2026-12-05T22:41:20Z",
-  "title": "Understanding the stakes of Jensen Huang's heated appearance before congress",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6062185/understanding-the-stakes-of-jensen-huangs-heated-appearance-before-congress",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6062185",
-  "summary": "NPR's Felix Contreras speaks with Saif Khan, founding director of the Center for Technology & Statecraft, about the Nvidia hearings on Capitol Hill this week.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad": {
-  "id": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
-  "show": "All Things Considered",
-  "date": "2026-12-05T22:30:54Z",
-  "title": "Fort Hood shooter executed by army firing squad",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6065766",
-  "summary": "The U.S. Military has executed the Fort Hood shooter Nidal Hassan by firing squad.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "f7f2bffb-cd3d-4571-87a3-a5a69839de94": {
   "id": "f7f2bffb-cd3d-4571-87a3-a5a69839de94",
   "show": "Up First",
@@ -3196,6 +3047,167 @@
   "topics": [
    "Politics",
    "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson": {
+  "id": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+  "show": "All Things Considered",
+  "date": "2026-12-13T22:01:53Z",
+  "title": "A return to Haiti's Hotel Oloffson",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069754-e1",
+  "summary": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang": {
+  "id": "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang",
+  "show": "All Things Considered",
+  "date": "2026-12-13T22:01:51Z",
+  "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6072203",
+  "summary": "The fatal attack of Chinese immigrant Liang \"Jacky\" Jiecai on a New York subway train has spurred diverse reactions from Asian American communities.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit": {
+  "id": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+  "show": "All Things Considered",
+  "date": "2026-12-13T22:01:49Z",
+  "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6072193",
+  "summary": "The Trump administration has set an assertive America First tone for the G20 summit this week, being held at the president's own golf course.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/13/nx-s1-6071680/how-tech-is-replacing-shoe-leather-detective-work-to-solve-homicides-in-philly": {
+  "id": "https://www.npr.org/2026/12/13/nx-s1-6071680/how-tech-is-replacing-shoe-leather-detective-work-to-solve-homicides-in-philly",
+  "show": "All Things Considered",
+  "date": "2026-12-13T22:01:49Z",
+  "title": "How tech is replacing shoe leather detective work to solve homicides in Philly",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6071680/how-tech-is-replacing-shoe-leather-detective-work-to-solve-homicides-in-philly",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6071680",
+  "summary": "Homicides in Philadelphia this year have been at the lowest rate in 60 year, thanks in part to a new set of tech tools - according to a six month investigation by Ellie Rushing of The Philadelphia Inquirer.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital": {
+  "id": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+  "show": "All Things Considered",
+  "date": "2026-12-13T22:01:47Z",
+  "title": "Explosions and bombs in Rome stoke fear of criminal turf war in Italy's capital",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6070533/explosions-and-bombs-in-rome-stoke-fear-of-criminal-turf-war-in-italys-capital",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070533",
+  "summary": "A wave of homemade bombings is shaking Rome's working-class neighborhoods, raising fears of a turf war among rival crime groups and exposing deeper social problems fueling the violence.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/13/nx-s1-6054931/movies-that-thrill-and-chill": {
+  "id": "https://www.npr.org/2026/12/13/nx-s1-6054931/movies-that-thrill-and-chill",
+  "show": "All Things Considered",
+  "date": "2026-12-13T22:01:45Z",
+  "title": "Movies that thrill and chill",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6054931/movies-that-thrill-and-chill",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6054931",
+  "summary": "Films set amid brutally cold winters and snowstorms often have chilling storylines.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/13/nx-s1-5993811/student-journalists-push-universities-for-accountability-on-title-ix-issues": {
+  "id": "https://www.npr.org/2026/12/13/nx-s1-5993811/student-journalists-push-universities-for-accountability-on-title-ix-issues",
+  "show": "All Things Considered",
+  "date": "2026-12-13T22:01:43Z",
+  "title": "Student journalists push universities for accountability on Title IX issues",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-5993811/student-journalists-push-universities-for-accountability-on-title-ix-issues",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-5993811",
+  "summary": "Student journalists across the country have been covering how colleges and universities are responding to issues of sexual assault.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "ccd6fa5d-895f-4d3f-bc7f-f8fcb27267c2": {
+  "id": "ccd6fa5d-895f-4d3f-bc7f-f8fcb27267c2",
+  "show": "Up First",
+  "date": "2026-12-13T08:00:00Z",
+  "title": "More Americans are dying from heat. NPR finds the U.S. underestimates the number",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6075591/more-americans-are-dying-from-heat-npr-finds-the-u-s-underestimates-the-number",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/c6b37180-41b6-416e-8929-b345808433e0/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=c6b37180-41b6-416e-8929-b345808433e0&feed=HMwRVgVt&t=podcast&e=nx-s1-6075591&p=510318&d=1551&size=24823100",
+  "secs": 1551,
+  "story_id": "nx-s1-6075591",
+  "summary": "Every year, more and more Americans are dying from heat.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "a9596b90-1e3c-4af2-8748-ac58791b5545": {
+  "id": "a9596b90-1e3c-4af2-8748-ac58791b5545",
+  "show": "Consider This",
+  "date": "2026-12-13T22:16:14Z",
+  "title": "Jacky Liang's killing stokes fears of racism and hate against Asian communities",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6077445/jacky-liangs-killing-stokes-fears-of-racism-and-hate-against-asian-communities",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/bbdce3f2-779a-41d3-a0b6-ddee823db41f/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=bbdce3f2-779a-41d3-a0b6-ddee823db41f&feed=4XF9Dp_o&t=podcast&e=nx-s1-6077445&p=510355&d=371&size=5951782",
+  "secs": 371,
+  "story_id": "nx-s1-6077445",
+  "summary": "People across the country are still mourning the death of Jacky Liang, who was beaten by three assailants in a New York City subway station last month.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "6bf9e91c-db68-4e86-841f-f43c760e58d2": {
+  "id": "6bf9e91c-db68-4e86-841f-f43c760e58d2",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-12-13T08:00:01Z",
+  "title": "How we handle getting bad recommendations (NPR+)",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/13/nx-s1-6060519/how-we-handle-getting-bad-recommendations-npr",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/81d7df7b-80f4-43f7-8f2e-27b814c4dfdf/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=81d7df7b-80f4-43f7-8f2e-27b814c4dfdf&feed=QGMNw0q1&t=podcast&e=nx-s1-6060519&p=510282&d=468&size=7491587",
+  "secs": 468,
+  "story_id": "nx-s1-6060519",
+  "summary": "Stephen and Glen answer a mailbag question about what they do when they get a bad culture recommendation.",
+  "topics": [
+   "Culture"
   ],
   "tagged_by": "keywords"
  }
