@@ -1,167 +1,4 @@
 {
- "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-  "show": "Morning Edition",
-  "date": "2026-12-08T13:58:43Z",
-  "title": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069286",
-  "summary": "The New York Democrat and progressive superstar said she would run to succeed Chuck Schumer when his Senate term ends at the end of 2028.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
-  "show": "Morning Edition",
-  "date": "2026-12-08T11:52:40Z",
-  "title": "Trump administration wants to use TikTok settlement money to fund D.C. arch",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068144/trump-administration-wants-to-use-tiktok-settlement-money-to-fund-d-c-arch",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068144",
-  "summary": "President Trump has defended plans to pay for his triumphal arch with money from a TikTok child privacy settlement, though Democrats call it illegal.",
-  "topics": [
-   "Politics",
-   "Economy",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
-  "show": "Morning Edition",
-  "date": "2026-12-08T11:52:35Z",
-  "title": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068099",
-  "summary": "The source of $300 million for Trump's Washington makeover is no longer a mystery.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
-  "show": "Morning Edition",
-  "date": "2026-12-08T11:52:28Z",
-  "title": "The merger between Tesla and SpaceX has been called off",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068287/the-merger-between-tesla-and-spacex-has-been-called-off",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068287",
-  "summary": "A merger between the two tech giants would have consolidated enormous power with Elon Musk, the CEO of both.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-  "show": "Morning Edition",
-  "date": "2026-12-08T10:00:00Z",
-  "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068029",
-  "summary": "Most economists and demographers are warning that U.S.",
-  "topics": [
-   "Politics",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief",
-  "show": "Morning Edition",
-  "date": "2026-12-08T09:46:02Z",
-  "title": "Morning news brief",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6064815",
-  "summary": "Trump administration plans to use TikTok settlement to fund D.C.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068190/2-teens-face-second-degree-murder-charges-in-fatal-new-york-subway-beating": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068190/2-teens-face-second-degree-murder-charges-in-fatal-new-york-subway-beating",
-  "show": "Morning Edition",
-  "date": "2026-12-08T09:45:50Z",
-  "title": "2 teens face second-degree murder charges in fatal New York subway beating",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068190/2-teens-face-second-degree-murder-charges-in-fatal-new-york-subway-beating",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068190",
-  "summary": "A 17-year-old boy and a 13-year-old boy are facing second-degree murder charges in the fatal beating of a 42-year-old Chinese immigrant on a New York City subway platform last month.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068117/juvenile-justice-expert-discusses-fatal-new-york-subway-beating-case": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068117/juvenile-justice-expert-discusses-fatal-new-york-subway-beating-case",
-  "show": "Morning Edition",
-  "date": "2026-12-08T09:45:46Z",
-  "title": "Juvenile justice expert discusses fatal New York subway beating case",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068117/juvenile-justice-expert-discusses-fatal-new-york-subway-beating-case",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068117",
-  "summary": "NPR's Michel Martin asks juvenile justice expert Vincent Schiraldi what justice should look like in the case of three minors who allegedly beat a man to death on the New York subway.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
-  "show": "Morning Edition",
-  "date": "2026-12-08T09:45:39Z",
-  "title": "Public health group releases new definition for measles-related death",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068167",
-  "summary": "A group of state epidemiologists voted Monday on a definition of measles-related deaths.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
-  "show": "Morning Edition",
-  "date": "2026-12-08T09:45:14Z",
-  "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6052466",
-  "summary": "Scientists are hunting for neutrinos deep in Lake Superior.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv": {
   "id": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
   "show": "All Things Considered",
@@ -208,336 +45,6 @@
   "topics": [
    "Politics",
    "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
-  "show": "All Things Considered",
-  "date": "2026-12-08T22:26:44Z",
-  "title": "Pentagon signals it's ready to halt aid to Ukraine as government shutdown looms",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069519/pentagon-signals-its-ready-to-halt-aid-to-ukraine-as-government-shutdown-looms",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069519",
-  "summary": "The Trump administration has been saying that if the government shuts down, countries like Ukraine would bear the brunt.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6069753/comics-creator-frank-miller-who-changed-batman-forever-has-died": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6069753/comics-creator-frank-miller-who-changed-batman-forever-has-died",
-  "show": "All Things Considered",
-  "date": "2026-12-08T22:25:41Z",
-  "title": "Comics creator Frank Miller, who changed Batman forever, has died",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069753/comics-creator-frank-miller-who-changed-batman-forever-has-died",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069753",
-  "summary": "The comic book artist and writer Frank Miller has died at 69.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
-  "show": "All Things Considered",
-  "date": "2026-12-08T22:25:29Z",
-  "title": "Ex-head of USAID responds to Trump administration posting agency's internal documents",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068640/ex-head-of-usaid-responds-to-trump-administration-posting-agencys-internal-documents",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068640",
-  "summary": "NPR's Sacha Pfeiffer talks with Samantha Power, who led USAID during the Biden administration, about the Trump administration's sharing of internal USAID documents.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
-  "show": "All Things Considered",
-  "date": "2026-12-08T21:27:21Z",
-  "title": "Syria celebrates two years after Assad's fall",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6054883/syria-celebrates-two-years-after-assads-fall",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6054883",
-  "summary": "Two years after Assad's fall, Syrians mark the anniversary with celebrations and reflection.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6069346/for-the-first-time-since-world-war-ii-a-far-right-party-will-lead-a-german-state": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6069346/for-the-first-time-since-world-war-ii-a-far-right-party-will-lead-a-german-state",
-  "show": "All Things Considered",
-  "date": "2026-12-08T21:24:31Z",
-  "title": "For the first time since World War II, a far-right party will lead a German state",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069346/for-the-first-time-since-world-war-ii-a-far-right-party-will-lead-a-german-state",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069346",
-  "summary": "For the first time since World War II, the far right is taking control in a German state.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6065542-e1/cities-put-emergency-response-structures-in-place-ahead-of-new-medicaid-rules": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6065542-e1/cities-put-emergency-response-structures-in-place-ahead-of-new-medicaid-rules",
-  "show": "All Things Considered",
-  "date": "2026-12-08T21:21:29Z",
-  "title": "Cities put emergency response structures in place ahead of new Medicaid rules",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6065542-e1/cities-put-emergency-response-structures-in-place-ahead-of-new-medicaid-rules",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6065542-e1",
-  "summary": "Boston and Portland put emergency response structures in place to deal with the rollout of Medicaid work rules on Jan.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068239/why-even-in-the-21st-century-everyone-still-needs-a-wife": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068239/why-even-in-the-21st-century-everyone-still-needs-a-wife",
-  "show": "All Things Considered",
-  "date": "2026-12-08T21:21:23Z",
-  "title": "Why even in the 21st century, everyone still needs a wife",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068239/why-even-in-the-21st-century-everyone-still-needs-a-wife",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068239",
-  "summary": "NPR's Ailsa Chang speaks to the Atlantic's Ashley Parker about her latest cover story, \"Everyone Needs a Wife.\"",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "dd45e198-1161-436c-b229-e68d51cddd5f": {
-  "id": "dd45e198-1161-436c-b229-e68d51cddd5f",
-  "show": "Up First",
-  "date": "2026-12-08T10:49:29Z",
-  "title": "Trump Arch And TikTok Settlement, SCOTUS Arizona Voting Laws, Kennedy Center Honors",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069095/trump-arch-and-tiktok-settlement-scotus-arizona-voting-laws-kennedy-center-honors",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/72383fee-98ec-4aca-89ae-22e7a3fb0dc9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=72383fee-98ec-4aca-89ae-22e7a3fb0dc9&feed=HMwRVgVt&t=podcast&e=nx-s1-6069095&p=510318&d=802&size=12838497",
-  "secs": 802,
-  "story_id": "nx-s1-6069095",
-  "summary": "President Trump plans to fund his triumphal arch in Washington with $300 million from a TikTok settlement over children’s privacy, prompting legal questions and promises of congressional investigation",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "bfb2eb4b-bcf3-404b-b61b-1d8fa8447a22": {
-  "id": "bfb2eb4b-bcf3-404b-b61b-1d8fa8447a22",
-  "show": "Fresh Air",
-  "date": "2026-12-08T20:36:06Z",
-  "title": "'NAZA' filmmakers expose Israeli military's killings of Gaza civilians",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069521/naza-filmmakers-expose-israeli-militarys-killings-of-gaza-civilians",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/4a8b89dc-e838-488b-830d-9aba10007a9c/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=4a8b89dc-e838-488b-830d-9aba10007a9c&feed=jBsBZBHh&t=podcast&e=nx-s1-6069521&p=381444908&d=2720&size=43528844",
-  "secs": 2720,
-  "story_id": "nx-s1-6069521",
-  "summary": "In the new documentary NAZA, Israeli soldiers give a chilling account of military attacks and surveillance in Gaza.",
-  "topics": [
-   "World",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "1bc47762-7366-4d48-aec5-2ffede0a23a3": {
-  "id": "1bc47762-7366-4d48-aec5-2ffede0a23a3",
-  "show": "Consider This",
-  "date": "2026-12-08T21:40:55Z",
-  "title": "What AOC's senate bid tells us about how much she has changed politics",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069457/what-aocs-senate-bid-tells-us-about-how-much-she-has-changed-politics",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/81eebf80-3a53-411e-8060-0a8cf249d520/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=81eebf80-3a53-411e-8060-0a8cf249d520&feed=4XF9Dp_o&t=podcast&e=nx-s1-6069457&p=510355&d=576&size=9233598",
-  "secs": 576,
-  "story_id": "nx-s1-6069457",
-  "summary": "Alexandria Ocasio-Ortez upended the idea of who gets to be in Congress.",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "31553202-0c16-419f-8065-abc5c0e676e2": {
-  "id": "31553202-0c16-419f-8065-abc5c0e676e2",
-  "show": "Short Wave",
-  "date": "2026-12-08T08:00:00Z",
-  "title": "Trouble hearing in a crowd? You might have ‘hidden’ hearing loss",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-5958014/hidden-hearing-loss-ear-brain-noise",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/68f57f58-c411-49f2-bcd7-fe5cc5227edd/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=68f57f58-c411-49f2-bcd7-fe5cc5227edd&feed=F0qJcgXZ&t=podcast&e=nx-s1-5958014&p=510351&d=789&size=12636205",
-  "secs": 789,
-  "story_id": "nx-s1-5958014",
-  "summary": "Do you struggle to hear someone in a noisy room even if they’re right next to you?",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "09df099f-de66-4f52-8afc-97dac6c11384": {
-  "id": "09df099f-de66-4f52-8afc-97dac6c11384",
-  "show": "The Indicator",
-  "date": "2026-12-08T08:00:00Z",
-  "title": "Will Anthropic and OpenAI be able to build a moat?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068274/will-anthropic-and-openai-be-able-to-build-a-moat",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/aa555475-0c8e-45a9-862c-078f3bbb0102/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=aa555475-0c8e-45a9-862c-078f3bbb0102&feed=IFy3imsg&t=podcast&e=nx-s1-6068274&p=510325&d=543&size=8703669",
-  "secs": 543,
-  "story_id": "nx-s1-6068274",
-  "summary": "AI companies are racing to become the default option for all your artificial intelligence needs.",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "44586524-db18-40d3-8710-e67d8f5aec82": {
-  "id": "44586524-db18-40d3-8710-e67d8f5aec82",
-  "show": "NPR Politics Podcast",
-  "date": "2026-12-08T21:00:14Z",
-  "title": "How AOC's moves shake — and shape — the future for Democrats",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069317/how-aocs-moves-shake-and-shape-the-future-for-democrats",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/c45944ed-b135-414b-88c9-d35b6e1d5c03/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=c45944ed-b135-414b-88c9-d35b6e1d5c03&feed=iDPaKWvZ&t=podcast&e=nx-s1-6069317&p=510310&d=1264&size=20230105",
-  "secs": 1264,
-  "story_id": "nx-s1-6069317",
-  "summary": "Rep. Alexandria Ocasio-Cortez, D-N.Y., has been a leading progressive voice in the House since her 2018 election, and many in the Democratic Party's left wing wanted her to run for president in 2028.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "3bf2c90d-fab6-48f1-9979-241f4ac9ae66": {
-  "id": "3bf2c90d-fab6-48f1-9979-241f4ac9ae66",
-  "show": "Here & Now",
-  "date": "2026-12-08T20:00:00Z",
-  "title": "AOC announces 2028 Senate run",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069750/aoc-announces-2028-senate-run",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/66758032-61be-4f4a-9011-71cd53346bd5/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=66758032-61be-4f4a-9011-71cd53346bd5&feed=XciAg_Eg&t=podcast&e=nx-s1-6069750&p=510051&d=978&size=15651384",
-  "secs": 978,
-  "story_id": "nx-s1-6069750",
-  "summary": "New York Rep. Alexandria Ocasio-Cortez announced on Tuesday she’s running for Senate in 2028, two days after incoming Senate Majority Leader Chuck Schumer said he wouldn’t seek a sixth term.",
-  "topics": [
-   "Politics",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "d758b641-ef4f-487a-b0ab-80bc929fc003": {
-  "id": "d758b641-ef4f-487a-b0ab-80bc929fc003",
-  "show": "Pop Culture Happy Hour",
-  "date": "2026-12-08T08:00:00Z",
-  "title": "La Bola Negra",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6067958/la-bola-negra-is-epically-gorgeous",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/839b1636-4210-47cf-9f96-64a97b5714fd/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=839b1636-4210-47cf-9f96-64a97b5714fd&feed=QGMNw0q1&t=podcast&e=nx-s1-6067958&p=510282&d=1335&size=21372805",
-  "secs": 1335,
-  "story_id": "nx-s1-6067958",
-  "summary": "The Netflix film La Bola Negra has been generating a lot of buzz.",
-  "topics": [
-   "Culture",
-   "Science & health",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "0667dad6-6541-46e2-b882-c93f91d8db2c": {
-  "id": "0667dad6-6541-46e2-b882-c93f91d8db2c",
-  "show": "Throughline",
-  "date": "2026-12-08T08:10:00Z",
-  "title": "The hope for universal childcare",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068159/the-hope-for-universal-childcare",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/129ebe47-ae9c-4b58-8618-cd6a74d608d9/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=129ebe47-ae9c-4b58-8618-cd6a74d608d9&feed=gvAZ3nqF&t=podcast&e=nx-s1-6068159&p=510333&d=1421&size=22736648",
-  "secs": 1421,
-  "story_id": "nx-s1-6068159",
-  "summary": "A listener asked why childcare has become so expensive.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "6e6ca1dd-1397-4be0-ad53-8a5d39472c83": {
-  "id": "6e6ca1dd-1397-4be0-ad53-8a5d39472c83",
-  "show": "State of the World",
-  "date": "2026-12-08T22:02:55Z",
-  "title": "Syria celebrates two years since the overthrow of a dictator",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069896/syria-celebrates-two-years-since-the-overthrow-of-a-dictator",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/cd559e08-3282-4013-9fa5-a69495840e49/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=cd559e08-3282-4013-9fa5-a69495840e49&feed=eZ65RO4U&t=podcast&e=nx-s1-6069896&p=510366&d=258&size=4131988",
-  "secs": 258,
-  "story_id": "nx-s1-6069896",
-  "summary": "It has been two years since Syrian dictator Bashar al-Assad lost control of the country to opposition fighters who ?captured city after city from his forces in just 11 days.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "d471bfa6-1327-47d8-adae-45f0468c3377": {
-  "id": "d471bfa6-1327-47d8-adae-45f0468c3377",
-  "show": "It's Been a Minute",
-  "date": "2026-12-08T08:00:00Z",
-  "title": "The quiet brainrot of iPad seniors",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068137/the-quiet-brainrot-of-ipad-seniors",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/3c05b91f-7a31-4420-9b2f-db4943122031/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=3c05b91f-7a31-4420-9b2f-db4943122031&feed=eQwWJH5j&t=podcast&e=nx-s1-6068137&p=510317&d=1810&size=28971302",
-  "secs": 1810,
-  "story_id": "nx-s1-6068137",
-  "summary": "Too much screen time affects us all.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "653e164a-b7cc-49af-a72e-bf997cba28dc": {
-  "id": "653e164a-b7cc-49af-a72e-bf997cba28dc",
-  "show": "Code Switch",
-  "date": "2026-12-08T08:00:09Z",
-  "title": "He threw the sandwich. Would you convict?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6051044/he-threw-the-sandwich-would-you-convict",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/d019e454-e1f1-47a5-8b44-a7b8fb3b9e19/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=d019e454-e1f1-47a5-8b44-a7b8fb3b9e19&feed=KTjArdE7&t=podcast&e=nx-s1-6051044&p=510312&d=2147&size=34352550",
-  "secs": 2147,
-  "story_id": "nx-s1-6051044",
-  "summary": "Remember the DC Sandwich Guy?",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "3d803143-c92c-4d67-99e2-1572038d92af": {
-  "id": "3d803143-c92c-4d67-99e2-1572038d92af",
-  "show": "Book of the Day",
-  "date": "2026-12-08T08:00:00Z",
-  "title": "How Edwidge Danticat's own experience shaped her National Book Award finalist 'Dèy'",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6069089/nprs-book-of-the-day-edwidge-danticat-dey",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/b4eac65e-ef34-4d59-aa7a-461d5759497a/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=b4eac65e-ef34-4d59-aa7a-461d5759497a&feed=tZrJMl4P&t=podcast&e=nx-s1-6069089&p=510364&d=629&size=10068262",
-  "secs": 629,
-  "story_id": "nx-s1-6069089",
-  "summary": "Dèy in Haitian Creole means to mourn.",
-  "topics": [
-   "Culture"
   ],
   "tagged_by": "keywords"
  },
@@ -3410,6 +2917,473 @@
    "Politics",
    "Economy",
    "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+  "show": "Morning Edition",
+  "date": "2026-12-16T10:00:00Z",
+  "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6050906",
+  "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6079978/new-documentary-on-justin-timberlake-seeks-to-bring-pop-stars-career-back": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6079978/new-documentary-on-justin-timberlake-seeks-to-bring-pop-stars-career-back",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:14:53Z",
+  "title": "New documentary on Justin Timberlake seeks to bring pop star's career back",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6079978/new-documentary-on-justin-timberlake-seeks-to-bring-pop-stars-career-back",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6079978",
+  "summary": "NPR's Leila Fadel discusses a new documentary about pop star Justin Timberlake with Matt Schimkowitz of The AV Club.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:14:32Z",
+  "title": "Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6079935",
+  "summary": "NPR's Steve Inskeep speaks with Ukrainian member of parliament Oleksandr Merezkho about wartime life in Ukraine.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:14:12Z",
+  "title": "Ukraine and Russia swap prisoners ahead of ceasefire",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6080218",
+  "summary": "Ukraine and Russia agreed to swap more than a thousand prisoners ahead of a Christmas ceasefire.",
+  "topics": [
+   "World",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6078225/veterans-await-vote-on-benefits-bill": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6078225/veterans-await-vote-on-benefits-bill",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:13:40Z",
+  "title": "Veterans await vote on benefits bill",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6078225/veterans-await-vote-on-benefits-bill",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6078225",
+  "summary": "After a year-long fight that tore a rift in the veterans' community, an omnibus vets benefits bill has passed the Senate, but is waiting on a vote in the House.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6080241/attorney-mary-moriarty-on-decision-to-bring-charges-in-alex-prettis-killing": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6080241/attorney-mary-moriarty-on-decision-to-bring-charges-in-alex-prettis-killing",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:10:13Z",
+  "title": "Attorney Mary Moriarty on decision to bring charges in Alex Pretti's killing",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080241/attorney-mary-moriarty-on-decision-to-bring-charges-in-alex-prettis-killing",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6080241",
+  "summary": "NPR's Leila Fadel asks Hennepin County, Minnesota Attorney Mary Moriarty about her decision to bring charges against one of the federal agents that shot and killed Alex Pretti back in January.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:09:36Z",
+  "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6080240",
+  "summary": "A Border Patrol agent has been charged in the killing of Alex Pretti during the Trump administration's aggressive immigration crackdown in Minnesota in January.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6080114/fda-approves-new-cancer-blood-test": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6080114/fda-approves-new-cancer-blood-test",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:09:16Z",
+  "title": "FDA approves new cancer blood test",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080114/fda-approves-new-cancer-blood-test",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6080114",
+  "summary": "The Food and Drug Administration has approved a new kind of cancer test – one that screens for biomarkers in the blood and, if found, indicates where the disease likely originated in the body.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6079687/investigators-victims-families-call-for-air-safety-bill-vote-before-sessions-end": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6079687/investigators-victims-families-call-for-air-safety-bill-vote-before-sessions-end",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:08:49Z",
+  "title": "Investigators, victims' families call for air safety bill vote before session's end",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6079687/investigators-victims-families-call-for-air-safety-bill-vote-before-sessions-end",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6079687",
+  "summary": "Safety investigators and families of the victims of a deadly plane crash are pushing congressional leaders for a quick vote on a bipartisan aviation safety bill before the session ends this week.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+  "show": "Morning Edition",
+  "date": "2026-12-16T09:07:57Z",
+  "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6058040",
+  "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income.",
+  "topics": [
+   "Politics",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6075958/at-center-of-lutnick-hearing-in-congress-is-a-powerful-agency-you-may-not-know-about": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6075958/at-center-of-lutnick-hearing-in-congress-is-a-powerful-agency-you-may-not-know-about",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:23:29Z",
+  "title": "At center of Lutnick hearing in Congress is a powerful agency you may not know about",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6075958/at-center-of-lutnick-hearing-in-congress-is-a-powerful-agency-you-may-not-know-about",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6075958",
+  "summary": "The Bureau of Industry and Security is an obscure office that manages U.S.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6079729/internet-culture-drives-this-years-crop-of-words-of-the-year": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6079729/internet-culture-drives-this-years-crop-of-words-of-the-year",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:22:37Z",
+  "title": "Internet culture drives this year's crop of words of the year",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6079729/internet-culture-drives-this-years-crop-of-words-of-the-year",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6079729",
+  "summary": "'Tis the season when dictionaries pick their word of the year.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6081351/supreme-court-to-hear-trumps-appeal-of-e-jean-carroll-defamation-verdict": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6081351/supreme-court-to-hear-trumps-appeal-of-e-jean-carroll-defamation-verdict",
+  "show": "All Things Considered",
+  "date": "2026-12-16T21:52:47Z",
+  "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081351/supreme-court-to-hear-trumps-appeal-of-e-jean-carroll-defamation-verdict",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081351",
+  "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6081186/a-look-at-the-power-states-have-in-prosecuting-federal-officials-and-its-limits": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6081186/a-look-at-the-power-states-have-in-prosecuting-federal-officials-and-its-limits",
+  "show": "All Things Considered",
+  "date": "2026-12-16T21:52:46Z",
+  "title": "A look at the power states have in prosecuting federal officials – and its limits",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081186/a-look-at-the-power-states-have-in-prosecuting-federal-officials-and-its-limits",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081186",
+  "summary": "NPR's Scott Detrow speaks with University of Minnesota Twin Cities law professor Jill Hasday about states' power to prosecute federal officials, after charges were filed in the killing of Alex Pretti.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6081323/how-a-1-billion-dollar-gift-will-transform-food-banks": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6081323/how-a-1-billion-dollar-gift-will-transform-food-banks",
+  "show": "All Things Considered",
+  "date": "2026-12-16T21:46:35Z",
+  "title": "How a $1 billion dollar gift will transform food banks",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081323/how-a-1-billion-dollar-gift-will-transform-food-banks",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081323",
+  "summary": "NPR's Ailsa Chang talks with Christie Jordan, CEO of the Food Bank of Northeast Arkansas, about how a new gift from philanthropist MacKenzie Scott will affect their operations.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+  "show": "All Things Considered",
+  "date": "2026-12-16T13:00:03Z",
+  "title": "States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6080100",
+  "summary": "A bipartisan group of attorneys general are asking a federal court to force AI developers to adopt new safety practices in face of threats to security and critical infrastructure.",
+  "topics": [
+   "Tech & AI",
+   "Science & health",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "ca2165c6-35eb-461c-9874-7a63dc8332ec": {
+  "id": "ca2165c6-35eb-461c-9874-7a63dc8332ec",
+  "show": "Up First",
+  "date": "2026-12-16T11:07:16Z",
+  "title": "Alex Pretti Murder Charges, G20 Summit Wraps, Ukraine And Russia Swap Prisoners",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080846/alex-pretti-murder-charges-g20-summit-wraps-ukraine-and-russia-swap-prisoners",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5e5f4144-9e1c-47d9-a99e-d56ee28e7d40/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5e5f4144-9e1c-47d9-a99e-d56ee28e7d40&feed=HMwRVgVt&t=podcast&e=nx-s1-6080846&p=510318&d=758&size=12137160",
+  "secs": 758,
+  "story_id": "nx-s1-6080846",
+  "summary": "Minnesota prosecutors have filed murder charges against a Border Patrol agent in the killing of Alex Pretti, setting up a potential legal battle with the federal government.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "8be3d7d9-482b-4187-bffc-20d6637d4d1d": {
+  "id": "8be3d7d9-482b-4187-bffc-20d6637d4d1d",
+  "show": "Fresh Air",
+  "date": "2026-12-16T19:40:22Z",
+  "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081293/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/292ac2cf-4222-4a1f-abb9-a1cd3f6a5a69/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=292ac2cf-4222-4a1f-abb9-a1cd3f6a5a69&feed=jBsBZBHh&t=podcast&e=nx-s1-6081293&p=381444908&d=2734&size=43759159",
+  "secs": 2734,
+  "story_id": "nx-s1-6081293",
+  "summary": "New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy majorities.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "f21df0dd-98f2-4463-b4f9-7ad1b13a64e4": {
+  "id": "f21df0dd-98f2-4463-b4f9-7ad1b13a64e4",
+  "show": "Consider This",
+  "date": "2026-12-16T22:29:19Z",
+  "title": "What does it take to prosecute a federal law enforcement officer?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081498/what-does-it-take-to-prosecute-a-federal-law-enforcement-officer",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/93d97c28-dd6c-448c-9e11-fd9fff7a90f2/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=93d97c28-dd6c-448c-9e11-fd9fff7a90f2&feed=4XF9Dp_o&t=podcast&e=nx-s1-6081498&p=510355&d=441&size=7075675",
+  "secs": 441,
+  "story_id": "nx-s1-6081498",
+  "summary": "Minnesota prosecutors want answers about the fatal shooting of Alex Pretti earlier this year.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "86dc15b8-2b84-4fa3-94d9-a49486d7d4f5": {
+  "id": "86dc15b8-2b84-4fa3-94d9-a49486d7d4f5",
+  "show": "Short Wave",
+  "date": "2026-12-16T08:00:00Z",
+  "title": "2027 science to watch, plus 2026's biggest stories",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6069919/science-stories-2026-ai-el-nino-outbreak",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/2e6a43a3-007e-4608-a13d-5253582e5a4f/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=2e6a43a3-007e-4608-a13d-5253582e5a4f&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069919&p=510351&d=887&size=14193520",
+  "secs": 887,
+  "story_id": "nx-s1-6069919",
+  "summary": "What are NPR’s science reporters keeping an eye on for 2027?",
+  "topics": [
+   "Tech & AI",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "a167f2e9-a775-4190-b2c6-06fc39884eca": {
+  "id": "a167f2e9-a775-4190-b2c6-06fc39884eca",
+  "show": "Planet Money",
+  "date": "2026-12-16T08:00:00Z",
+  "title": "The rise of gift guides and the shop slop industrial complex",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080388/gift-guides-holiday-shopping-affiliate-links-slop",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/fefe5975-f78a-4bec-9973-d1a5a6e265f3/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=fefe5975-f78a-4bec-9973-d1a5a6e265f3&feed=hvWWWzRv&t=podcast&e=nx-s1-6080388&p=510289&d=1822&size=29165676",
+  "secs": 1822,
+  "story_id": "nx-s1-6080388",
+  "summary": "‘Tis the season … of gift guides!",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "1fbc5d40-4830-4359-b1e0-187f81691871": {
+  "id": "1fbc5d40-4830-4359-b1e0-187f81691871",
+  "show": "The Indicator",
+  "date": "2026-12-16T08:00:00Z",
+  "title": "Nvidia hires a corporate babysitter",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080255/nvidia-hires-a-corporate-babysitter",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/56e91e9e-950d-4f58-9fc0-a7a316df18b9/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=56e91e9e-950d-4f58-9fc0-a7a316df18b9&feed=IFy3imsg&t=podcast&e=nx-s1-6080255&p=510325&d=565&size=9042633",
+  "secs": 565,
+  "story_id": "nx-s1-6080255",
+  "summary": "It’s been a tumultuous month for Nvidia.",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d85f858b-b0dc-4e34-a05a-3624fd89c0a1": {
+  "id": "d85f858b-b0dc-4e34-a05a-3624fd89c0a1",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-16T21:00:05Z",
+  "title": "Why 2026 may have created more swing states",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081076/why-2026-may-have-created-more-swing-states",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/ef2a66c5-85f3-4f22-80f3-f7275d71229a/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=ef2a66c5-85f3-4f22-80f3-f7275d71229a&feed=iDPaKWvZ&t=podcast&e=nx-s1-6081076&p=510310&d=1065&size=17049017",
+  "secs": 1065,
+  "story_id": "nx-s1-6081076",
+  "summary": "In the 2026 midterms, Democrats did very well in historically Republican strongholds, like Texas and South Carolina.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "24aa6484-9467-4c33-a18b-c514d48cc3c4": {
+  "id": "24aa6484-9467-4c33-a18b-c514d48cc3c4",
+  "show": "Here & Now",
+  "date": "2026-12-16T20:00:00Z",
+  "title": "Murder charges in Alex Pretti’s death are ‘long overdue,’ says Minneapolis mayor",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081354/murder-charges-in-alex-prettis-death-are-long-overdue-says-minneapolis-mayor",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/3c2cb2eb-0163-4109-a140-7c572ddc1d4c/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=3c2cb2eb-0163-4109-a140-7c572ddc1d4c&feed=XciAg_Eg&t=podcast&e=nx-s1-6081354&p=510051&d=1520&size=24330327",
+  "secs": 1520,
+  "story_id": "nx-s1-6081354",
+  "summary": "A Minnesota court has issued an arrest warrant for a Border Patrol agent who killed Alex Pretti, a U.S.",
+  "topics": [
+   "Tech & AI",
+   "Culture",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "f402fe57-7217-4c59-bae8-104e475d50c7": {
+  "id": "f402fe57-7217-4c59-bae8-104e475d50c7",
+  "show": "State of the World",
+  "date": "2026-12-16T21:36:04Z",
+  "title": "Desperate for opportunity, Senegal’s youth risk their lives in the open sea",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081671/desperate-for-opportunity-senegals-youth-risk-their-lives-in-the-open-sea",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/181fa531-e650-47c6-9b1f-3b95d35d2504/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=181fa531-e650-47c6-9b1f-3b95d35d2504&feed=eZ65RO4U&t=podcast&e=nx-s1-6081671&p=510366&d=270&size=4334698",
+  "secs": 270,
+  "story_id": "nx-s1-6081671",
+  "summary": "More than one hundred people are feared dead after a failed voyage from Bargny, a fishing town in Senegal, to Spain’s Canary Islands.",
+  "topics": [
+   "World",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3cc7c1f9-0188-4359-850e-b9add2fa64e2": {
+  "id": "3cc7c1f9-0188-4359-850e-b9add2fa64e2",
+  "show": "It's Been a Minute",
+  "date": "2026-12-16T08:00:00Z",
+  "title": "The Best and Worst moments of 2026",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080850/the-best-and-worst-moments-of-2026",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/2f24348b-cddb-4f85-bad9-bb21acadcb77/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=2f24348b-cddb-4f85-bad9-bb21acadcb77&feed=eQwWJH5j&t=podcast&e=nx-s1-6080850&p=510317&d=1743&size=27898402",
+  "secs": 1743,
+  "story_id": "nx-s1-6080850",
+  "summary": "Welcome to the fourth annual IBAMMYs Culture Awards, where we reflect and honor the best and worst cultural moments of the year.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "2938e6d8-f8cb-4c9d-8b8e-8393f164e113": {
+  "id": "2938e6d8-f8cb-4c9d-8b8e-8393f164e113",
+  "show": "Life Kit",
+  "date": "2026-12-16T08:00:01Z",
+  "title": "A cardiologist’s advice on caring for your heart",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6079967/a-cardiologists-advice-on-caring-for-your-heart",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/f0dabadd-1468-4e94-b182-4d77b62d961c/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=f0dabadd-1468-4e94-b182-4d77b62d961c&feed=XkY2SBZJ&t=podcast&e=nx-s1-6079967&p=510338&d=878&size=14053086",
+  "secs": 878,
+  "story_id": "nx-s1-6079967",
+  "summary": "We think we know the basics of heart health: do cardio and don’t eat the bad kinds of fatty food.",
+  "topics": [
+   "Culture",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "66b4fd1c-0165-4e90-93ae-a1ee7e43491e": {
+  "id": "66b4fd1c-0165-4e90-93ae-a1ee7e43491e",
+  "show": "Book of the Day",
+  "date": "2026-12-16T08:00:00Z",
+  "title": "Background singer Louvain Demps on the unsung history of Motown's greatest hits",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080398/nprs-book-of-the-day-louvain-demps-one-step-away",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/78e9ea76-563b-4c8c-9efb-21de70ba5ab0/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=78e9ea76-563b-4c8c-9efb-21de70ba5ab0&feed=tZrJMl4P&t=podcast&e=nx-s1-6080398&p=510364&d=603&size=9653230",
+  "secs": 603,
+  "story_id": "nx-s1-6080398",
+  "summary": "You might recognize Louvain Demps’ voice — after all, she sang background vocals for some of Motown’s biggest hits like “Stop!",
+  "topics": [
+   "Culture"
   ],
   "tagged_by": "keywords"
  }
