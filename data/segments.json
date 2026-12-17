@@ -1,53 +1,4 @@
 {
- "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-  "show": "All Things Considered",
-  "date": "2026-12-08T23:15:44Z",
-  "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6061951",
-  "summary": "Before this year, Russians attacked at night with drones that were easier to intercept.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068258/hundreds-are-on-hunger-strike-in-ice-detention-centers-to-protest-conditions": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068258/hundreds-are-on-hunger-strike-in-ice-detention-centers-to-protest-conditions",
-  "show": "All Things Considered",
-  "date": "2026-12-08T22:59:51Z",
-  "title": "Hundreds are on hunger strike in ICE detention centers to protest conditions",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068258/hundreds-are-on-hunger-strike-in-ice-detention-centers-to-protest-conditions",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068258",
-  "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law": {
-  "id": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-  "show": "All Things Considered",
-  "date": "2026-12-08T22:56:49Z",
-  "title": "Supreme Court heads toward possibly dismantling another federal voting law",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068032",
-  "summary": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/09/nx-s1-6069866/doj-accuses-businessman-of-working-with-megaspeed-to-smuggle-nvidia-chips-into-china": {
   "id": "https://www.npr.org/2026/12/09/nx-s1-6069866/doj-accuses-businessman-of-working-with-megaspeed-to-smuggle-nvidia-chips-into-china",
   "show": "Morning Edition",
@@ -3384,6 +3335,169 @@
   "summary": "You might recognize Louvain Demps’ voice — after all, she sang background vocals for some of Motown’s biggest hits like “Stop!",
   "topics": [
    "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+  "show": "All Things Considered",
+  "date": "2026-12-16T23:35:16Z",
+  "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081167",
+  "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+  "show": "All Things Considered",
+  "date": "2026-12-16T23:19:17Z",
+  "title": "Google will let parents, schools turn off AI in Search as part of $1 billion FTC deal",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081521",
+  "summary": "Google makes a deal with the FTC for a record-breaking $1 billion to settle charges on violating children's privacy law.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
+  "show": "All Things Considered",
+  "date": "2026-12-16T23:17:46Z",
+  "title": "A fight over drinking water boils up in Massachusetts",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6059410/a-fight-over-drinking-water-boils-up-in-massachusetts",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6059410",
+  "summary": "A fight is brewing over a large reservoir in rural Massachusetts that provides drinking water for Boston.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:54:29Z",
+  "title": "How is Russia punching above its economic weight?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6079992",
+  "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine.",
+  "topics": [
+   "World",
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:54:00Z",
+  "title": "A round-up of this week's not-so-serious tech stories",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081310",
+  "summary": "This week on Machine Gods — the newest podcast from NPR — hosts Kevin Roose and Casey Newton unpack some not-so-serious tech stories that fell through the cracks.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6071635/deadly-attacks-in-pakistan-threaten-u-s-backed-mining-sector-eyed-by-trump": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6071635/deadly-attacks-in-pakistan-threaten-u-s-backed-mining-sector-eyed-by-trump",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:53:49Z",
+  "title": "Deadly attacks in Pakistan threaten U.S.-backed mining sector eyed by Trump",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6071635/deadly-attacks-in-pakistan-threaten-u-s-backed-mining-sector-eyed-by-trump",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6071635",
+  "summary": "An attack by separatists on a U.S.-backed mine in southwest Pakistan has raised new questions about the security of a sector that earlier captured the imagination of President Trump.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6080854/a-bbc-interview-with-2-schoolgirls-in-1971-has-gone-viral-heres-why": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6080854/a-bbc-interview-with-2-schoolgirls-in-1971-has-gone-viral-heres-why",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:50:57Z",
+  "title": "A BBC interview with 2 schoolgirls in 1971 has gone viral. Here's why",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6080854/a-bbc-interview-with-2-schoolgirls-in-1971-has-gone-viral-heres-why",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6080854",
+  "summary": "In 1971, two schoolgirls told the BBC \"women should be able to do men's jobs,\" and \"wait until I'm grown up, I'll show you.\" 55 years later, their video has gone viral.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:50:52Z",
+  "title": "Who's behind a firm profiting from U.S. rare earth investments? Not even Congress knows",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6081054/whos-behind-a-firm-profiting-from-u-s-rare-earth-investments-not-even-congress-knows",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081054",
+  "summary": "Commerce Secretary Howard Lutnick faces scrutiny for his role in a secretive, multi-billion-dollar deal to mine rare earth minerals.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6076297/un-sec-gen-guterres-warns-impunity-is-contagious-as-his-term-nears-its-end": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6076297/un-sec-gen-guterres-warns-impunity-is-contagious-as-his-term-nears-its-end",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:50:50Z",
+  "title": "UN Sec. Gen. Guterres warns 'impunity is contagious' as his term nears its end",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6076297/un-sec-gen-guterres-warns-impunity-is-contagious-as-his-term-nears-its-end",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6076297",
+  "summary": "Antonio Guterres is wrapping up 10 years as UN Secretary General in a tenure marked by global fractures, a worldwide pandemic, wars in Gaza, Ukraine and Sudan.",
+  "topics": [
+   "World",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/16/nx-s1-6069934/we-talk-with-two-guys-in-space": {
+  "id": "https://www.npr.org/2026/12/16/nx-s1-6069934/we-talk-with-two-guys-in-space",
+  "show": "All Things Considered",
+  "date": "2026-12-16T22:50:45Z",
+  "title": "We talk with two guys in space",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/16/nx-s1-6069934/we-talk-with-two-guys-in-space",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069934",
+  "summary": "NPR's Scott Detrow speaks with astronauts Anil Menon and Joshua Kutryk, who are currently orbiting earth on the International Space Station.",
+  "topics": [
+   "World"
   ],
   "tagged_by": "keywords"
  }
