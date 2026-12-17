@@ -1,169 +1,4 @@
 {
- "https://www.npr.org/2026/12/09/nx-s1-6069866/doj-accuses-businessman-of-working-with-megaspeed-to-smuggle-nvidia-chips-into-china": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6069866/doj-accuses-businessman-of-working-with-megaspeed-to-smuggle-nvidia-chips-into-china",
-  "show": "Morning Edition",
-  "date": "2026-12-09T11:41:59Z",
-  "title": "DOJ accuses businessman of working with Megaspeed to smuggle Nvidia chips into China",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069866/doj-accuses-businessman-of-working-with-megaspeed-to-smuggle-nvidia-chips-into-china",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069866",
-  "summary": "The Justice Department unsealed an indictment Tuesday related to the investigation about Nvidia hardware smuggling into China.",
-  "topics": [
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6069785/former-fbi-deputy-director-on-new-indictments-in-nvidia-chip-smuggling-case": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6069785/former-fbi-deputy-director-on-new-indictments-in-nvidia-chip-smuggling-case",
-  "show": "Morning Edition",
-  "date": "2026-12-09T11:41:54Z",
-  "title": "Former FBI deputy director on new indictments in Nvidia chip smuggling case",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069785/former-fbi-deputy-director-on-new-indictments-in-nvidia-chip-smuggling-case",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069785",
-  "summary": "NPR's A Martinez speaks with former FBI Deputy Director Andrew McCabe about the new indictments in the investigation into the smuggling of Nvidia hardware to China.",
-  "topics": [
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6069839/lawmakers-reach-deal-on-aviation-safety-reforms": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6069839/lawmakers-reach-deal-on-aviation-safety-reforms",
-  "show": "Morning Edition",
-  "date": "2026-12-09T11:41:50Z",
-  "title": "Lawmakers reach deal on aviation safety reforms",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069839/lawmakers-reach-deal-on-aviation-safety-reforms",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069839",
-  "summary": "Congressional leaders reached an elusive deal on aviation safety reforms this week on after the deadly midair collision near Washington, D.C.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-  "show": "Morning Edition",
-  "date": "2026-12-09T10:00:00Z",
-  "title": "'We are outside of society,' says deportee as U.S. Supreme Court weighs Trump policy",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6053937/supreme-court-third-country-deportation",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6053937",
-  "summary": "The Supreme Court will weigh the legality of the Trump administration's policy on deporting migrants to countries where they have no prior ties; immigration advocates warn of torture and abuse.",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6064816/morning-news-brief": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6064816/morning-news-brief",
-  "show": "Morning Edition",
-  "date": "2026-12-09T09:43:39Z",
-  "title": "Morning news brief",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6064816/morning-news-brief",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6064816",
-  "summary": "Man accused of working with Megaspeed to smuggle Nvidia chips into China, Supreme Court to hear case on third country deportations, Fed expected to raise interest rates.",
-  "topics": [
-   "World",
-   "Tech & AI",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6069528/alexandria-ocasio-cortez-announces-run-for-u-s-senate": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6069528/alexandria-ocasio-cortez-announces-run-for-u-s-senate",
-  "show": "Morning Edition",
-  "date": "2026-12-09T09:43:35Z",
-  "title": "Alexandria Ocasio-Cortez announces run for U.S. Senate",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069528/alexandria-ocasio-cortez-announces-run-for-u-s-senate",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069528",
-  "summary": "NPR's Leila Fadel speaks with political strategist Rebecca Katz about Democratic Representative Alexandria Ocasio-Cortez's decision to run for U.S.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6069617/former-house-speaker-nancy-pelosi-bids-farewell-with-speech-to-congress": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6069617/former-house-speaker-nancy-pelosi-bids-farewell-with-speech-to-congress",
-  "show": "Morning Edition",
-  "date": "2026-12-09T09:43:29Z",
-  "title": "Former House Speaker Nancy Pelosi bids farewell with speech to Congress",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069617/former-house-speaker-nancy-pelosi-bids-farewell-with-speech-to-congress",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069617",
-  "summary": "Former House Speaker Nancy Pelosi reflected on nearly 40 years in Congress in a final speech to her colleagues in the House of Representatives.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6069907/cia-interfered-with-havana-syndrome-research-government-report-says": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6069907/cia-interfered-with-havana-syndrome-research-government-report-says",
-  "show": "Morning Edition",
-  "date": "2026-12-09T09:43:21Z",
-  "title": "CIA interfered with 'Havana syndrome' research, government report says",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069907/cia-interfered-with-havana-syndrome-research-government-report-says",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069907",
-  "summary": "NPR's Leila Fadel speaks with journalist Michael Rey about a new government report that acknowledges the CIA manipulated research into \"Havana Syndrome\" and pressured doctors to misdiagnose victims.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6069796/new-york-city-mayor-zohran-mamdani-unveils-proposal-to-tax-the-rich": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6069796/new-york-city-mayor-zohran-mamdani-unveils-proposal-to-tax-the-rich",
-  "show": "Morning Edition",
-  "date": "2026-12-09T09:43:12Z",
-  "title": "New York City Mayor Zohran Mamdani unveils proposal to tax the rich",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069796/new-york-city-mayor-zohran-mamdani-unveils-proposal-to-tax-the-rich",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069796",
-  "summary": "New York City Mayor Zohran Mamdani unveiled a proposal for how he would raise taxes on wealthy New Yorkers and big businesses, pairing the announcement with a rally in Brooklyn Tuesday evening.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain": {
-  "id": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-  "show": "Morning Edition",
-  "date": "2026-12-09T09:43:01Z",
-  "title": "Study finds retraining the brain could help those with chronic pain",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6065245",
-  "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate towards a \"punishment-learning\" brain state, and that treatments that encourage the brain to be more flexible may help.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/09/nx-s1-6070629/trump-administration-faces-supreme-court-questions-on-third-country-deportations": {
   "id": "https://www.npr.org/2026/12/09/nx-s1-6070629/trump-administration-faces-supreme-court-questions-on-third-country-deportations",
   "show": "All Things Considered",
@@ -329,40 +164,6 @@
   ],
   "tagged_by": "keywords"
  },
- "09957e70-eb15-4f6c-8ce6-2814c5c4f42a": {
-  "id": "09957e70-eb15-4f6c-8ce6-2814c5c4f42a",
-  "show": "Up First",
-  "date": "2026-12-09T10:34:10Z",
-  "title": "Nvidia Chip Smuggling, SCOTUS Third Country Deportations, Fed Interest Rates",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6070438/nvidia-chip-smuggling-scotus-third-country-deportations-fed-interest-rates",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/734bb436-3bf7-43ee-8e97-1bcac55fcc59/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=734bb436-3bf7-43ee-8e97-1bcac55fcc59&feed=HMwRVgVt&t=podcast&e=nx-s1-6070438&p=510318&d=746&size=11950333",
-  "secs": 746,
-  "story_id": "nx-s1-6070438",
-  "summary": "A new federal indictment alleges that a Chinese businessman worked with Megaspeed, the company at the center of the Nvidia scandal, to smuggle advanced AI chips into China.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "1fce2cc8-a695-42f0-af2f-3a86f0f56ade": {
-  "id": "1fce2cc8-a695-42f0-af2f-3a86f0f56ade",
-  "show": "Fresh Air",
-  "date": "2026-12-09T18:47:22Z",
-  "title": "A portrait of the first American pope",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6070610/a-portrait-of-the-first-american-pope",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/6b1a1d47-f6d8-440a-9734-fb62b3fdb921/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=6b1a1d47-f6d8-440a-9734-fb62b3fdb921&feed=jBsBZBHh&t=podcast&e=nx-s1-6070610&p=381444908&d=2762&size=44200504",
-  "secs": 2762,
-  "story_id": "nx-s1-6070610",
-  "summary": "How did Robert Prevost, from the South Side of Chicago, become Pope Leo XIV?",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
  "e9f938fe-10e1-40af-a5b5-219a24e01e54": {
   "id": "e9f938fe-10e1-40af-a5b5-219a24e01e54",
   "show": "Consider This",
@@ -377,59 +178,6 @@
   "topics": [
    "Politics",
    "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "44d3dc90-aed4-4f72-98f4-261a9f4b1d64": {
-  "id": "44d3dc90-aed4-4f72-98f4-261a9f4b1d64",
-  "show": "Short Wave",
-  "date": "2026-12-09T08:00:00Z",
-  "title": "The big problem with using AI in science",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6054167/ai-google-science-chess-chatgpt",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/1175fd24-4562-4cf9-a587-bd7f412b973b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=1175fd24-4562-4cf9-a587-bd7f412b973b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6054167&p=510351&d=924&size=14789948",
-  "secs": 924,
-  "story_id": "nx-s1-6054167",
-  "summary": "In the past few years, we’ve seen modern AI systems – usually advanced neural networks – predict solutions to a number of problems that humans have spent decades on: protein folding , the Navier-Stoke",
-  "topics": [
-   "Tech & AI",
-   "Culture",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "c970b3bf-e1a9-4882-b9aa-ee689421c7ae": {
-  "id": "c970b3bf-e1a9-4882-b9aa-ee689421c7ae",
-  "show": "Planet Money",
-  "date": "2026-12-09T08:00:00Z",
-  "title": "The most important number in the economy is acting weird right now",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069798/10-year-treasury-interest-rates",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/a72c922e-c027-44a2-8109-11a0ae7e5ad9/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=a72c922e-c027-44a2-8109-11a0ae7e5ad9&feed=hvWWWzRv&t=podcast&e=nx-s1-6069798&p=510289&d=1297&size=20758427",
-  "secs": 1297,
-  "story_id": "nx-s1-6069798",
-  "summary": "There is a number that rules our economic lives, and it’s been acting very weird this year.",
-  "topics": [
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "b482bdbd-9448-4f34-97a4-a88453c5a848": {
-  "id": "b482bdbd-9448-4f34-97a4-a88453c5a848",
-  "show": "The Indicator",
-  "date": "2026-12-09T08:00:00Z",
-  "title": "Would you let an AI agent read your emails to save $54?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069926/would-you-let-an-ai-agent-read-your-emails-to-save-54",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8fffed2f-790d-411f-8109-7170bdb270fd/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8fffed2f-790d-411f-8109-7170bdb270fd&feed=IFy3imsg&t=podcast&e=nx-s1-6069926&p=510325&d=569&size=9113248",
-  "secs": 569,
-  "story_id": "nx-s1-6069926",
-  "summary": "From price matching to privacy risks, AI agents are changing how we spend .",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Culture"
   ],
   "tagged_by": "keywords"
  },
@@ -468,23 +216,6 @@
   ],
   "tagged_by": "keywords"
  },
- "a1aa9e0c-2f69-49aa-8e5a-30e2de3ef8f2": {
-  "id": "a1aa9e0c-2f69-49aa-8e5a-30e2de3ef8f2",
-  "show": "Pop Culture Happy Hour",
-  "date": "2026-12-09T08:00:00Z",
-  "title": "Grand Theft Auto VI",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069323/grand-theft-auto-vi-is-so-good-its-criminal-no-literally",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/86fca280-4123-4ab9-91da-1bf7bd7116d0/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=86fca280-4123-4ab9-91da-1bf7bd7116d0&feed=QGMNw0q1&t=podcast&e=nx-s1-6069323&p=510282&d=1730&size=27686937",
-  "secs": 1730,
-  "story_id": "nx-s1-6069323",
-  "summary": "The latest installment of the beloved video game franchise, Grand Theft Auto VI is having a cultural moment and breaking sales records.",
-  "topics": [
-   "Culture",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
  "f325dab9-f870-461f-87f7-c979613b1073": {
   "id": "f325dab9-f870-461f-87f7-c979613b1073",
   "show": "State of the World",
@@ -498,55 +229,6 @@
   "summary": "Russia’s approach to its war in Ukraine is changing.",
   "topics": [
    "World"
-  ],
-  "tagged_by": "keywords"
- },
- "63f4be2e-c3b7-48d6-8ed9-0f67a534f0bf": {
-  "id": "63f4be2e-c3b7-48d6-8ed9-0f67a534f0bf",
-  "show": "It's Been a Minute",
-  "date": "2026-12-09T08:00:00Z",
-  "title": "The South still has something to say",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6070435/the-south-still-has-something-to-say",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/589cbb99-4de7-44a4-80af-77660516725f/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=589cbb99-4de7-44a4-80af-77660516725f&feed=eQwWJH5j&t=podcast&e=nx-s1-6070435&p=510317&d=1467&size=23476811",
-  "secs": 1467,
-  "story_id": "nx-s1-6070435",
-  "summary": "The South has always had something to say.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "65b9c178-c9e4-4b6c-965b-30a548a221c1": {
-  "id": "65b9c178-c9e4-4b6c-965b-30a548a221c1",
-  "show": "Life Kit",
-  "date": "2026-12-09T07:59:59Z",
-  "title": "Need to be more organized about…everything? Start here.",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069918/need-to-be-more-organized-about-everything-start-here",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/e082ec16-2f7f-4ad5-8d2b-86e8a50d01db/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=e082ec16-2f7f-4ad5-8d2b-86e8a50d01db&feed=XkY2SBZJ&t=podcast&e=nx-s1-6069918&p=510338&d=1118&size=17898729",
-  "secs": 1118,
-  "story_id": "nx-s1-6069918",
-  "summary": "So often, sorting old paperwork or decluttering your closet falls to the bottom of our to-do lists.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "15c3a6ca-c492-4db6-958a-f64a211685dd": {
-  "id": "15c3a6ca-c492-4db6-958a-f64a211685dd",
-  "show": "Book of the Day",
-  "date": "2026-12-09T08:00:00Z",
-  "title": "Ian Rankin's latest murder mystery takes place in a London high-rise",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/09/nx-s1-6069940/nprs-book-of-the-day-ian-rankin-the-heights",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/dbf51e35-2d71-446a-b173-e6b07081b447/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=dbf51e35-2d71-446a-b173-e6b07081b447&feed=tZrJMl4P&t=podcast&e=nx-s1-6069940&p=510364&d=545&size=8721599",
-  "secs": 545,
-  "story_id": "nx-s1-6069940",
-  "summary": "An 18-story London high-rise is the setting for Ian Rankin’s latest mystery.",
-  "topics": [
-   "Culture"
   ],
   "tagged_by": "keywords"
  },
@@ -3498,6 +3180,274 @@
   "summary": "NPR's Scott Detrow speaks with astronauts Anil Menon and Joshua Kutryk, who are currently orbiting earth on the International Space Station.",
   "topics": [
    "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+  "show": "Morning Edition",
+  "date": "2026-12-17T16:08:21Z",
+  "title": "Epstein survivor reacts to Trump's veto of Epstein transparency legislation",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6082670/epstein-survivor-reacts-to-trumps-veto-of-epstein-transparency-legislation",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6082670",
+  "summary": "NPR speaks with Dani Bensky, a survivor of Jeffrey Epstein's abuse, about President Trump's late night veto of Epstein transparency legislation.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6081558/college-sports-bill-faces-u-s-senate": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6081558/college-sports-bill-faces-u-s-senate",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:27:00Z",
+  "title": "College sports bill faces U.S. Senate",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6081558/college-sports-bill-faces-u-s-senate",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081558",
+  "summary": "A bill that would enact major reforms in college sports to issues like transfers, eligibility, NIL deals and international student participation has passed the House and now faces Senate action.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:26:44Z",
+  "title": "Four states are suing AI giants. New Mexico's attorney general explains why",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081325",
+  "summary": "Four states are invoking longstanding law to address the risks of advanced AI.",
+  "topics": [
+   "Tech & AI",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:26:05Z",
+  "title": "States sue AI firms",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6081568/states-sue-ai-firms",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081568",
+  "summary": "The attorneys general from four states are suing AI companies.",
+  "topics": [
+   "Tech & AI",
+   "Science & health",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:25:16Z",
+  "title": "Swing voters weigh in on Nvidia scandal",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6078654",
+  "summary": "As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S.",
+  "topics": [
+   "Politics",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:24:27Z",
+  "title": "U.S. life expectancy hits another all-time high",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6078156",
+  "summary": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6081329/author-sarah-isgur-discusses-scotus-decision-to-review-e-jean-carrolls-case": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6081329/author-sarah-isgur-discusses-scotus-decision-to-review-e-jean-carrolls-case",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:24:09Z",
+  "title": "Author Sarah Isgur discusses SCOTUS decision to review E. Jean Carroll's case",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6081329/author-sarah-isgur-discusses-scotus-decision-to-review-e-jean-carrolls-case",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081329",
+  "summary": "NPR's Michel Martin asks SCOTUSblog editor Sarah Isgur about a Supreme Court review of the Justice Department's appeal of E.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6081635/supreme-court-to-hear-dojs-appeal-on-e-jean-carrolls-case": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6081635/supreme-court-to-hear-dojs-appeal-on-e-jean-carrolls-case",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:23:56Z",
+  "title": "Supreme Court to hear DOJ's appeal on E. Jean Carroll's case",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6081635/supreme-court-to-hear-dojs-appeal-on-e-jean-carrolls-case",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081635",
+  "summary": "The Supreme Court has revived President Trump's challenge to a multimillion-dollar jury award won by writer E.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6078548/u-s-military-turns-to-nascar-for-battlefield-equipment": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6078548/u-s-military-turns-to-nascar-for-battlefield-equipment",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:23:38Z",
+  "title": "U.S. military turns to NASCAR for battlefield equipment",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6078548/u-s-military-turns-to-nascar-for-battlefield-equipment",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6078548",
+  "summary": "The Pentagon wants more speed out of its contracts, and lately it has been turning to some experts in moving fast: North Carolina's NASCAR race teams and their suppliers.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/17/nx-s1-6073237/justice-department-reaches-settlement-to-improve-alabama-prisons": {
+  "id": "https://www.npr.org/2026/12/17/nx-s1-6073237/justice-department-reaches-settlement-to-improve-alabama-prisons",
+  "show": "Morning Edition",
+  "date": "2026-12-17T09:22:27Z",
+  "title": "Justice Department reaches settlement to improve Alabama prisons",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6073237/justice-department-reaches-settlement-to-improve-alabama-prisons",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6073237",
+  "summary": "The Department of Justice says it reached a settlement to improve Alabama prisons, but former inmates are skeptical that change will come.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "6d03c8a4-8d2f-43e8-a160-5fc69b9ba3f8": {
+  "id": "6d03c8a4-8d2f-43e8-a160-5fc69b9ba3f8",
+  "show": "Up First",
+  "date": "2026-12-17T10:57:21Z",
+  "title": "Lutnick Testifies On Capitol Hill, Trump Vetoes Epstein Bill, SCOTUS E. Jean Carroll",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6082276/lutnick-testifies-on-capitol-hill-trump-vetoes-epstein-bill-scotus-e-jean-carroll",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dde2a839-7b61-4a59-b947-b8b05ccc7d2c/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dde2a839-7b61-4a59-b947-b8b05ccc7d2c&feed=HMwRVgVt&t=podcast&e=nx-s1-6082276&p=510318&d=764&size=12233709",
+  "secs": 764,
+  "story_id": "nx-s1-6082276",
+  "summary": "Commerce Secretary Howard Lutnick faces bipartisan scrutiny on Capitol Hill today over his department’s handling of AI chip export restrictions and China’s access to advanced American technology.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "a9541744-2d6d-4849-9ec2-6ae8f9017495": {
+  "id": "a9541744-2d6d-4849-9ec2-6ae8f9017495",
+  "show": "Fresh Air",
+  "date": "2026-12-17T18:25:59Z",
+  "title": "Carrie Coon on Catholic guilt, corsets, and sober life",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6082822/carrie-coon-on-catholic-guilt-corsets-and-sober-life",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/36cc7021-7e87-4fd3-b417-87b2f97010ea/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=36cc7021-7e87-4fd3-b417-87b2f97010ea&feed=jBsBZBHh&t=podcast&e=nx-s1-6082822&p=381444908&d=2708&size=43344524",
+  "secs": 2708,
+  "story_id": "nx-s1-6082822",
+  "summary": "In her new movie, The Liberation , Carrie Coon plays a Holocaust survivor who abandons her family for a cult.",
+  "topics": [
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d76e4b05-e330-4b2b-9e4e-fcf317284339": {
+  "id": "d76e4b05-e330-4b2b-9e4e-fcf317284339",
+  "show": "The Indicator",
+  "date": "2026-12-17T08:00:00Z",
+  "title": "The year in tariff refunds, corporate campaign reform, and a cartoon coyote",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6081750/the-year-in-tariff-refunds-corporate-campaign-reform-and-a-cartoon-coyote",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/473665d6-3998-496c-a40f-5eca42ada1f0/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=473665d6-3998-496c-a40f-5eca42ada1f0&feed=IFy3imsg&t=podcast&e=nx-s1-6081750&p=510325&d=537&size=8597486",
+  "secs": 537,
+  "story_id": "nx-s1-6081750",
+  "summary": "The Indicator checks back in on Montana trying to get big money out of politics, small businesses and their promised tariff refunds, and if a shelved cartoon coyote got a happy ending.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "4f7533fc-4db5-4633-9fdf-867ab8ed8186": {
+  "id": "4f7533fc-4db5-4633-9fdf-867ab8ed8186",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-12-17T08:00:00Z",
+  "title": "Dune: Part Three",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6081176/dune-part-three-winds-down-the-story-of-spice-world",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/b6d3f582-805c-492a-b7c0-722014dfcd73/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=b6d3f582-805c-492a-b7c0-722014dfcd73&feed=QGMNw0q1&t=podcast&e=nx-s1-6081176&p=510282&d=1304&size=20872507",
+  "secs": 1304,
+  "story_id": "nx-s1-6081176",
+  "summary": "Timothée Chalamet and Zendaya reunite to close out the Dune trilogy – but does Dune: Part Three reach a satisfying ending?",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "e03ef674-b33d-4f7e-8322-e1459f394c73": {
+  "id": "e03ef674-b33d-4f7e-8322-e1459f394c73",
+  "show": "Throughline",
+  "date": "2026-12-17T08:05:01Z",
+  "title": "400 years of sweetness",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6080189/400-years-of-sweetness",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/e0c371c4-00c7-4a68-8f1f-dafaef288d38/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=e0c371c4-00c7-4a68-8f1f-dafaef288d38&feed=gvAZ3nqF&t=podcast&e=nx-s1-6080189&p=510333&d=3138&size=50217882",
+  "secs": 3138,
+  "story_id": "nx-s1-6080189",
+  "summary": "In the 1970s, a CEO named Dwayne Andreas hit on an idea: take surplus corn from America's heartland, process it into a sweetener, and start selling it to anyone who would buy, all in the name of patriotism.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "b0b5ccdf-c4f6-4742-9071-b348bb44c099": {
+  "id": "b0b5ccdf-c4f6-4742-9071-b348bb44c099",
+  "show": "Book of the Day",
+  "date": "2026-12-17T08:00:00Z",
+  "title": "'The Night Circus' author Erin Morgenstern's tips on writing: 'Be messy'",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/17/nx-s1-6082158/nprs-book-of-the-day-erin-morgenstern-the-night-circus",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/2e864f89-8bc9-433c-a1e2-7b9788f9ee9f/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=2e864f89-8bc9-433c-a1e2-7b9788f9ee9f&feed=tZrJMl4P&t=podcast&e=nx-s1-6082158&p=510364&d=616&size=9860955",
+  "secs": 616,
+  "story_id": "nx-s1-6082158",
+  "summary": "It’s been 15 years since The Night Circus by Erin Morgenstern came out.",
+  "topics": [
+   "Culture"
   ],
   "tagged_by": "keywords"
  }
