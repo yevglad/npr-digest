@@ -1,169 +1,4 @@
 {
- "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
-  "show": "Morning Edition",
-  "date": "2026-12-11T11:38:54Z",
-  "title": "Economist discusses latest Consumer Price Index report",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6070992",
-  "summary": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6071030/luigi-mangione-will-face-state-murder-trial-judge-rules": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6071030/luigi-mangione-will-face-state-murder-trial-judge-rules",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:42:46Z",
-  "title": "Luigi Mangione will face state murder trial, judge rules",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6071030/luigi-mangione-will-face-state-murder-trial-judge-rules",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6071030",
-  "summary": "A judge ruled that Luigi Mangione, the man accused of killing a health care CEO on a Manhattan street, will stand trial for murder after his lawyers sought to have the charges dismissed.",
-  "topics": [
-   "Science & health",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6071768/rep-raja-krishnamoorthi-on-jensen-huangs-third-appearance-before-congress": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6071768/rep-raja-krishnamoorthi-on-jensen-huangs-third-appearance-before-congress",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:42:32Z",
-  "title": "Rep. Raja Krishnamoorthi on Jensen Huang's third appearance before Congress",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6071768/rep-raja-krishnamoorthi-on-jensen-huangs-third-appearance-before-congress",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6071768",
-  "summary": "NPR's A Martínez speaks with Rep.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6070724/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6070724/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:42:16Z",
-  "title": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6070724/lawmakers-call-nvidia-scandal-a-counterintelligence-catastrophe-after-hearing",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6070724",
-  "summary": "Jensen Huang once again answered lawmakers' questions about chip diversion to China and his relationship with a woman suspected of having connections to Chinese intelligence.",
-  "topics": [
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:41:41Z",
-  "title": "What does CVS breakup say about the state of U.S. healthcare?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068140",
-  "summary": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:41:22Z",
-  "title": "Senior economist discusses latest stock market downturn",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6072191",
-  "summary": "NPR's Steve Inskeep speaks with Mark Zandi, chief economist at Moody's Analytics, about the stock market downturn following Thursday's inflation report.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:41:03Z",
-  "title": "Stocks tumble as investors shift away from AI",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6072184/stocks-tumble-as-investors-shift-away-from-ai",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6072184",
-  "summary": "The Dow and the tech-heavy NASDAQ fell more than 3% on Thursday.",
-  "topics": [
-   "Tech & AI",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:40:42Z",
-  "title": "A Kansas mayor detained by ICE faces fears of deportation",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6068022/a-kansas-mayor-detained-by-ice-faces-fears-of-deportation",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6068022",
-  "summary": "Joe Ceballos was mayor of Coldwater, Kansas, until the state charged him with voter fraud.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:40:24Z",
-  "title": "Italy's Meloni emerges as far right's power broker",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6071833",
-  "summary": "As Europe's nationalist right gains electoral ground, Italy's Prime Minister Giorgia Meloni is emerging as a key power broker.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/11/nx-s1-6071845/texas-to-decide-on-spacex-land-purchase-request": {
-  "id": "https://www.npr.org/2026/12/11/nx-s1-6071845/texas-to-decide-on-spacex-land-purchase-request",
-  "show": "Morning Edition",
-  "date": "2026-12-11T09:40:05Z",
-  "title": "Texas to decide on SpaceX land purchase request",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6071845/texas-to-decide-on-spacex-land-purchase-request",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6071845",
-  "summary": "The Texas Parks and Wildlife Commission will meet Friday to discuss a request from SpaceX to purchase roughly 1,300 acres of Boca Chica State Park.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque": {
   "id": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque",
   "show": "All Things Considered",
@@ -327,24 +162,6 @@
   ],
   "tagged_by": "keywords"
  },
- "efe42c9d-a8f3-4384-8e64-b8ef6c33a1c1": {
-  "id": "efe42c9d-a8f3-4384-8e64-b8ef6c33a1c1",
-  "show": "Up First",
-  "date": "2026-12-11T10:41:55Z",
-  "title": "Israel's New Prime Minister, Nvidia House Intelligence Hearing, Wall Street Selloff",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6072949/israels-new-prime-minister-nvidia-house-intelligence-hearing-wall-street-selloff",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/da93c8ca-775c-448a-9296-fb37bab9c6d8/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=da93c8ca-775c-448a-9296-fb37bab9c6d8&feed=HMwRVgVt&t=podcast&e=nx-s1-6072949&p=510318&d=738&size=11822020",
-  "secs": 738,
-  "story_id": "nx-s1-6072949",
-  "summary": "Israel’s new Prime Minister Gadi Eisenkot is pledging to rebuild the country’s ties with the world, but faces pressure from international leaders to make significant changes to Israel’s policies Nvidi",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
  "3c1c046a-8e16-4409-9c2e-17bf192f8ea3": {
   "id": "3c1c046a-8e16-4409-9c2e-17bf192f8ea3",
   "show": "Fresh Air",
@@ -358,24 +175,6 @@
   "summary": "In a recent onstage interview, Paul McCartney spoke with Terry Gross about growing up in Liverpool in the wake of World War II, the death of his mother when he was 14, the early days of the Beatles, t",
   "topics": [
    "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "8d5bfe4f-5e7c-4df7-851a-d9f139f80eb2": {
-  "id": "8d5bfe4f-5e7c-4df7-851a-d9f139f80eb2",
-  "show": "Fresh Air",
-  "date": "2026-12-11T18:00:01Z",
-  "title": "Can the lessons of 1929 prevent another crash?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6072042/can-the-lessons-of-1929-prevent-another-crash",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/36c578b5-dfba-460e-b86e-1502296fdcdd/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=36c578b5-dfba-460e-b86e-1502296fdcdd&feed=jBsBZBHh&t=podcast&e=nx-s1-6072042&p=381444908&d=2745&size=43923396",
-  "secs": 2745,
-  "story_id": "nx-s1-6072042",
-  "summary": "Is the U.S. economy headed towared another crisis?",
-  "topics": [
-   "Politics",
-   "Tech & AI",
-   "Economy"
   ],
   "tagged_by": "keywords"
  },
@@ -395,22 +194,6 @@
   ],
   "tagged_by": "keywords"
  },
- "5c849d55-f139-4da3-9167-c1370a63c6b7": {
-  "id": "5c849d55-f139-4da3-9167-c1370a63c6b7",
-  "show": "Short Wave",
-  "date": "2026-12-11T08:00:00Z",
-  "title": "Two surprising ways your sleep changes your health",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6069765/health-sleep-weight-loss",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/8c5e6139-4723-4cbb-8a95-021dd1ce46df/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=8c5e6139-4723-4cbb-8a95-021dd1ce46df&feed=F0qJcgXZ&t=podcast&e=nx-s1-6069765&p=510351&d=496&size=7948792",
-  "secs": 496,
-  "story_id": "nx-s1-6069765",
-  "summary": "Most of us have heard that sleep is important.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
  "665ce454-5c59-4765-bec6-5ead5765610c": {
   "id": "665ce454-5c59-4765-bec6-5ead5765610c",
   "show": "Planet Money",
@@ -424,24 +207,6 @@
   "summary": "Over the past few years, beach houses on coastlines around the country have been falling into the sea, leaving behind floating debris fields and millions of dollars in clean up.",
   "topics": [
    "Politics",
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "06f764e3-28d7-4d32-b657-35eca3347981": {
-  "id": "06f764e3-28d7-4d32-b657-35eca3347981",
-  "show": "The Indicator",
-  "date": "2026-12-11T08:00:00Z",
-  "title": "Less red tape for the grid, no more TikTok for the kids, and a crazy eBay bid",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6072957/less-red-tape-for-the-grid-no-more-tiktok-for-the-kids-and-a-crazy-ebay-bid",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/67921109-eaa1-4f79-b1ee-242fc3ca22be/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=67921109-eaa1-4f79-b1ee-242fc3ca22be&feed=IFy3imsg&t=podcast&e=nx-s1-6072957&p=510325&d=533&size=8531449",
-  "secs": 533,
-  "story_id": "nx-s1-6072957",
-  "summary": "This week’s indicators: Why a permitting bill could lower energy costs, Australia’s social media ban for kids, and GameStop’s bizarre $100 million eBay auction.",
-  "topics": [
-   "Tech & AI",
    "Economy",
    "Culture"
   ],
@@ -465,39 +230,6 @@
   ],
   "tagged_by": "keywords"
  },
- "2e9160c4-df89-4976-8f49-94ac7202e541": {
-  "id": "2e9160c4-df89-4976-8f49-94ac7202e541",
-  "show": "Here & Now",
-  "date": "2026-12-11T17:00:01Z",
-  "title": "Gonzo remembers Michael Caine, his ‘Muppet Christmas Carol’ co-star",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6072026/gonzo-remembers-michael-caine-his-muppet-christmas-carol-co-star",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/8c088a85-34f7-4d96-8bdf-0b0b12fb2ef6/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=8c088a85-34f7-4d96-8bdf-0b0b12fb2ef6&feed=XciAg_Eg&t=podcast&e=nx-s1-6072026&p=510051&d=1542&size=24672635",
-  "secs": 1542,
-  "story_id": "nx-s1-6072026",
-  "summary": "“The Muppet Christmas Carol” came out 24 years ago, but returns to theaters every year.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "99ad09bc-1d15-4125-a49a-44137eb13740": {
-  "id": "99ad09bc-1d15-4125-a49a-44137eb13740",
-  "show": "Pop Culture Happy Hour",
-  "date": "2026-12-11T08:00:00Z",
-  "title": "The Murder of JonBenét Ramsey and What’s Making Us Happy",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6071617/the-murder-of-jonbenet-ramsey-scolds-you-for-watching-it",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/196a5fcf-6f59-4062-97ae-a05d37fb520c/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=196a5fcf-6f59-4062-97ae-a05d37fb520c&feed=QGMNw0q1&t=podcast&e=nx-s1-6071617&p=510282&d=1490&size=23842526",
-  "secs": 1490,
-  "story_id": "nx-s1-6071617",
-  "summary": "A new Netflix series dramatizes one of the biggest true crime stories of the '90s: The Murder of JonBenét Ramsey .",
-  "topics": [
-   "Politics",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
  "a2294056-8d45-453d-b856-066e3f60cf7a": {
   "id": "a2294056-8d45-453d-b856-066e3f60cf7a",
   "show": "State of the World",
@@ -513,88 +245,6 @@
    "Economy",
    "Culture",
    "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "b7ca0a06-d338-4018-83b6-0321978e905f": {
-  "id": "b7ca0a06-d338-4018-83b6-0321978e905f",
-  "show": "It's Been a Minute",
-  "date": "2026-12-11T08:00:00Z",
-  "title": "How art can heal a family’s grief",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6071676/how-art-can-heal-a-familys-grief",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/a4431b5c-f319-4db7-818e-1bb64a5696a3/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=a4431b5c-f319-4db7-818e-1bb64a5696a3&feed=eQwWJH5j&t=podcast&e=nx-s1-6071676&p=510317&d=1338&size=21412510",
-  "secs": 1338,
-  "story_id": "nx-s1-6071676",
-  "summary": "One of the most critically acclaimed films of 2026 asks us to confront our grief without judgement.",
-  "topics": [
-   "Culture",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "b0d8c951-9012-45e5-832d-ccbfb81ba2a7": {
-  "id": "b0d8c951-9012-45e5-832d-ccbfb81ba2a7",
-  "show": "Code Switch",
-  "date": "2026-12-11T08:00:04Z",
-  "title": "Jacky Liang and the trope of Black on Asian crime",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6070827/jacky-liang-and-the-trope-of-black-on-asian-crime",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/ca494aa4-6e43-49d8-8d0c-2267a31f00a6/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=ca494aa4-6e43-49d8-8d0c-2267a31f00a6&feed=KTjArdE7&t=podcast&e=nx-s1-6070827&p=510312&d=1602&size=25632666",
-  "secs": 1602,
-  "story_id": "nx-s1-6070827",
-  "summary": "The horrific killing of Liang Jiecai, also known as Jacky Liang, has reignited conversations about about violence on the subways, Black criminality and tensions between the Asian and Black communities.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "ebea003d-4d8a-4fae-8cb3-b14cccab40a6": {
-  "id": "ebea003d-4d8a-4fae-8cb3-b14cccab40a6",
-  "show": "Life Kit",
-  "date": "2026-12-11T08:00:02Z",
-  "title": "How to cope if you’re struggling to find a job",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6071742/how-to-cope-if-youre-struggling-to-find-a-job",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/be39d27e-c4c7-4874-9221-6eb9d2aeba74/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=be39d27e-c4c7-4874-9221-6eb9d2aeba74&feed=XkY2SBZJ&t=podcast&e=nx-s1-6071742&p=510338&d=1224&size=19589373",
-  "secs": 1224,
-  "story_id": "nx-s1-6071742",
-  "summary": "Long-term unemployment can lead to more than just financial worries.",
-  "topics": [
-   "Economy",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "b67d95db-98bf-49f5-82e3-f13b51353032": {
-  "id": "b67d95db-98bf-49f5-82e3-f13b51353032",
-  "show": "Book of the Day",
-  "date": "2026-12-11T08:00:00Z",
-  "title": "New work from Irish authors Louise Kennedy and Colm Tóibín returns to familiar places",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6072517/nprs-book-of-the-day-stations-the-bridge",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/ee1c109d-3b41-4c7c-a383-9205401f67fb/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=ee1c109d-3b41-4c7c-a383-9205401f67fb&feed=tZrJMl4P&t=podcast&e=nx-s1-6072517&p=510364&d=1058&size=16929898",
-  "secs": 1058,
-  "story_id": "nx-s1-6072517",
-  "summary": "In today’s episode, two Irish authors revisit characters and settings that have appeared previously in their work.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "ef980a10-b827-40ab-82d1-bcb92bf7b3a8": {
-  "id": "ef980a10-b827-40ab-82d1-bcb92bf7b3a8",
-  "show": "TED Radio Hour",
-  "date": "2026-12-11T08:00:00Z",
-  "title": "What risks are worth taking?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/11/nx-s1-6070765/what-risks-are-worth-taking",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/npr.simplecastaudio.com/e19460b8-b905-4bd2-9062-cea3c0ab9405/episodes/31946f86-a45a-4f59-b838-dac1447fd6f4/audio/128/default.mp3?awCollectionId=e19460b8-b905-4bd2-9062-cea3c0ab9405&awEpisodeId=31946f86-a45a-4f59-b838-dac1447fd6f4&feed=gGUt_fS1&t=podcast&e=nx-s1-6070765&p=510298&d=3049&size=48786747",
-  "secs": 3049,
-  "story_id": "nx-s1-6070765",
-  "summary": "How do we make decisions about our professional lives when the future of work is so uncertain?",
-  "topics": [
-   "Politics"
   ],
   "tagged_by": "keywords"
  },
@@ -3591,6 +3241,88 @@
    "Politics",
    "Economy",
    "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities": {
+  "id": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+  "show": "Morning Edition",
+  "date": "2026-12-19T11:00:00Z",
+  "title": "High fuel costs are eating into city budgets, which has a domino effect",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6047805",
+  "summary": "Gas prices are down, but cities are blowing through their fuel budgets.",
+  "topics": [
+   "Economy"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3f4abef9-1017-4879-a880-0d9ac59999c8": {
+  "id": "3f4abef9-1017-4879-a880-0d9ac59999c8",
+  "show": "Up First",
+  "date": "2026-12-19T13:50:10Z",
+  "title": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/19/nx-s1-6085180/an-faa-whistleblower-ai-chips-smuggled-to-china-amazon-in-nyc",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/8a954968-56da-4485-b716-2482e567a716/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=8a954968-56da-4485-b716-2482e567a716&feed=HMwRVgVt&t=podcast&e=nx-s1-6085180&p=510318&d=979&size=15669334",
+  "secs": 979,
+  "story_id": "nx-s1-6085180",
+  "summary": "Congress approved new aviation safety laws after last year’s deadly midair collision in D.C., while a whistleblower raised concerns over new AI-enhanced air traffic control software.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "a5ea9ea3-3797-4183-b963-5c44040f7748": {
+  "id": "a5ea9ea3-3797-4183-b963-5c44040f7748",
+  "show": "Fresh Air",
+  "date": "2026-12-19T10:00:00Z",
+  "title": "Best Of: Jesse Eisenberg / ‘Misty Green’ star Rosalind Eleazar",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/19/nx-s1-6085231/best-of-jesse-eisenberg-misty-green-star-rosalind-eleazar",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/3464ef9f-b442-4f9e-b966-74a0c4982bb9/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=3464ef9f-b442-4f9e-b966-74a0c4982bb9&feed=jBsBZBHh&t=podcast&e=nx-s1-6085231&p=381444908&d=2930&size=46892578",
+  "secs": 2930,
+  "story_id": "nx-s1-6085231",
+  "summary": "Jesse Eisenberg’s new film, The Debut , is a satirical (and loving) tribute to musicals and community theater.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d240561d-a1fd-42b2-9c57-f4e3c3d18272": {
+  "id": "d240561d-a1fd-42b2-9c57-f4e3c3d18272",
+  "show": "Consider This",
+  "date": "2026-12-19T17:00:00Z",
+  "title": "OpenAI's Skydive and the future of voice-enabled tech | Machine Gods",
+  "description": null,
+  "page": null,
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/20f37cb3-7c08-408c-b709-e5c8cef82624/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=20f37cb3-7c08-408c-b709-e5c8cef82624&feed=4XF9Dp_o&t=podcast&e=nx-s1-6085779&p=510355&d=2675&size=42815782",
+  "secs": 2675,
+  "story_id": "nx-s1-6085779",
+  "summary": "The tech world was buzzing this week with the arrival of Skydive, OpenAI’s new computer interface that lets an AI agent control your Mac by voice, much faster than earlier computer-use agents.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "c62dc706-3d2e-496a-9d75-5de1fe306604": {
+  "id": "c62dc706-3d2e-496a-9d75-5de1fe306604",
+  "show": "Here & Now",
+  "date": "2026-12-19T10:59:59Z",
+  "title": "Batteries are powering up the electrical grid",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/19/nx-s1-6085461/batteries-are-powering-up-the-electrical-grid",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/ab1f02ab-8f34-46ab-92fd-a818f0bfe7a4/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=ab1f02ab-8f34-46ab-92fd-a818f0bfe7a4&feed=XciAg_Eg&t=podcast&e=nx-s1-6085461&p=510051&d=1043&size=16700462",
+  "secs": 1043,
+  "story_id": "nx-s1-6085461",
+  "summary": "Backyard batteries are giving homeowners a backstop against blackouts, and used batteries plucked from electric vehicles are getting plugged into the grid.",
+  "topics": [
+   "Science & health"
   ],
   "tagged_by": "keywords"
  }
