@@ -127,39 +127,6 @@
   ],
   "tagged_by": "keywords"
  },
- "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally": {
-  "id": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-  "show": "All Things Considered",
-  "date": "2026-12-12T18:21:24Z",
-  "title": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6076840",
-  "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "55804dad-9c7c-4f5a-a03f-efce19b35704": {
-  "id": "55804dad-9c7c-4f5a-a03f-efce19b35704",
-  "show": "Up First",
-  "date": "2026-12-12T13:41:29Z",
-  "title": "Congress Averts Shutdown, State Agencies Cyberattacks, Changes to Retirement Accounts",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/12/nx-s1-6075893/congress-averts-shutdown-state-agencies-cyberattacks-changes-to-retirement-accounts",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/5cf59a8c-184e-4c7b-9a75-db4ee1cac36d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=5cf59a8c-184e-4c7b-9a75-db4ee1cac36d&feed=HMwRVgVt&t=podcast&e=nx-s1-6075893&p=510318&d=883&size=14140439",
-  "secs": 883,
-  "story_id": "nx-s1-6075893",
-  "summary": "The federal government narrowly avoided running out funding on Friday, after the Senate voted to fund the government through mid-March.",
-  "topics": [
-   "Politics",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson": {
   "id": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
   "show": "All Things Considered",
@@ -3237,6 +3204,23 @@
    "World",
    "Economy",
    "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "00de20db-cdb1-491a-95d6-1cca55f12997": {
+  "id": "00de20db-cdb1-491a-95d6-1cca55f12997",
+  "show": "Up First",
+  "date": "2026-12-20T08:00:00Z",
+  "title": "Trump’s billion-dollar National Guard deployments",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/20/nx-s1-6085198/trumps-billion-dollar-national-guard-deployments",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/94bbf382-1d2f-426c-b978-3203d9a950e9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=94bbf382-1d2f-426c-b978-3203d9a950e9&feed=HMwRVgVt&t=podcast&e=nx-s1-6085198&p=510318&d=1599&size=25587528",
+  "secs": 1599,
+  "story_id": "nx-s1-6085198",
+  "summary": "They’re armed, idle, and expensive.",
+  "topics": [
+   "Politics",
+   "Economy"
   ],
   "tagged_by": "keywords"
  }
