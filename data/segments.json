@@ -1,298 +1,4 @@
 {
- "https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:18:26Z",
-  "title": "Analyst discusses importance of court's ruling on ex-FBI director's case",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078878/analyst-discusses-importance-of-courts-ruling-on-ex-fbi-directors-case",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078878",
-  "summary": "NPR's Leila Fadel speaks with Benjamin Wittes, editor-in-chief of Lawfare, about the latest criminal case against former FBI Director James Comey to be dismissed.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-fans-facing-potential-shortage-of-favorite-snack": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-fans-facing-potential-shortage-of-favorite-snack",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:15:26Z",
-  "title": "Uncrustables fans facing potential shortage of favorite snack",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-fans-facing-potential-shortage-of-favorite-snack",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078272",
-  "summary": "NPR's Michel Martin speaks with Axios' Emily Peck about J.M.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:15:14Z",
-  "title": "Judge dismisses case against ex-FBI director James Comey",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078889/judge-dismisses-case-against-ex-fbi-director-james-comey",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078889",
-  "summary": "A federal judge has dismissed a criminal case against former FBI Director James Comey, one of the president's most outspoken critics.",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:15:01Z",
-  "title": "Microsoft President discusses his warning of AI risks",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078611/microsoft-president-discusses-his-warning-of-ai-risks",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078611",
-  "summary": "NPR's Steve Inskeep asks Microsoft President Brad Smith about his stark warning of the risks of AI.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:14:40Z",
-  "title": "Christa Pike is back in prison. What happens next?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6065233/christa-pike-is-back-in-prison-what-happens-next",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6065233",
-  "summary": "The woman who survived an execution by lethal injections is still on death row as lawmakers in Tennessee debate other execution methods.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:14:00Z",
-  "title": "Ten Commandments in classrooms: Why SCOTUS declined to take up challenges?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078269/ten-commandments-in-classrooms-why-scotus-declined-to-take-up-challenges",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078269",
-  "summary": "NPR's Leila Fadel speaks with Amy Howe, co-founder of SCOTUSBlog, about the Supreme Court declining to hear arguments in two cases over the display of the Ten Commandments in classrooms.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:13:38Z",
-  "title": "Supreme Court leaves in place laws requiring Ten Commandments in public schools",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078500/supreme-court-leaves-in-place-laws-requiring-ten-commandments-in-public-schools",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078500",
-  "summary": "The Ten Commandments must remain in all public school classrooms in Texas and Louisiana after the Supreme Court declined to take up a case claiming the posters violated religious freedom.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:13:02Z",
-  "title": "Why women left pastor Doug Wilson's denomination?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078271/why-women-left-pastor-doug-wilsons-denomination",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078271",
-  "summary": "Leila Fadel speaks with ProPublica reporter Lizzie Presser, who wrote about women who left the Christian nationalist denomination of Doug Wilson, a spiritual mentor to the Defense Secretary.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:12:28Z",
-  "title": "California's Supreme Court set to reject Gov. Newsom's death penalty commutations",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078549/californias-supreme-court-set-to-reject-gov-newsoms-death-penalty-commutations",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078549",
-  "summary": "California's Supreme Court appears set to reject many of the death penalty commutations that Gov.",
-  "topics": [
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6061888/inside-santa-helpers-training-camp": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6061888/inside-santa-helpers-training-camp",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:11:34Z",
-  "title": "Inside Santa helpers' training camp",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6061888/inside-santa-helpers-training-camp",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6061888",
-  "summary": "Every summer, a group of people go to camp in New Hampshire to learn how to be Santa and Mrs.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "6818b05d-d79c-4d2e-870c-5ebb5e91a162": {
-  "id": "6818b05d-d79c-4d2e-870c-5ebb5e91a162",
-  "show": "Up First",
-  "date": "2026-12-15T10:58:13Z",
-  "title": "Trump Xi Meeting At G20, Comey Prosecution Fails Again, SCOTUS Ten Commandments",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6079599/trump-xi-meeting-at-g20-comey-prosecution-fails-again-scotus-ten-commandments",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/83bfd95b-b427-4171-aca2-1ecda38b6599/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=83bfd95b-b427-4171-aca2-1ecda38b6599&feed=HMwRVgVt&t=podcast&e=nx-s1-6079599&p=510318&d=838&size=13420295",
-  "secs": 838,
-  "story_id": "nx-s1-6079599",
-  "summary": "Divisions over Russia’s war in Ukraine played out on the first day of the G20 summit in Miami, where President Trump is set to meet with Chinese President Xi Jinping today.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "c8feda8a-f233-40c8-a580-eb565f473e9e": {
-  "id": "c8feda8a-f233-40c8-a580-eb565f473e9e",
-  "show": "Short Wave",
-  "date": "2026-12-15T08:00:00Z",
-  "title": "They tried psychedelics. The complications lingered",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078605/health-medicine-depression-psychedelics-bloating",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/92276ac1-996a-4911-bf60-12e4af53cfeb/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=92276ac1-996a-4911-bf60-12e4af53cfeb&feed=F0qJcgXZ&t=podcast&e=nx-s1-6078605&p=510351&d=609&size=9749777",
-  "secs": 609,
-  "story_id": "nx-s1-6078605",
-  "summary": "Some people are looking outside traditional medicine for treatment options.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "37e5acfd-9f9e-4a02-9973-6c1f54351509": {
-  "id": "37e5acfd-9f9e-4a02-9973-6c1f54351509",
-  "show": "The Indicator",
-  "date": "2026-12-15T08:00:00Z",
-  "title": "Just how strong is Russia’s economy?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078553/just-how-strong-is-russias-economy",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d7354e0f-d1ae-4071-96f2-fd5915036b56/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d7354e0f-d1ae-4071-96f2-fd5915036b56&feed=IFy3imsg&t=podcast&e=nx-s1-6078553&p=510325&d=503&size=8063355",
-  "secs": 503,
-  "story_id": "nx-s1-6078553",
-  "summary": "Nearly five years after its full-scale invasion of Ukraine, Russia appears undeterred.",
-  "topics": [
-   "World",
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "c68e03c0-55ab-438b-bad8-999fb0f2d963": {
-  "id": "c68e03c0-55ab-438b-bad8-999fb0f2d963",
-  "show": "Pop Culture Happy Hour",
-  "date": "2026-12-15T08:00:00Z",
-  "title": "Great movies we missed",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078144/great-movies-you-may-have-missed",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/de283870-744e-42b3-a023-57634b50ed4e/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=de283870-744e-42b3-a023-57634b50ed4e&feed=QGMNw0q1&t=podcast&e=nx-s1-6078144&p=510282&d=1365&size=21846352",
-  "secs": 1365,
-  "story_id": "nx-s1-6078144",
-  "summary": "Every year, we like to take a moment to look back and spotlight a few favorite films we didn't have time to talk about.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "2a1136a4-6efe-4ed8-8d02-afab00c587e8": {
-  "id": "2a1136a4-6efe-4ed8-8d02-afab00c587e8",
-  "show": "It's Been a Minute",
-  "date": "2026-12-15T08:00:00Z",
-  "title": "The whiny self indulgence of the pathetic man",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078603/the-whiny-self-indulgence-of-the-pathetic-man",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/498c67e3-7639-4b30-b5fe-716ae8ccd420/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=498c67e3-7639-4b30-b5fe-716ae8ccd420&feed=eQwWJH5j&t=podcast&e=nx-s1-6078603&p=510317&d=2393&size=38301009",
-  "secs": 2393,
-  "story_id": "nx-s1-6078603",
-  "summary": "At the start of 2026, we learned about the ‘pathetic man’ character.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "c907f5a9-b4ed-42d1-8cf1-0e5abf13ec8d": {
-  "id": "c907f5a9-b4ed-42d1-8cf1-0e5abf13ec8d",
-  "show": "Code Switch",
-  "date": "2026-12-15T08:00:03Z",
-  "title": "The curse of Harry Potter nostalgia",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6063946/the-curse-of-harry-potter-nostalgia",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510312/npr.simplecastaudio.com/acf40eb5-ab43-4086-ae17-f1ef04b15913/episodes/86ca7e0d-0f27-4d79-af87-da63a4ee0709/audio/128/default.mp3?awCollectionId=acf40eb5-ab43-4086-ae17-f1ef04b15913&awEpisodeId=86ca7e0d-0f27-4d79-af87-da63a4ee0709&feed=KTjArdE7&t=podcast&e=nx-s1-6063946&p=510312&d=2290&size=36640875",
-  "secs": 2290,
-  "story_id": "nx-s1-6063946",
-  "summary": "Harry Potter is a multi-billion dollar franchise that has spawned theme parks, spin-off films, and entire genres of fan fiction.",
-  "topics": [
-   "Culture",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "c46a2f40-ccb4-431f-8f4e-c05efaf80993": {
-  "id": "c46a2f40-ccb4-431f-8f4e-c05efaf80993",
-  "show": "Book of the Day",
-  "date": "2026-12-15T08:00:00Z",
-  "title": "Historian James Gleick on 'The Telephone' and retaining technological control",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6079581/nprs-book-of-the-day-james-gleick-the-telephone",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/fbdd4f4f-d649-49eb-b46f-5fe11ffe0fcf/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=fbdd4f4f-d649-49eb-b46f-5fe11ffe0fcf&feed=tZrJMl4P&t=podcast&e=nx-s1-6079581&p=510364&d=527&size=8440312",
-  "secs": 527,
-  "story_id": "nx-s1-6079581",
-  "summary": "Historian James Gleick says the telephone changed how we live in ways that are largely invisible to us now.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly": {
-  "id": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly",
-  "show": "Morning Edition",
-  "date": "2026-12-15T09:15:26Z",
-  "title": "Uncrustables are in high demand. Should parents worry about a shortage?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6078272/uncrustables-high-demand-smucker-peanut-butter-jelly",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6078272",
-  "summary": "America is in a bit of a jam over Uncrustables.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer": {
   "id": "https://www.npr.org/2026/12/15/nx-s1-6075936/science-has-debunked-the-so-called-curse-of-the-drummer",
   "show": "All Things Considered",
@@ -457,23 +163,6 @@
   ],
   "tagged_by": "keywords"
  },
- "fd57e786-2c50-4573-859d-3bcf7764d03e": {
-  "id": "fd57e786-2c50-4573-859d-3bcf7764d03e",
-  "show": "Fresh Air",
-  "date": "2026-12-15T18:33:07Z",
-  "title": "Inside the interrogation of Saddam Hussein",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6079990/inside-the-interrogation-of-saddam-hussein",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/5f11b33c-87e0-4393-ab26-d79c2a33190d/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=5f11b33c-87e0-4393-ab26-d79c2a33190d&feed=jBsBZBHh&t=podcast&e=nx-s1-6079990&p=381444908&d=2650&size=42415818",
-  "secs": 2650,
-  "story_id": "nx-s1-6079990",
-  "summary": "FBI agent George Piro spent six months in Iraq interrogating Saddam Hussein.",
-  "topics": [
-   "Culture",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
  "32803496-db7c-4dd2-a9cf-135cd5cc077d": {
   "id": "32803496-db7c-4dd2-a9cf-135cd5cc077d",
   "show": "Consider This",
@@ -504,23 +193,6 @@
   "summary": "President Trump deployed the D.C.",
   "topics": [
    "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "f099ca21-1adb-4ef8-a026-4bdeb0958984": {
-  "id": "f099ca21-1adb-4ef8-a026-4bdeb0958984",
-  "show": "Here & Now",
-  "date": "2026-12-15T20:03:45Z",
-  "title": "Trump administration blocks aid to flood-stricken Minnesota",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/15/nx-s1-6079983/trump-administration-blocks-aid-to-flood-stricken-minnesota",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/5ba90755-b61f-4b72-8024-923ecba8cff5/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=5ba90755-b61f-4b72-8024-923ecba8cff5&feed=XciAg_Eg&t=podcast&e=nx-s1-6079983&p=510051&d=1040&size=16651978",
-  "secs": 1040,
-  "story_id": "nx-s1-6079983",
-  "summary": "Minnesota residents are still recovering from torrential rainstorms that hit in September.",
-  "topics": [
-   "Politics",
-   "Culture"
   ],
   "tagged_by": "keywords"
  },
@@ -3847,6 +3519,391 @@
   "summary": "The Trump administration has agreed to sell the national headquarters of the American Red Cross to the president's own library foundation.",
   "topics": [
    "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
+  "show": "Morning Edition",
+  "date": "2026-12-23T11:41:50Z",
+  "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6088918",
+  "summary": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.",
+  "topics": [
+   "Politics",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+  "show": "Morning Edition",
+  "date": "2026-12-23T11:41:43Z",
+  "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6088890",
+  "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+  "show": "Morning Edition",
+  "date": "2026-12-23T11:41:34Z",
+  "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6088927",
+  "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans.",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+  "show": "Morning Edition",
+  "date": "2026-12-23T09:42:10Z",
+  "title": "Morning news brief",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081710",
+  "summary": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-2897933/actor-and-filmmaker-clint-eastwood-dies-at-96": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-2897933/actor-and-filmmaker-clint-eastwood-dies-at-96",
+  "show": "Morning Edition",
+  "date": "2026-12-23T09:42:06Z",
+  "title": "Actor and filmmaker Clint Eastwood dies at 96",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-2897933/actor-and-filmmaker-clint-eastwood-dies-at-96",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-2897933",
+  "summary": "An appreciation of the life and work of filmmaker CLINT EASTWOOD, whose performances in THE GOOD THE BAD AND THE UGLY, DIRTY HARRY, and PLAY MISTY FOR ME made him an star, and whose direction of PLAY",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+  "show": "Morning Edition",
+  "date": "2026-12-23T09:41:55Z",
+  "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6089087",
+  "summary": "CDC announced a plan to regain measles elimination status in the U.S.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6079679/childcare-expected-to-be-a-big-priority-for-democrats-in-the-new-congress": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6079679/childcare-expected-to-be-a-big-priority-for-democrats-in-the-new-congress",
+  "show": "Morning Edition",
+  "date": "2026-12-23T09:41:51Z",
+  "title": "Childcare expected to be a big priority for Democrats in the new Congress",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6079679/childcare-expected-to-be-a-big-priority-for-democrats-in-the-new-congress",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6079679",
+  "summary": "Childcare is expected to be a hot-button issue in Congress in 2027.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
+  "show": "Morning Edition",
+  "date": "2026-12-23T09:41:47Z",
+  "title": "Shopping for toys this holiday season? Here's how to find sustainable options",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6071670",
+  "summary": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this holiday season.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house",
+  "show": "Morning Edition",
+  "date": "2026-12-23T09:41:40Z",
+  "title": "Architect shares how to build a structurally sound gingerbread house",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6069893",
+  "summary": "NPR's Steve Inskeep works with Derek Marks, an architect at David M.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/23/nx-s1-6087759/israels-new-prime-minister-meets-with-trump": {
+  "id": "https://www.npr.org/2026/12/23/nx-s1-6087759/israels-new-prime-minister-meets-with-trump",
+  "show": "Morning Edition",
+  "date": "2026-12-23T09:41:35Z",
+  "title": "Israel's new prime minister meets with Trump",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6087759/israels-new-prime-minister-meets-with-trump",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6087759",
+  "summary": "Israel's new leader Gadi Eisenkot met with President Trump in a first meeting between the two leaders.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "864232c6-e7dc-473c-9c10-03f413582216": {
+  "id": "864232c6-e7dc-473c-9c10-03f413582216",
+  "show": "Up First",
+  "date": "2026-12-23T11:00:01Z",
+  "title": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6089894/trump-eisenkot-meeting-trumps-red-cross-hq-sale-holiday-travel-disruptions",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d146a655-5b78-48b1-962d-709650037231/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=d146a655-5b78-48b1-962d-709650037231&feed=HMwRVgVt&t=podcast&e=nx-s1-6089894&p=510318&d=781&size=12511235",
+  "secs": 781,
+  "story_id": "nx-s1-6089894",
+  "summary": "President Trump and Israeli Prime Minister Gadi Eisenkot signal a new approach to Iran and Gaza, but questions remain over the future of US military aid to Israel.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "ed355bdd-105c-4003-8631-5f0097b74c8a": {
+  "id": "ed355bdd-105c-4003-8631-5f0097b74c8a",
+  "show": "Fresh Air",
+  "date": "2026-12-23T18:36:54Z",
+  "title": "What secrets do the hidden Epstein files hold?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6089079/what-secrets-do-the-hidden-epstein-files-hold",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/14868a40-bf74-4249-b8bb-26fe120efac3/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=14868a40-bf74-4249-b8bb-26fe120efac3&feed=jBsBZBHh&t=podcast&e=nx-s1-6089079&p=381444908&d=2745&size=43936354",
+  "secs": 2745,
+  "story_id": "nx-s1-6089079",
+  "summary": "Congress has overridden President Trump’s veto of the second Epstein Files Transparency Act, likely leading to further disclosures and more court battles.",
+  "topics": [
+   "Politics",
+   "Culture",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "6179a63a-bb44-43b8-8bf1-96ef87f24851": {
+  "id": "6179a63a-bb44-43b8-8bf1-96ef87f24851",
+  "show": "Short Wave",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "How to say goodbye (with science!)",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6071631/brain-science-leaving-goodbye",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/41320aaf-133a-4e19-b1be-4b626e16ef2b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=41320aaf-133a-4e19-b1be-4b626e16ef2b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6071631&p=510351&d=715&size=11446693",
+  "secs": 715,
+  "story_id": "nx-s1-6071631",
+  "summary": "At a time of year when many people are processing change and endings, the Short Wave team shares some news.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "06fed2ca-9c53-491e-9848-bd9b2e4f80a9": {
+  "id": "06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
+  "show": "Planet Money",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "The Santa Suit (update)",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
+  "secs": 1151,
+  "story_id": "nx-s1-6089160",
+  "summary": "This old lawsuit turned out to predict a lot about how business would behave in 2026.",
+  "topics": [
+   "Economy",
+   "Culture",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "050a7df5-aa26-4398-85f2-29f37ca80f7e": {
+  "id": "050a7df5-aa26-4398-85f2-29f37ca80f7e",
+  "show": "The Indicator",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d9704d14-6c47-4261-99b7-64e45d1c0592/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d9704d14-6c47-4261-99b7-64e45d1c0592&feed=IFy3imsg&t=podcast&e=nx-s1-6081278&p=510325&d=491&size=7862735",
+  "secs": 491,
+  "story_id": "nx-s1-6081278",
+  "summary": "Help us pick the economic story that defined 2026!",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "09d4fb89-11aa-40e8-a3a8-c5d23200caff": {
+  "id": "09d4fb89-11aa-40e8-a3a8-c5d23200caff",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-23T17:00:00Z",
+  "title": "This relic of U.S. politics may be on its way out",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6071663/this-relic-of-u-s-politics-may-be-on-its-way-out",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/623065e7-44a0-4b55-82e7-4951c76c05d8/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=623065e7-44a0-4b55-82e7-4951c76c05d8&feed=iDPaKWvZ&t=podcast&e=nx-s1-6071663&p=510310&d=1149&size=18386068",
+  "secs": 1149,
+  "story_id": "nx-s1-6071663",
+  "summary": "Electors from each state gather after a presidential election to decide which candidate gets state's electoral votes.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "782fec8c-a995-4b1f-9d93-01700867b412": {
+  "id": "782fec8c-a995-4b1f-9d93-01700867b412",
+  "show": "Here & Now",
+  "date": "2026-12-23T20:00:00Z",
+  "title": "Trump administration flexes power in Cuba with military exercises",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6090375/trump-administration-flexes-power-in-cuba-with-military-exercises",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/84212edc-288a-466a-8134-7e1b2f507cdb/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=84212edc-288a-466a-8134-7e1b2f507cdb&feed=XciAg_Eg&t=podcast&e=nx-s1-6090375&p=510051&d=1800&size=28814590",
+  "secs": 1800,
+  "story_id": "nx-s1-6090375",
+  "summary": "The Trump administration is using planned military exercises at the U.S.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "5f97283b-9b2f-4e72-b4e6-a3463cb769a5": {
+  "id": "5f97283b-9b2f-4e72-b4e6-a3463cb769a5",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "The Debut and What’s Making Us Happy",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6088792/in-the-debut-julianne-moore-seizes-center-stage",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/72f15630-428b-4f57-b913-3f393164febb/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=72f15630-428b-4f57-b913-3f393164febb&feed=QGMNw0q1&t=podcast&e=nx-s1-6088792&p=510282&d=1737&size=27793912",
+  "secs": 1737,
+  "story_id": "nx-s1-6088792",
+  "summary": "What makes a timid suburban mom into a fearless, reckless bulldozer?",
+  "topics": [
+   "Politics",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "9da59e64-9973-41bf-bc52-51cf88a66768": {
+  "id": "9da59e64-9973-41bf-bc52-51cf88a66768",
+  "show": "State of the World",
+  "date": "2026-12-23T20:30:00Z",
+  "title": "Looking back: should sperm samples taken from fallen soldiers be used?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6085602/looking-back-should-sperm-samples-taken-from-fallen-soldiers-be-used",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/4037ad45-129c-4ede-9c9b-00d8ce084125/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=4037ad45-129c-4ede-9c9b-00d8ce084125&feed=eZ65RO4U&t=podcast&e=nx-s1-6085602&p=510366&d=647&size=10365013",
+  "secs": 647,
+  "story_id": "nx-s1-6085602",
+  "summary": "As we look back at our international reporters’ most memorable stories of the past year, we revisit a thorny ethical question.",
+  "topics": [
+   "World",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "9806f01a-0b20-4d8f-a14c-4f04e2228b68": {
+  "id": "9806f01a-0b20-4d8f-a14c-4f04e2228b68",
+  "show": "It's Been a Minute",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "The biggest music stories of 2026",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6085224/the-biggest-music-stories-of-2026",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/2dce5f48-7aaa-451f-9543-57fe8d75dac2/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=2dce5f48-7aaa-451f-9543-57fe8d75dac2&feed=eQwWJH5j&t=podcast&e=nx-s1-6085224&p=510317&d=3568&size=57097031",
+  "secs": 3568,
+  "story_id": "nx-s1-6085224",
+  "summary": "NPR Music has shared its lists of the best songs and albums of 2026, but those recommendations only tell part of the musical story of this year.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "fa2b81b7-9c21-4e95-82c8-15453b467b66": {
+  "id": "fa2b81b7-9c21-4e95-82c8-15453b467b66",
+  "show": "Life Kit",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "We all die. How to talk about it",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6081666/we-all-die-how-to-talk-about-it",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/afeff097-7e23-49f3-a028-0bcdbf43bce1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=afeff097-7e23-49f3-a028-0bcdbf43bce1&feed=XkY2SBZJ&t=podcast&e=nx-s1-6081666&p=510338&d=1426&size=22825630",
+  "secs": 1426,
+  "story_id": "nx-s1-6081666",
+  "summary": "Death can be an uncomfortable and scary topic.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "c1ccddf8-534d-417b-8044-7d075230d4c2": {
+  "id": "c1ccddf8-534d-417b-8044-7d075230d4c2",
+  "show": "Book of the Day",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "Streetwear designer Karl Kani on hip-hop, skinny jeans and his fashion advice for men",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6088212/nprs-book-of-the-day-karl-kani-memoir",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/65ac83a4-bd8e-46ad-a1e0-139529c61f63/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=65ac83a4-bd8e-46ad-a1e0-139529c61f63&feed=tZrJMl4P&t=podcast&e=nx-s1-6088212&p=510364&d=473&size=7572628",
+  "secs": 473,
+  "story_id": "nx-s1-6088212",
+  "summary": "Karl Kani is a self-taught designer who got his start by taking merchandise orders from hustlers in his Brooklyn neighborhood.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "b04fc52a-5f98-406e-81ba-f894c1ce448a": {
+  "id": "b04fc52a-5f98-406e-81ba-f894c1ce448a",
+  "show": "Book of the Day",
+  "date": "2026-12-23T08:00:00Z",
+  "title": "In 'Dodge City,' a man evades the Vietnam War – but first, he has to say goodbye",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/23/nx-s1-6089201/nprs-book-of-the-day-patrick-dewitt-dodge-city",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/95f8a7d8-8df6-4d1b-85bd-c808c8a134fb/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=95f8a7d8-8df6-4d1b-85bd-c808c8a134fb&feed=tZrJMl4P&t=podcast&e=nx-s1-6089201&p=510364&d=565&size=9048861",
+  "secs": 565,
+  "story_id": "nx-s1-6089201",
+  "summary": "It’s 1967 and Lee Clark, an expelled UCLA student, receives a draft notice in the mail.",
+  "topics": [
+   "World"
   ],
   "tagged_by": "keywords"
  }
