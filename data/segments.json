@@ -1,86 +1,4 @@
 {
- "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities": {
-  "id": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-  "show": "Morning Edition",
-  "date": "2026-12-19T11:00:00Z",
-  "title": "High fuel costs are eating into city budgets, which has a domino effect",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6047805",
-  "summary": "Gas prices are down, but cities are blowing through their fuel budgets.",
-  "topics": [
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "3f4abef9-1017-4879-a880-0d9ac59999c8": {
-  "id": "3f4abef9-1017-4879-a880-0d9ac59999c8",
-  "show": "Up First",
-  "date": "2026-12-19T13:50:10Z",
-  "title": "An FAA Whistleblower, AI Chips Smuggled to China, Amazon in NYC",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/19/nx-s1-6085180/an-faa-whistleblower-ai-chips-smuggled-to-china-amazon-in-nyc",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/8a954968-56da-4485-b716-2482e567a716/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=8a954968-56da-4485-b716-2482e567a716&feed=HMwRVgVt&t=podcast&e=nx-s1-6085180&p=510318&d=979&size=15669334",
-  "secs": 979,
-  "story_id": "nx-s1-6085180",
-  "summary": "Congress approved new aviation safety laws after last year’s deadly midair collision in D.C., while a whistleblower raised concerns over new AI-enhanced air traffic control software.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "a5ea9ea3-3797-4183-b963-5c44040f7748": {
-  "id": "a5ea9ea3-3797-4183-b963-5c44040f7748",
-  "show": "Fresh Air",
-  "date": "2026-12-19T10:00:00Z",
-  "title": "Best Of: Jesse Eisenberg / ‘Misty Green’ star Rosalind Eleazar",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/19/nx-s1-6085231/best-of-jesse-eisenberg-misty-green-star-rosalind-eleazar",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/3464ef9f-b442-4f9e-b966-74a0c4982bb9/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=3464ef9f-b442-4f9e-b966-74a0c4982bb9&feed=jBsBZBHh&t=podcast&e=nx-s1-6085231&p=381444908&d=2930&size=46892578",
-  "secs": 2930,
-  "story_id": "nx-s1-6085231",
-  "summary": "Jesse Eisenberg’s new film, The Debut , is a satirical (and loving) tribute to musicals and community theater.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "d240561d-a1fd-42b2-9c57-f4e3c3d18272": {
-  "id": "d240561d-a1fd-42b2-9c57-f4e3c3d18272",
-  "show": "Consider This",
-  "date": "2026-12-19T17:00:00Z",
-  "title": "OpenAI's Skydive and the future of voice-enabled tech | Machine Gods",
-  "description": null,
-  "page": null,
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/20f37cb3-7c08-408c-b709-e5c8cef82624/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=20f37cb3-7c08-408c-b709-e5c8cef82624&feed=4XF9Dp_o&t=podcast&e=nx-s1-6085779&p=510355&d=2675&size=42815782",
-  "secs": 2675,
-  "story_id": "nx-s1-6085779",
-  "summary": "The tech world was buzzing this week with the arrival of Skydive, OpenAI’s new computer interface that lets an AI agent control your Mac by voice, much faster than earlier computer-use agents.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "c62dc706-3d2e-496a-9d75-5de1fe306604": {
-  "id": "c62dc706-3d2e-496a-9d75-5de1fe306604",
-  "show": "Here & Now",
-  "date": "2026-12-19T10:59:59Z",
-  "title": "Batteries are powering up the electrical grid",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/19/nx-s1-6085461/batteries-are-powering-up-the-electrical-grid",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/ab1f02ab-8f34-46ab-92fd-a818f0bfe7a4/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=ab1f02ab-8f34-46ab-92fd-a818f0bfe7a4&feed=XciAg_Eg&t=podcast&e=nx-s1-6085461&p=510051&d=1043&size=16700462",
-  "secs": 1043,
-  "story_id": "nx-s1-6085461",
-  "summary": "Backyard batteries are giving homeowners a backstop against blackouts, and used batteries plucked from electric vehicles are getting plugged into the grid.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/19/nx-s1-6085475/will-more-epstein-files-be-released": {
   "id": "https://www.npr.org/2026/12/19/nx-s1-6085475/will-more-epstein-files-be-released",
   "show": "All Things Considered",
@@ -3293,6 +3211,40 @@
   "summary": "Bee Vang was a teenager when he starred in Clint Eastwood's Gran Torino.",
   "topics": [
    "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "fdb26872-4abc-47a9-b468-89b50da0cc1c": {
+  "id": "fdb26872-4abc-47a9-b468-89b50da0cc1c",
+  "show": "Up First",
+  "date": "2026-12-27T08:00:00Z",
+  "title": "Why trying an old goal may be the secret to success",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/27/nx-s1-6090060/why-revisiting-old-goals-works-better-than-new-years-resolutions",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/e211d0f7-3485-4711-ba54-7121f2b2898d/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=e211d0f7-3485-4711-ba54-7121f2b2898d&feed=HMwRVgVt&t=podcast&e=nx-s1-6090060&p=510318&d=1488&size=23822506",
+  "secs": 1488,
+  "story_id": "nx-s1-6090060",
+  "summary": "Out with the new, in with the old.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "7b60770e-bbf1-4d31-b6bc-705d9bf19cb1": {
+  "id": "7b60770e-bbf1-4d31-b6bc-705d9bf19cb1",
+  "show": "State of the World",
+  "date": "2026-12-27T18:51:28Z",
+  "title": "Looking Back: Why workers in India are training their AI robot replacements",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/27/nx-s1-6093308/looking-back-why-workers-in-india-are-training-their-ai-robot-replacements",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/46c57f3f-3e43-48e9-bead-06371ea212a7/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=46c57f3f-3e43-48e9-bead-06371ea212a7&feed=eZ65RO4U&t=podcast&e=nx-s1-6093308&p=510366&d=598&size=9570056",
+  "secs": 598,
+  "story_id": "nx-s1-6093308",
+  "summary": "As we look back at our international reporters' most memorable stories of the last year we revisit two stories about how AI is being trained in India.",
+  "topics": [
+   "World",
+   "Tech & AI",
+   "Economy"
   ],
   "tagged_by": "keywords"
  }
