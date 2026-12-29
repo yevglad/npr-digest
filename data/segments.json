@@ -1,134 +1,4 @@
 {
- "00de20db-cdb1-491a-95d6-1cca55f12997": {
-  "id": "00de20db-cdb1-491a-95d6-1cca55f12997",
-  "show": "Up First",
-  "date": "2026-12-20T08:00:00Z",
-  "title": "Trump’s billion-dollar National Guard deployments",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-6085198/trumps-billion-dollar-national-guard-deployments",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/94bbf382-1d2f-426c-b978-3203d9a950e9/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=94bbf382-1d2f-426c-b978-3203d9a950e9&feed=HMwRVgVt&t=podcast&e=nx-s1-6085198&p=510318&d=1599&size=25587528",
-  "secs": 1599,
-  "story_id": "nx-s1-6085198",
-  "summary": "They’re armed, idle, and expensive.",
-  "topics": [
-   "Politics",
-   "Economy"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/20/nx-s1-6077478-e1/schools-limiting-screen-time": {
-  "id": "https://www.npr.org/2026/12/20/nx-s1-6077478-e1/schools-limiting-screen-time",
-  "show": "All Things Considered",
-  "date": "2026-12-20T22:28:52Z",
-  "title": "Schools limiting screen time",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-6077478-e1/schools-limiting-screen-time",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6077478-e1",
-  "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
-  "topics": [
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/20/nx-s1-6081550/why-the-1914-christmas-truce-still-has-meaning-today": {
-  "id": "https://www.npr.org/2026/12/20/nx-s1-6081550/why-the-1914-christmas-truce-still-has-meaning-today",
-  "show": "All Things Considered",
-  "date": "2026-12-20T22:28:50Z",
-  "title": "Why the 1914 Christmas truce still has meaning today",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-6081550/why-the-1914-christmas-truce-still-has-meaning-today",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6081550",
-  "summary": "NPR's Felix Contreras visits a memorial commemorating one of the most improbable moments in military history, the 1914 Christmas truce, to learn what lessons it holds for us today.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/20/nx-s1-5624375-e1/the-key-to-a-great-scrooge-performance": {
-  "id": "https://www.npr.org/2026/12/20/nx-s1-5624375-e1/the-key-to-a-great-scrooge-performance",
-  "show": "All Things Considered",
-  "date": "2026-12-20T22:28:47Z",
-  "title": "The key to a great 'Scrooge' performance",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-5624375-e1/the-key-to-a-great-scrooge-performance",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-5624375-e1",
-  "summary": "NPR's Miles Parks, Elena Burnett and Barrie Hardymon on why Ebenezer Scrooge keeps returning to the screen, and what makes a great Christmas Carol adaptation endure.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns": {
-  "id": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-  "show": "All Things Considered",
-  "date": "2026-12-20T22:28:46Z",
-  "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6040029",
-  "summary": "NPR's Felix Contreras speaks with Allie Pasieka, deputy director of programs in Haiti for the International Rescue Committee, who details the difficulty of delivering aid amid rampant gang violence.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends": {
-  "id": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
-  "show": "All Things Considered",
-  "date": "2026-12-20T22:23:28Z",
-  "title": "A surge of productivity in the Senate, as unified Republican control of Washington ends",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6081483",
-  "summary": "NPR's Felix Contreras talks with Dan Diamond, a Washington Post reporter, and Shrai Popat, of The Guardian, about a surge in productivity in the GOP held Senate just before a Democratic majority takes",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota": {
-  "id": "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota",
-  "show": "All Things Considered",
-  "date": "2026-12-20T17:50:20Z",
-  "title": "The Bad Plus says goodbye after 27 years, on the stage where it all began",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6080253",
-  "summary": "The long-running group, which blurred the lines between jazz and rock — and drew audiences from both genres — is ending its farewell tour at the Minneapolis club where it played its very first shows.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "2e7e7dc1-0439-4b23-8153-c61241f43437": {
-  "id": "2e7e7dc1-0439-4b23-8153-c61241f43437",
-  "show": "Consider This",
-  "date": "2026-12-20T23:23:59Z",
-  "title": "A surge of productivity in the Senate, as unified Republican control ends",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/20/nx-s1-6087184/a-surge-of-productivity-in-the-senate-as-unified-republican-control-ends",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/5c0258db-08ad-4963-89a3-382688e7508c/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=5c0258db-08ad-4963-89a3-382688e7508c&feed=4XF9Dp_o&t=podcast&e=nx-s1-6087184&p=510355&d=686&size=10985265",
-  "secs": 686,
-  "story_id": "nx-s1-6087184",
-  "summary": "Over the weekend, the Senate passed a raft of last-minute bills: a rare moment of productivity that advanced a surge of GOP priorities before the end of unified Republican rule of Washington.",
-  "topics": [
-   "Politics",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues": {
   "id": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
   "show": "Morning Edition",
@@ -3195,6 +3065,529 @@
   "topics": [
    "Politics",
    "Economy",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6094040/rep-mike-quigley-discusses-u-s-strikes-on-cuba": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6094040/rep-mike-quigley-discusses-u-s-strikes-on-cuba",
+  "show": "Morning Edition",
+  "date": "2026-12-28T17:21:16Z",
+  "title": "Rep. Mike Quigley discusses U.S. strikes on Cuba",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6094040/rep-mike-quigley-discusses-u-s-strikes-on-cuba",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6094040",
+  "summary": "NPR's Leila Fadel speaks with Rep.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6093903/former-diplomat-at-the-u-s-embassy-in-havana-discusses-the-u-s-strikes-on-cuba": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6093903/former-diplomat-at-the-u-s-embassy-in-havana-discusses-the-u-s-strikes-on-cuba",
+  "show": "Morning Edition",
+  "date": "2026-12-28T12:57:54Z",
+  "title": "Former diplomat at the U.S. embassy in Havana discusses the U.S. strikes on Cuba",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093903/former-diplomat-at-the-u-s-embassy-in-havana-discusses-the-u-s-strikes-on-cuba",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6093903",
+  "summary": "NPR's Leila Fadel speaks with Jeffrey DeLaurentis, who served as chief of mission at the U.S.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6093885/trump-says-u-s-strike-against-cuba-targeted-its-drone-and-missile-program": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6093885/trump-says-u-s-strike-against-cuba-targeted-its-drone-and-missile-program",
+  "show": "Morning Edition",
+  "date": "2026-12-28T12:22:41Z",
+  "title": "Trump says U.S. strike against Cuba targeted its drone and missile program",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093885/trump-says-u-s-strike-against-cuba-targeted-its-drone-and-missile-program",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6093885",
+  "summary": "Defense Secretary Pete Hegseth says U.S.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6093312/noreaster-delays-travel-as-millions-head-home-after-christmas": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6093312/noreaster-delays-travel-as-millions-head-home-after-christmas",
+  "show": "Morning Edition",
+  "date": "2026-12-28T11:50:08Z",
+  "title": "Nor'easter delays travel as millions head home after Christmas",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093312/noreaster-delays-travel-as-millions-head-home-after-christmas",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6093312",
+  "summary": "Millions are under flood alerts, as a series of back-to-back storms hit the West and the East coasts.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6093871/trump-says-u-s-launched-precision-strike-against-cuba": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6093871/trump-says-u-s-launched-precision-strike-against-cuba",
+  "show": "Morning Edition",
+  "date": "2026-12-28T11:49:25Z",
+  "title": "Trump says U.S. launched 'precision strike' against Cuba",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093871/trump-says-u-s-launched-precision-strike-against-cuba",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6093871",
+  "summary": "President Trump says the United States launched precision air strikes in Havana.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+  "show": "Morning Edition",
+  "date": "2026-12-28T11:48:20Z",
+  "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6092782",
+  "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
+  "topics": [
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6091377/law-professor-discusses-singapores-indictment-against-megaspeed": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6091377/law-professor-discusses-singapores-indictment-against-megaspeed",
+  "show": "Morning Edition",
+  "date": "2026-12-28T11:48:08Z",
+  "title": "Law professor discusses Singapore's indictment against Megaspeed",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6091377/law-professor-discusses-singapores-indictment-against-megaspeed",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6091377",
+  "summary": "NPR's Leila Fadel talks with NYU Law professor Andrew Weissmann about Singapore's indictment against Megaspeed, and what it means for possible U-S charges.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+  "show": "Morning Edition",
+  "date": "2026-12-28T10:00:00Z",
+  "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6072199",
+  "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+  "show": "Morning Edition",
+  "date": "2026-12-28T09:50:07Z",
+  "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6091275",
+  "summary": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
+  "topics": [
+   "Economy",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+  "show": "Morning Edition",
+  "date": "2026-12-28T09:49:54Z",
+  "title": "Morning news brief",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6088731/morning-news-brief",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6088731",
+  "summary": "President Trump says the U.S.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6085697/the-new-legal-efforts-to-address-health-problems-due-to-menstruation-and-menopause": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6085697/the-new-legal-efforts-to-address-health-problems-due-to-menstruation-and-menopause",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:54:50Z",
+  "title": "The new legal efforts to address health problems due to menstruation and menopause",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6085697/the-new-legal-efforts-to-address-health-problems-due-to-menstruation-and-menopause",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6085697",
+  "summary": "Anti-discrimination laws protect pregnant workers, but now a few states have added workplace protections for menopause-related health issues.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6093989/bangladesh-blocks-its-former-authoritarian-leader-sheikh-hasina-from-entry": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6093989/bangladesh-blocks-its-former-authoritarian-leader-sheikh-hasina-from-entry",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:51:48Z",
+  "title": "Bangladesh blocks its former authoritarian leader Sheikh Hasina from entry",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093989/bangladesh-blocks-its-former-authoritarian-leader-sheikh-hasina-from-entry",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6093989",
+  "summary": "Bangladesh's former PM Sheikh Hasina showed up at a border crossing between India and Bangladesh.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6080225/hunters-donate-deer-to-food-banks-in-west-virginia": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6080225/hunters-donate-deer-to-food-banks-in-west-virginia",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:34:13Z",
+  "title": "Hunters donate deer to food banks in West Virginia",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6080225/hunters-donate-deer-to-food-banks-in-west-virginia",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6080225",
+  "summary": "In some states food banks offer venison as a lean meat and it comes from hunters who donate the deer.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6084176/struggling-to-restart-an-old-habit-check-out-this-guide-to-trying-again": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6084176/struggling-to-restart-an-old-habit-check-out-this-guide-to-trying-again",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:24:08Z",
+  "title": "Struggling to restart an old habit? Check out this Guide to Trying Again",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6084176/struggling-to-restart-an-old-habit-check-out-this-guide-to-trying-again",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6084176",
+  "summary": "Instead of choosing an new New Year's resolution, consider returning to something old, like an activity or skill that you dropped or never got around to finishing but you're still thinking about.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:23:02Z",
+  "title": "Trump made his case for Cuba strikes in press conference",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6094076",
+  "summary": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:18:05Z",
+  "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6094093",
+  "summary": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6088880/a-winter-hike-in-search-of-sun-during-the-darkest-months-of-the-year": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6088880/a-winter-hike-in-search-of-sun-during-the-darkest-months-of-the-year",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:17:26Z",
+  "title": "A winter hike in search of sun during the darkest months of the year",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6088880/a-winter-hike-in-search-of-sun-during-the-darkest-months-of-the-year",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6088880",
+  "summary": "The northern hemisphere is in the darkest weeks of the year.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+  "show": "All Things Considered",
+  "date": "2026-12-28T22:04:32Z",
+  "title": "New blood test can detect changes associated with Alzheimer's disease",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6019546-e1",
+  "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6081559/a-day-in-havana-the-daily-struggle-to-get-by": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6081559/a-day-in-havana-the-daily-struggle-to-get-by",
+  "show": "All Things Considered",
+  "date": "2026-12-28T21:59:38Z",
+  "title": "A day in Havana: The daily struggle to get by",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6081559/a-day-in-havana-the-daily-struggle-to-get-by",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081559",
+  "summary": "Behind the doors of one Old Havana building, the everyday lives of its residents reveal the larger story of Cuba.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes": {
+  "id": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+  "show": "All Things Considered",
+  "date": "2026-12-28T21:59:07Z",
+  "title": "Cuba vows defiance after U.S. military strikes",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6093887",
+  "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "9baea452-0999-4ba0-ba20-62a095ea7371": {
+  "id": "9baea452-0999-4ba0-ba20-62a095ea7371",
+  "show": "Up First",
+  "date": "2026-12-28T10:41:02Z",
+  "title": "Strikes in Cuba, Charges Against Megaspeed, Israel’s Violent Protests",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093823/strikes-in-cuba-charges-against-megaspeed-israels-violent-protests",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/6ee36f8f-9d69-4291-aae7-27b45399e1bd/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=6ee36f8f-9d69-4291-aae7-27b45399e1bd&feed=HMwRVgVt&t=podcast&e=nx-s1-6093823&p=510318&d=885&size=14163008",
+  "secs": 885,
+  "story_id": "nx-s1-6093823",
+  "summary": "President Trump says the U.S.",
+  "topics": [
+   "Politics",
+   "World",
+   "Tech & AI"
+  ],
+  "tagged_by": "keywords"
+ },
+ "71c0c9b6-b8c4-4884-8527-568df04f56b4": {
+  "id": "71c0c9b6-b8c4-4884-8527-568df04f56b4",
+  "show": "Fresh Air",
+  "date": "2026-12-28T18:32:07Z",
+  "title": "Murray Hill on queer cabarets and becoming what he didn’t see",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6089097/murray-hill-on-queer-cabarets-and-becoming-what-he-didnt-see",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/daba8db1-1d9d-4754-9249-3890a676ea15/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=daba8db1-1d9d-4754-9249-3890a676ea15&feed=jBsBZBHh&t=podcast&e=nx-s1-6089097&p=381444908&d=2755&size=44085565",
+  "secs": 2755,
+  "story_id": "nx-s1-6089097",
+  "summary": "Murray Hill's character on HBO’s Somebody Somewhere , Fred Rococo, hosts a queer cabaret.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "1a422859-ca78-498c-a50e-1bf0dd3fce4e": {
+  "id": "1a422859-ca78-498c-a50e-1bf0dd3fce4e",
+  "show": "Consider This",
+  "date": "2026-12-28T22:54:43Z",
+  "title": "What do the Cuba strikes signal about President Trump’s ambitions?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6094114/what-do-the-cuba-strikes-signal-about-president-trumps-ambitions",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510355/npr.simplecastaudio.com/2a4a748e-0a2f-495a-8208-99765f0dad47/episodes/202f903d-1f79-4290-8a25-906626653216/audio/128/default.mp3?awCollectionId=2a4a748e-0a2f-495a-8208-99765f0dad47&awEpisodeId=202f903d-1f79-4290-8a25-906626653216&feed=4XF9Dp_o&t=podcast&e=nx-s1-6094114&p=510355&d=740&size=11849187",
+  "secs": 740,
+  "story_id": "nx-s1-6094114",
+  "summary": "The US struck Cuba early Monday – and President Trump says he hasn’t ruled out more attacks.",
+  "topics": [
+   "Politics",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "b6260942-09d9-4230-b7d2-f3d2a5de12e5": {
+  "id": "b6260942-09d9-4230-b7d2-f3d2a5de12e5",
+  "show": "Short Wave",
+  "date": "2026-12-28T08:00:00Z",
+  "title": "What happens to your body under anaesthesia?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6089098/body-medical-science-anesthesia-surgery",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/4b5b9861-1080-4c4e-bae1-478a28240c89/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=4b5b9861-1080-4c4e-bae1-478a28240c89&feed=F0qJcgXZ&t=podcast&e=nx-s1-6089098&p=510351&d=838&size=13417787",
+  "secs": 838,
+  "story_id": "nx-s1-6089098",
+  "summary": "We’re taking a trip to the operating room… and going under.",
+  "topics": [
+   "Culture",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "8d1f7949-9d99-4e21-87c4-3126e423318b": {
+  "id": "8d1f7949-9d99-4e21-87c4-3126e423318b",
+  "show": "The Indicator",
+  "date": "2026-12-28T08:00:00Z",
+  "title": "Why Pokémon cards are growing faster than your retirement account (Encore)",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6081586/why-pokemon-cards-are-growing-faster-than-your-retirement-account-encore",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/8580372a-bfeb-4145-b708-422be42963c7/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=8580372a-bfeb-4145-b708-422be42963c7&feed=IFy3imsg&t=podcast&e=nx-s1-6081586&p=510325&d=567&size=9079394",
+  "secs": 567,
+  "story_id": "nx-s1-6081586",
+  "summary": "Pokémon cards are scorching hot right now — valuations have increased 170% in the last year alone.",
+  "topics": [
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "c78da032-896c-4333-b76f-80e960d220d3": {
+  "id": "c78da032-896c-4333-b76f-80e960d220d3",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-28T17:00:01Z",
+  "title": "Different continents, same problems?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6081286/different-continents-same-problems",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/323cbdd6-25e1-43f1-9013-98250113a311/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=323cbdd6-25e1-43f1-9013-98250113a311&feed=iDPaKWvZ&t=podcast&e=nx-s1-6081286&p=510310&d=1380&size=22081246",
+  "secs": 1380,
+  "story_id": "nx-s1-6081286",
+  "summary": "In both Europe and the U.S., gravity is shifting away from the political center toward parties & movements on the far left and far right.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "d0549a4f-6dd1-4d70-9201-099b3d8eeca0": {
+  "id": "d0549a4f-6dd1-4d70-9201-099b3d8eeca0",
+  "show": "Here & Now",
+  "date": "2026-12-28T20:00:01Z",
+  "title": "Climate change has reshaped Alaska",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6094139/climate-change-has-reshaped-alaska",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/3ecde470-873a-4ef0-8d06-bab69a7b714b/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=3ecde470-873a-4ef0-8d06-bab69a7b714b&feed=XciAg_Eg&t=podcast&e=nx-s1-6094139&p=510051&d=2994&size=47914489",
+  "secs": 2994,
+  "story_id": "nx-s1-6094139",
+  "summary": "Deadly landslides have become commonplace in Southeast Alaska since 2015, and geologists say they’re inescapable.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "9f49d45e-f757-4148-9510-3db4397023bb": {
+  "id": "9f49d45e-f757-4148-9510-3db4397023bb",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-12-28T08:00:00Z",
+  "title": "The Further Mis-Adventures of Cliff Booth",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6090600/brad-pitt-goes-on-further-mis-adventures-with-cliff-booth",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/29e3ad5f-c9af-44f6-96b2-3ea91183e138/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=29e3ad5f-c9af-44f6-96b2-3ea91183e138&feed=QGMNw0q1&t=podcast&e=nx-s1-6090600&p=510282&d=1500&size=24016814",
+  "secs": 1500,
+  "story_id": "nx-s1-6090600",
+  "summary": "In the Netflix film The Further Mis-Adventures of Cliff Booth , Brad Pitt returns to portray the lethal stuntman we first met in Once Upon A Time… In Hollywood.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "a88cc42d-e41a-4957-81d3-07600c0b4e1c": {
+  "id": "a88cc42d-e41a-4957-81d3-07600c0b4e1c",
+  "show": "State of the World",
+  "date": "2026-12-28T21:44:40Z",
+  "title": "The U.S. military strikes targets in Cuba",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6094501/the-u-s-military-strikes-targets-in-cuba",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/4294331e-10e9-4ff6-bc0f-bc8450a9258c/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=4294331e-10e9-4ff6-bc0f-bc8450a9258c&feed=eZ65RO4U&t=podcast&e=nx-s1-6094501&p=510366&d=807&size=12917909",
+  "secs": 807,
+  "story_id": "nx-s1-6094501",
+  "summary": "The U.S. military struck a Cuban navy shipyard early Monday morning in what President Trump has called \"precision strikes\" to destroy Cuba's offensive military drones, artillery and torpedoes.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "dc1cec30-da1a-4791-a539-6d164125905b": {
+  "id": "dc1cec30-da1a-4791-a539-6d164125905b",
+  "show": "It's Been a Minute",
+  "date": "2026-12-28T08:00:00Z",
+  "title": "How your favorite movies made it to the big screen",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6047622/how-your-favorite-movies-made-it-to-the-big-screen",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/1e65edd6-f063-466f-bd02-e7c4fc7d32bf/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=1e65edd6-f063-466f-bd02-e7c4fc7d32bf&feed=eQwWJH5j&t=podcast&e=nx-s1-6047622&p=510317&d=1958&size=31335697",
+  "secs": 1958,
+  "story_id": "nx-s1-6047622",
+  "summary": "The stunty, shocking world of indie movie deals.",
+  "topics": [
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "b2e5f5a6-3887-46ac-b8ae-6d620caa70e9": {
+  "id": "b2e5f5a6-3887-46ac-b8ae-6d620caa70e9",
+  "show": "Life Kit",
+  "date": "2026-12-28T08:00:00Z",
+  "title": "2027 is around the corner. Why don’t you try again?",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6085716/2027-is-around-the-corner-why-dont-you-try-again",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/44fbc2ad-6458-444e-9ad9-e7f2cc3da433/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=44fbc2ad-6458-444e-9ad9-e7f2cc3da433&feed=XkY2SBZJ&t=podcast&e=nx-s1-6085716&p=510338&d=862&size=13795622",
+  "secs": 862,
+  "story_id": "nx-s1-6085716",
+  "summary": "This year, instead of picking a brand-new resolution, consider picking up a goal you abandoned in the past.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3b4637bc-790c-4926-8f43-ad3f034c66a1": {
+  "id": "3b4637bc-790c-4926-8f43-ad3f034c66a1",
+  "show": "Book of the Day",
+  "date": "2026-12-28T08:00:00Z",
+  "title": "Iranian pop star Googoosh on her new memoir and life in pre-revolution Iran",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/28/nx-s1-6093332/nprs-book-of-the-day-googoosh-memoir-encore",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/3b59ab71-f4e0-4c3e-9690-8e565ab8251a/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=3b59ab71-f4e0-4c3e-9690-8e565ab8251a&feed=tZrJMl4P&t=podcast&e=nx-s1-6093332&p=510364&d=716&size=11468427",
+  "secs": 716,
+  "story_id": "nx-s1-6093332",
+  "summary": "The Iranian government has exerted forceful control over its citizens since the Islamic Republic seized power nearly 50 years ago.",
+  "topics": [
+   "World",
+   "Culture",
    "Justice"
   ],
   "tagged_by": "keywords"
