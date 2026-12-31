@@ -1,389 +1,4 @@
 {
- "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
-  "show": "Morning Edition",
-  "date": "2026-12-23T11:41:50Z",
-  "title": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6088918/groups-raise-concerns-about-trumps-plan-to-sell-red-cross-building-to-his-foundation",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6088918",
-  "summary": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.",
-  "topics": [
-   "Politics",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-  "show": "Morning Edition",
-  "date": "2026-12-23T11:41:43Z",
-  "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6088890",
-  "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-  "show": "Morning Edition",
-  "date": "2026-12-23T11:41:34Z",
-  "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6088927",
-  "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans.",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-  "show": "Morning Edition",
-  "date": "2026-12-23T09:42:10Z",
-  "title": "Morning news brief",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6081710",
-  "summary": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-2897933/actor-and-filmmaker-clint-eastwood-dies-at-96": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-2897933/actor-and-filmmaker-clint-eastwood-dies-at-96",
-  "show": "Morning Edition",
-  "date": "2026-12-23T09:42:06Z",
-  "title": "Actor and filmmaker Clint Eastwood dies at 96",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-2897933/actor-and-filmmaker-clint-eastwood-dies-at-96",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-2897933",
-  "summary": "An appreciation of the life and work of filmmaker CLINT EASTWOOD, whose performances in THE GOOD THE BAD AND THE UGLY, DIRTY HARRY, and PLAY MISTY FOR ME made him an star, and whose direction of PLAY",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
-  "show": "Morning Edition",
-  "date": "2026-12-23T09:41:55Z",
-  "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6089087",
-  "summary": "CDC announced a plan to regain measles elimination status in the U.S.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6079679/childcare-expected-to-be-a-big-priority-for-democrats-in-the-new-congress": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6079679/childcare-expected-to-be-a-big-priority-for-democrats-in-the-new-congress",
-  "show": "Morning Edition",
-  "date": "2026-12-23T09:41:51Z",
-  "title": "Childcare expected to be a big priority for Democrats in the new Congress",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6079679/childcare-expected-to-be-a-big-priority-for-democrats-in-the-new-congress",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6079679",
-  "summary": "Childcare is expected to be a hot-button issue in Congress in 2027.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
-  "show": "Morning Edition",
-  "date": "2026-12-23T09:41:47Z",
-  "title": "Shopping for toys this holiday season? Here's how to find sustainable options",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6071670/shopping-for-toys-this-holiday-season-heres-how-to-find-sustainable-options",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6071670",
-  "summary": "NPR's Michel Martin asks Michelle Parnett-Dwyer, chief curator at The Strong National Museum of Play, for tips on shopping for sustainable toys this holiday season.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house",
-  "show": "Morning Edition",
-  "date": "2026-12-23T09:41:40Z",
-  "title": "Architect shares how to build a structurally sound gingerbread house",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6069893",
-  "summary": "NPR's Steve Inskeep works with Derek Marks, an architect at David M.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "https://www.npr.org/2026/12/23/nx-s1-6087759/israels-new-prime-minister-meets-with-trump": {
-  "id": "https://www.npr.org/2026/12/23/nx-s1-6087759/israels-new-prime-minister-meets-with-trump",
-  "show": "Morning Edition",
-  "date": "2026-12-23T09:41:35Z",
-  "title": "Israel's new prime minister meets with Trump",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6087759/israels-new-prime-minister-meets-with-trump",
-  "audio": null,
-  "secs": null,
-  "story_id": "nx-s1-6087759",
-  "summary": "Israel's new leader Gadi Eisenkot met with President Trump in a first meeting between the two leaders.",
-  "topics": [
-   "Politics",
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "864232c6-e7dc-473c-9c10-03f413582216": {
-  "id": "864232c6-e7dc-473c-9c10-03f413582216",
-  "show": "Up First",
-  "date": "2026-12-23T11:00:01Z",
-  "title": "Trump-Eisenkot Meeting, Trump's Red Cross HQ Sale, Holiday Travel Disruptions",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6089894/trump-eisenkot-meeting-trumps-red-cross-hq-sale-holiday-travel-disruptions",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/d146a655-5b78-48b1-962d-709650037231/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=d146a655-5b78-48b1-962d-709650037231&feed=HMwRVgVt&t=podcast&e=nx-s1-6089894&p=510318&d=781&size=12511235",
-  "secs": 781,
-  "story_id": "nx-s1-6089894",
-  "summary": "President Trump and Israeli Prime Minister Gadi Eisenkot signal a new approach to Iran and Gaza, but questions remain over the future of US military aid to Israel.",
-  "topics": [
-   "Politics",
-   "World",
-   "Tech & AI"
-  ],
-  "tagged_by": "keywords"
- },
- "ed355bdd-105c-4003-8631-5f0097b74c8a": {
-  "id": "ed355bdd-105c-4003-8631-5f0097b74c8a",
-  "show": "Fresh Air",
-  "date": "2026-12-23T18:36:54Z",
-  "title": "What secrets do the hidden Epstein files hold?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6089079/what-secrets-do-the-hidden-epstein-files-hold",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/14868a40-bf74-4249-b8bb-26fe120efac3/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=14868a40-bf74-4249-b8bb-26fe120efac3&feed=jBsBZBHh&t=podcast&e=nx-s1-6089079&p=381444908&d=2745&size=43936354",
-  "secs": 2745,
-  "story_id": "nx-s1-6089079",
-  "summary": "Congress has overridden President Trump’s veto of the second Epstein Files Transparency Act, likely leading to further disclosures and more court battles.",
-  "topics": [
-   "Politics",
-   "Culture",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "6179a63a-bb44-43b8-8bf1-96ef87f24851": {
-  "id": "6179a63a-bb44-43b8-8bf1-96ef87f24851",
-  "show": "Short Wave",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "How to say goodbye (with science!)",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6071631/brain-science-leaving-goodbye",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510351/npr.simplecastaudio.com/72da6803-9aa4-4e2e-a973-3bc436f0e9fa/episodes/41320aaf-133a-4e19-b1be-4b626e16ef2b/audio/128/default.mp3?awCollectionId=72da6803-9aa4-4e2e-a973-3bc436f0e9fa&awEpisodeId=41320aaf-133a-4e19-b1be-4b626e16ef2b&feed=F0qJcgXZ&t=podcast&e=nx-s1-6071631&p=510351&d=715&size=11446693",
-  "secs": 715,
-  "story_id": "nx-s1-6071631",
-  "summary": "At a time of year when many people are processing change and endings, the Short Wave team shares some news.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "06fed2ca-9c53-491e-9848-bd9b2e4f80a9": {
-  "id": "06fed2ca-9c53-491e-9848-bd9b2e4f80a9",
-  "show": "Planet Money",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "The Santa Suit (update)",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6089160/the-santa-suit-update",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510289/npr.simplecastaudio.com/43b5acee-463e-4612-95ad-d2596d9dd337/episodes/664a28e8-dc81-483c-91c4-0106d718423f/audio/128/default.mp3?awCollectionId=43b5acee-463e-4612-95ad-d2596d9dd337&awEpisodeId=664a28e8-dc81-483c-91c4-0106d718423f&feed=hvWWWzRv&t=podcast&e=nx-s1-6089160&p=510289&d=1151&size=18418712",
-  "secs": 1151,
-  "story_id": "nx-s1-6089160",
-  "summary": "This old lawsuit turned out to predict a lot about how business would behave in 2026.",
-  "topics": [
-   "Economy",
-   "Culture",
-   "Justice"
-  ],
-  "tagged_by": "keywords"
- },
- "050a7df5-aa26-4398-85f2-29f37ca80f7e": {
-  "id": "050a7df5-aa26-4398-85f2-29f37ca80f7e",
-  "show": "The Indicator",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "Oil, the S&P or 10-Year Treasury? You pick the Indicator of the Year!",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6081278/oil-the-s-p-or-10-year-treasury-you-pick-the-indicator-of-the-year",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/d9704d14-6c47-4261-99b7-64e45d1c0592/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=d9704d14-6c47-4261-99b7-64e45d1c0592&feed=IFy3imsg&t=podcast&e=nx-s1-6081278&p=510325&d=491&size=7862735",
-  "secs": 491,
-  "story_id": "nx-s1-6081278",
-  "summary": "Help us pick the economic story that defined 2026!",
-  "topics": [
-   "Tech & AI",
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "09d4fb89-11aa-40e8-a3a8-c5d23200caff": {
-  "id": "09d4fb89-11aa-40e8-a3a8-c5d23200caff",
-  "show": "NPR Politics Podcast",
-  "date": "2026-12-23T17:00:00Z",
-  "title": "This relic of U.S. politics may be on its way out",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6071663/this-relic-of-u-s-politics-may-be-on-its-way-out",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/623065e7-44a0-4b55-82e7-4951c76c05d8/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=623065e7-44a0-4b55-82e7-4951c76c05d8&feed=iDPaKWvZ&t=podcast&e=nx-s1-6071663&p=510310&d=1149&size=18386068",
-  "secs": 1149,
-  "story_id": "nx-s1-6071663",
-  "summary": "Electors from each state gather after a presidential election to decide which candidate gets state's electoral votes.",
-  "topics": [
-   "Politics"
-  ],
-  "tagged_by": "keywords"
- },
- "782fec8c-a995-4b1f-9d93-01700867b412": {
-  "id": "782fec8c-a995-4b1f-9d93-01700867b412",
-  "show": "Here & Now",
-  "date": "2026-12-23T20:00:00Z",
-  "title": "Trump administration flexes power in Cuba with military exercises",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6090375/trump-administration-flexes-power-in-cuba-with-military-exercises",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/84212edc-288a-466a-8134-7e1b2f507cdb/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=84212edc-288a-466a-8134-7e1b2f507cdb&feed=XciAg_Eg&t=podcast&e=nx-s1-6090375&p=510051&d=1800&size=28814590",
-  "secs": 1800,
-  "story_id": "nx-s1-6090375",
-  "summary": "The Trump administration is using planned military exercises at the U.S.",
-  "topics": [
-   "Politics",
-   "Economy",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "5f97283b-9b2f-4e72-b4e6-a3463cb769a5": {
-  "id": "5f97283b-9b2f-4e72-b4e6-a3463cb769a5",
-  "show": "Pop Culture Happy Hour",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "The Debut and What’s Making Us Happy",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6088792/in-the-debut-julianne-moore-seizes-center-stage",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/72f15630-428b-4f57-b913-3f393164febb/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=72f15630-428b-4f57-b913-3f393164febb&feed=QGMNw0q1&t=podcast&e=nx-s1-6088792&p=510282&d=1737&size=27793912",
-  "secs": 1737,
-  "story_id": "nx-s1-6088792",
-  "summary": "What makes a timid suburban mom into a fearless, reckless bulldozer?",
-  "topics": [
-   "Politics",
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "9da59e64-9973-41bf-bc52-51cf88a66768": {
-  "id": "9da59e64-9973-41bf-bc52-51cf88a66768",
-  "show": "State of the World",
-  "date": "2026-12-23T20:30:00Z",
-  "title": "Looking back: should sperm samples taken from fallen soldiers be used?",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6085602/looking-back-should-sperm-samples-taken-from-fallen-soldiers-be-used",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/4037ad45-129c-4ede-9c9b-00d8ce084125/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=4037ad45-129c-4ede-9c9b-00d8ce084125&feed=eZ65RO4U&t=podcast&e=nx-s1-6085602&p=510366&d=647&size=10365013",
-  "secs": 647,
-  "story_id": "nx-s1-6085602",
-  "summary": "As we look back at our international reporters’ most memorable stories of the past year, we revisit a thorny ethical question.",
-  "topics": [
-   "World",
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "9806f01a-0b20-4d8f-a14c-4f04e2228b68": {
-  "id": "9806f01a-0b20-4d8f-a14c-4f04e2228b68",
-  "show": "It's Been a Minute",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "The biggest music stories of 2026",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6085224/the-biggest-music-stories-of-2026",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510317/npr.simplecastaudio.com/d26aaa31-0a11-46ca-a4ae-a682d381c8c1/episodes/2dce5f48-7aaa-451f-9543-57fe8d75dac2/audio/128/default.mp3?awCollectionId=d26aaa31-0a11-46ca-a4ae-a682d381c8c1&awEpisodeId=2dce5f48-7aaa-451f-9543-57fe8d75dac2&feed=eQwWJH5j&t=podcast&e=nx-s1-6085224&p=510317&d=3568&size=57097031",
-  "secs": 3568,
-  "story_id": "nx-s1-6085224",
-  "summary": "NPR Music has shared its lists of the best songs and albums of 2026, but those recommendations only tell part of the musical story of this year.",
-  "topics": [
-   "Culture"
-  ],
-  "tagged_by": "keywords"
- },
- "fa2b81b7-9c21-4e95-82c8-15453b467b66": {
-  "id": "fa2b81b7-9c21-4e95-82c8-15453b467b66",
-  "show": "Life Kit",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "We all die. How to talk about it",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6081666/we-all-die-how-to-talk-about-it",
-  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510338/npr.simplecastaudio.com/8ae5a040-e346-4b89-ba6b-625f91f1fbd4/episodes/afeff097-7e23-49f3-a028-0bcdbf43bce1/audio/128/default.mp3?awCollectionId=8ae5a040-e346-4b89-ba6b-625f91f1fbd4&awEpisodeId=afeff097-7e23-49f3-a028-0bcdbf43bce1&feed=XkY2SBZJ&t=podcast&e=nx-s1-6081666&p=510338&d=1426&size=22825630",
-  "secs": 1426,
-  "story_id": "nx-s1-6081666",
-  "summary": "Death can be an uncomfortable and scary topic.",
-  "topics": [
-   "Science & health"
-  ],
-  "tagged_by": "keywords"
- },
- "c1ccddf8-534d-417b-8044-7d075230d4c2": {
-  "id": "c1ccddf8-534d-417b-8044-7d075230d4c2",
-  "show": "Book of the Day",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "Streetwear designer Karl Kani on hip-hop, skinny jeans and his fashion advice for men",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6088212/nprs-book-of-the-day-karl-kani-memoir",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/65ac83a4-bd8e-46ad-a1e0-139529c61f63/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=65ac83a4-bd8e-46ad-a1e0-139529c61f63&feed=tZrJMl4P&t=podcast&e=nx-s1-6088212&p=510364&d=473&size=7572628",
-  "secs": 473,
-  "story_id": "nx-s1-6088212",
-  "summary": "Karl Kani is a self-taught designer who got his start by taking merchandise orders from hustlers in his Brooklyn neighborhood.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
- "b04fc52a-5f98-406e-81ba-f894c1ce448a": {
-  "id": "b04fc52a-5f98-406e-81ba-f894c1ce448a",
-  "show": "Book of the Day",
-  "date": "2026-12-23T08:00:00Z",
-  "title": "In 'Dodge City,' a man evades the Vietnam War – but first, he has to say goodbye",
-  "description": null,
-  "page": "https://www.npr.org/2026/12/23/nx-s1-6089201/nprs-book-of-the-day-patrick-dewitt-dodge-city",
-  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/95f8a7d8-8df6-4d1b-85bd-c808c8a134fb/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=95f8a7d8-8df6-4d1b-85bd-c808c8a134fb&feed=tZrJMl4P&t=podcast&e=nx-s1-6089201&p=510364&d=565&size=9048861",
-  "secs": 565,
-  "story_id": "nx-s1-6089201",
-  "summary": "It’s 1967 and Lee Clark, an expelled UCLA student, receives a draft notice in the mail.",
-  "topics": [
-   "World"
-  ],
-  "tagged_by": "keywords"
- },
  "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight": {
   "id": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
   "show": "All Things Considered",
@@ -3647,7 +3262,7 @@
   "id": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
   "show": "All Things Considered",
   "date": "2026-12-30T22:16:49Z",
-  "title": "With few federal or state rules on Kratom, counties make their own",
+  "title": "With few federal or state rules on kratom, counties make their own",
   "description": null,
   "page": "https://www.npr.org/2026/12/30/nx-s1-6062500/with-few-federal-or-state-rules-on-kratom-counties-make-their-own",
   "audio": null,
@@ -3670,6 +3285,350 @@
   "secs": null,
   "story_id": "nx-s1-6096235",
   "summary": "Snap has agreed to a $337 million settlement with a group of attorneys general from over 30 states who alleged the company's video sharing platform Snapchat posed dangers to minors.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6096193/cuba-crackdowns-on-dissidents-after-u-s-strikes": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6096193/cuba-crackdowns-on-dissidents-after-u-s-strikes",
+  "show": "Morning Edition",
+  "date": "2026-12-31T11:30:32Z",
+  "title": "Cuba cracks down on dissidents after U.S. strikes",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6096193/cuba-crackdowns-on-dissidents-after-u-s-strikes",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6096193",
+  "summary": "Cuba's communist government intensifies its crackdown on dissidents following US military strikes.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6096210/founder-of-human-rights-group-discusses-cubas-crackdown-on-dissidents": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6096210/founder-of-human-rights-group-discusses-cubas-crackdown-on-dissidents",
+  "show": "Morning Edition",
+  "date": "2026-12-31T11:30:21Z",
+  "title": "Founder of human rights group discusses Cuba's crackdown on dissidents",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6096210/founder-of-human-rights-group-discusses-cubas-crackdown-on-dissidents",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6096210",
+  "summary": "NPR's A Martinez speaks with Javier Larrondo of the human rights nonprofit Prisoners Defenders about the Cuban communist regime's crackdown on dissidents.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:48:34Z",
+  "title": "Morning news brief",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6090545",
+  "summary": "Cuba detains several dissidents after U.S.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6095323/lindsay-clancy-appears-in-court-as-prep-for-second-trial-begins": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6095323/lindsay-clancy-appears-in-court-as-prep-for-second-trial-begins",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:48:30Z",
+  "title": "Lindsay Clancy appears in court as prep for second trial begins",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6095323/lindsay-clancy-appears-in-court-as-prep-for-second-trial-begins",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6095323",
+  "summary": "Lindsay Clancy's murder case is back in court Wednesday to answer several questions about how it moves forward.",
+  "topics": [
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6070932/ahead-of-new-era-of-space-exploration-advocates-look-to-expand-aerospace-medicine": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6070932/ahead-of-new-era-of-space-exploration-advocates-look-to-expand-aerospace-medicine",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:48:26Z",
+  "title": "Ahead of new era of space exploration, advocates look to expand aerospace medicine",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6070932/ahead-of-new-era-of-space-exploration-advocates-look-to-expand-aerospace-medicine",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6070932",
+  "summary": "Medical science in space is a field medical schools are leaning into, as the U.S.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6096234/snapchats-parent-company-to-make-changes-to-the-platform-as-part-of-a-settlement": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6096234/snapchats-parent-company-to-make-changes-to-the-platform-as-part-of-a-settlement",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:48:15Z",
+  "title": "Snapchat's parent company to make changes to the platform as part of a settlement",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6096234/snapchats-parent-company-to-make-changes-to-the-platform-as-part-of-a-settlement",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6096234",
+  "summary": "The company behind Snapchat will make changes to protect teens on its platform as a part of a settlement that could reach $500 million.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6085444/how-to-set-goals-with-children-for-the-new-year": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6085444/how-to-set-goals-with-children-for-the-new-year",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:48:10Z",
+  "title": "How to set goals with children for the new year",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6085444/how-to-set-goals-with-children-for-the-new-year",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6085444",
+  "summary": "NPR's Leila Fadel speaks with Dr.",
+  "topics": [
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6030638/here-are-some-of-the-books-movies-and-music-entering-the-public-domain-in-2027": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6030638/here-are-some-of-the-books-movies-and-music-entering-the-public-domain-in-2027",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:48:05Z",
+  "title": "Here are some of the books, movies and music entering the public domain in 2027",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6030638/here-are-some-of-the-books-movies-and-music-entering-the-public-domain-in-2027",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6030638",
+  "summary": "The new year brings a new crop of books, movies and songs into the public domain.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6030617/nprs-a-martinez-thanks-the-morning-edition-staff": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6030617/nprs-a-martinez-thanks-the-morning-edition-staff",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:47:56Z",
+  "title": "NPR's A Martinez thanks the Morning Edition staff",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6030617/nprs-a-martinez-thanks-the-morning-edition-staff",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6030617",
+  "summary": "NPR's A Martinez thanks the Morning Edition staff for all their work in 2026.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/31/nx-s1-6096174/russia-and-ukraine-set-to-begin-temporary-ceasefire": {
+  "id": "https://www.npr.org/2026/12/31/nx-s1-6096174/russia-and-ukraine-set-to-begin-temporary-ceasefire",
+  "show": "Morning Edition",
+  "date": "2026-12-31T09:47:52Z",
+  "title": "Russia and Ukraine set to begin temporary ceasefire",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6096174/russia-and-ukraine-set-to-begin-temporary-ceasefire",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6096174",
+  "summary": "Russia and Ukraine head into another uneasy 48 hour ceasefire",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries": {
+  "id": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+  "show": "All Things Considered",
+  "date": "2026-12-30T22:24:17Z",
+  "title": "A tiny shrew, a spotted cat and 2026's other animal discoveries",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/30/nx-s1-6081743/a-tiny-shrew-a-spotted-cat-and-2026s-other-animal-discoveries",
+  "audio": null,
+  "secs": null,
+  "story_id": "nx-s1-6081743",
+  "summary": "It was a big year for species discovery.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "a69ce174-0e38-4c60-b8bc-8ecee943b095": {
+  "id": "a69ce174-0e38-4c60-b8bc-8ecee943b095",
+  "show": "Up First",
+  "date": "2026-12-31T10:44:09Z",
+  "title": "Cuba Cracks Down On Dissidents, Russia-Ukraine Ceasefire, California Storm",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6097211/cuba-cracks-down-on-dissidents-russia-ukraine-ceasefire-california-storm",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510318/npr.simplecastaudio.com/d52bee4a-b10a-40f8-9417-45064e6b8632/episodes/dc522242-d3fc-48f9-af01-c562b1a1f38f/audio/128/default.mp3?awCollectionId=d52bee4a-b10a-40f8-9417-45064e6b8632&awEpisodeId=dc522242-d3fc-48f9-af01-c562b1a1f38f&feed=HMwRVgVt&t=podcast&e=nx-s1-6097211&p=510318&d=851&size=13624260",
+  "secs": 851,
+  "story_id": "nx-s1-6097211",
+  "summary": "Cuban activists say the government has intensified its crackdown on dissidents following Monday’s U.S.",
+  "topics": [
+   "Politics",
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "09149d59-78f3-4320-bb0d-abbb0288bb34": {
+  "id": "09149d59-78f3-4320-bb0d-abbb0288bb34",
+  "show": "Fresh Air",
+  "date": "2026-12-31T10:00:01Z",
+  "title": "Comic Ali Siddiq heals through storytelling",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6089102/comic-ali-siddiq-heals-through-storytelling",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-381444908/npr.simplecastaudio.com/49850946-31c1-4953-8129-0d718420c400/episodes/3bdd194d-4259-4e8c-864d-dfdba54d6082/audio/128/default.mp3?awCollectionId=49850946-31c1-4953-8129-0d718420c400&awEpisodeId=3bdd194d-4259-4e8c-864d-dfdba54d6082&feed=jBsBZBHh&t=podcast&e=nx-s1-6089102&p=381444908&d=2769&size=44314607",
+  "secs": 2769,
+  "story_id": "nx-s1-6089102",
+  "summary": "Siddiq grew up in Houston with a largely absent father.",
+  "topics": [
+   "Culture",
+   "Science & health",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "00686a37-5881-4aac-83ad-20266eecb731": {
+  "id": "00686a37-5881-4aac-83ad-20266eecb731",
+  "show": "The Indicator",
+  "date": "2026-12-31T08:00:00Z",
+  "title": "Why boardinghouses could make a comeback",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6084141/why-boardinghouses-could-make-a-comeback",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510325/npr.simplecastaudio.com/0a4e8d3b-fe23-4948-9e39-20fcf16f9331/episodes/20050a11-57bb-4d85-9ae3-b03edd7d89e8/audio/128/default.mp3?awCollectionId=0a4e8d3b-fe23-4948-9e39-20fcf16f9331&awEpisodeId=20050a11-57bb-4d85-9ae3-b03edd7d89e8&feed=IFy3imsg&t=podcast&e=nx-s1-6084141&p=510325&d=601&size=9630263",
+  "secs": 601,
+  "story_id": "nx-s1-6084141",
+  "summary": "There is a burgeoning effort across the U.S.",
+  "topics": [
+   "Politics",
+   "Economy",
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "fc3179cd-e3a4-4e63-86f7-554c6dd3c360": {
+  "id": "fc3179cd-e3a4-4e63-86f7-554c6dd3c360",
+  "show": "NPR Politics Podcast",
+  "date": "2026-12-31T17:00:01Z",
+  "title": "The Annual Can't Let It Go Year End Extravaganza",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6071658/the-annual-cant-let-it-go-year-end-extravaganza",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510310/npr.simplecastaudio.com/81c2d960-75d6-4dba-9f07-0bfade0db7ce/episodes/19fe5752-a6f0-4f2d-a0d8-0fb700501dee/audio/128/default.mp3?awCollectionId=81c2d960-75d6-4dba-9f07-0bfade0db7ce&awEpisodeId=19fe5752-a6f0-4f2d-a0d8-0fb700501dee&feed=iDPaKWvZ&t=podcast&e=nx-s1-6071658&p=510310&d=2640&size=42241089",
+  "secs": 2640,
+  "story_id": "nx-s1-6071658",
+  "summary": "We look back on some of the highlights from 2026 we can't stop thinking about, politics or otherwise.",
+  "topics": [
+   "Politics"
+  ],
+  "tagged_by": "keywords"
+ },
+ "506b0772-3d07-4b90-8006-2ea9a2e42ef7": {
+  "id": "506b0772-3d07-4b90-8006-2ea9a2e42ef7",
+  "show": "Here & Now",
+  "date": "2026-12-31T20:00:00Z",
+  "title": "From surveillance to 911 calls: The rise of AI in policing",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6094460/from-surveillance-to-911-calls-the-rise-of-ai-in-policing",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510051/npr.simplecastaudio.com/a14b69c2-63a5-430e-bbf8-8c76275e14cd/episodes/5fe59764-8a6c-4429-90b5-dc2f0254667c/audio/128/default.mp3?awCollectionId=a14b69c2-63a5-430e-bbf8-8c76275e14cd&awEpisodeId=5fe59764-8a6c-4429-90b5-dc2f0254667c&feed=XciAg_Eg&t=podcast&e=nx-s1-6094460&p=510051&d=1673&size=26768680",
+  "secs": 1673,
+  "story_id": "nx-s1-6094460",
+  "summary": "We revisit three conversations about how artificial intelligence is transforming law enforcement and emergency services, and the concerns these technologies raise.",
+  "topics": [
+   "Tech & AI",
+   "Justice"
+  ],
+  "tagged_by": "keywords"
+ },
+ "0b2a3e3e-f22d-45a5-8f19-a953c5461e0c": {
+  "id": "0b2a3e3e-f22d-45a5-8f19-a953c5461e0c",
+  "show": "Pop Culture Happy Hour",
+  "date": "2026-12-31T08:00:00Z",
+  "title": "2027 pop culture resolutions",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6096084/our-2027-pop-culture-resolutions",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510282/npr.simplecastaudio.com/f75261d2-0860-4d61-91c1-a78a2b997ff2/episodes/ade21443-76c0-4d50-9324-f9680275920d/audio/128/default.mp3?awCollectionId=f75261d2-0860-4d61-91c1-a78a2b997ff2&awEpisodeId=ade21443-76c0-4d50-9324-f9680275920d&feed=QGMNw0q1&t=podcast&e=nx-s1-6096084&p=510282&d=1687&size=27008589",
+  "secs": 1687,
+  "story_id": "nx-s1-6096084",
+  "summary": "As a new year arrives, it's only natural to have some goals in mind.",
+  "topics": [
+   "Culture"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3eb43006-5db0-44b3-bd56-2f058078102e": {
+  "id": "3eb43006-5db0-44b3-bd56-2f058078102e",
+  "show": "Throughline",
+  "date": "2026-12-31T10:39:56Z",
+  "title": "The Rise of Big Philanthropy",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6090678/the-rise-of-big-philanthropy",
+  "audio": "https://tracking.swap.fm/track/XvDEoI11TR00olTUO8US/prfx.byspotify.com/e/play.podtrac.com/npr-510333/npr.simplecastaudio.com/923a8c19-6266-45f0-88de-3997479f3ca3/episodes/ec58b3db-eb5f-4129-80b5-4cc977775421/audio/128/default.mp3?awCollectionId=923a8c19-6266-45f0-88de-3997479f3ca3&awEpisodeId=ec58b3db-eb5f-4129-80b5-4cc977775421&feed=gvAZ3nqF&t=podcast&e=nx-s1-6090678&p=510333&d=3073&size=49173800",
+  "secs": 3073,
+  "story_id": "nx-s1-6090678",
+  "summary": "Philanthropic foundations serve as a cornerstone of our modern society, funding the media, the arts, education, and medical research and more.",
+  "topics": [
+   "Tech & AI",
+   "Economy",
+   "Science & health"
+  ],
+  "tagged_by": "keywords"
+ },
+ "7f893ff5-2f8b-45d9-a543-f2f1b6584bc0": {
+  "id": "7f893ff5-2f8b-45d9-a543-f2f1b6584bc0",
+  "show": "State of the World",
+  "date": "2026-12-31T20:02:00Z",
+  "title": "Looking back: Visiting the new Grand Egyptian Museum",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6093292/looking-back-visiting-the-new-grand-egyptian-museum",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510366/npr.simplecastaudio.com/0c99070d-d4e9-4006-ac06-39c904ab327e/episodes/6ebeb0a1-e22d-442c-85c8-a4dedb738c8f/audio/128/default.mp3?awCollectionId=0c99070d-d4e9-4006-ac06-39c904ab327e&awEpisodeId=6ebeb0a1-e22d-442c-85c8-a4dedb738c8f&feed=eZ65RO4U&t=podcast&e=nx-s1-6093292&p=510366&d=445&size=7135444",
+  "secs": 445,
+  "story_id": "nx-s1-6093292",
+  "summary": "As we look back at our international reporters' most memorable stories of the last year we revisit the new Grand Egyptian Museum, which was 30 years in the making.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "a44ccce8-78eb-4f26-b8a6-6d3b1f042332": {
+  "id": "a44ccce8-78eb-4f26-b8a6-6d3b1f042332",
+  "show": "Book of the Day",
+  "date": "2026-12-31T08:00:00Z",
+  "title": "'Beyond Fast' chronicles one coach's unlikely revolution in high school cross-country",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6096427/nprs-book-of-the-day-sean-brosnan-beyond-fast-encore",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510364/npr.simplecastaudio.com/c3f326c7-02ae-4df0-b95a-b35e58973e1a/episodes/f4cdd6b8-4633-4a21-baa4-f220b315666e/audio/128/default.mp3?awCollectionId=c3f326c7-02ae-4df0-b95a-b35e58973e1a&awEpisodeId=f4cdd6b8-4633-4a21-baa4-f220b315666e&feed=tZrJMl4P&t=podcast&e=nx-s1-6096427&p=510364&d=503&size=8051192",
+  "secs": 503,
+  "story_id": "nx-s1-6096427",
+  "summary": "When Sean Brosnan started coaching the Newbury Park High School cross-country team, the school hadn't qualified for a state championship in 25 years.",
+  "topics": [
+   "World"
+  ],
+  "tagged_by": "keywords"
+ },
+ "3096cfe0-fe08-4cf9-b3ee-721a971c0e98": {
+  "id": "3096cfe0-fe08-4cf9-b3ee-721a971c0e98",
+  "show": "TED Radio Hour",
+  "date": "2026-12-31T17:00:00Z",
+  "title": "Introducing TED Radio Hour’s new hosts",
+  "description": null,
+  "page": "https://www.npr.org/2026/12/31/nx-s1-6095499/introducing-ted-radio-hours-new-hosts",
+  "audio": "https://prfx.byspotify.com/e/play.podtrac.com/npr-510298/ondemand.npr.org/anon.npr-mp3/npr/ted/2026/12/20261230_ted_meet_ted_radio_hour_s_new_hosts__trailer.mp3?t=podcast&e=nx-s1-6095499&p=510298&d=50&size=806706",
+  "secs": 50,
+  "story_id": "nx-s1-6095499",
+  "summary": "TED Radio Hour investigates the biggest questions of our time with the help of the world’s greatest thinkers.",
   "topics": [
    "Science & health"
   ],
